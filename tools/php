@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Run a command in the PHP 8.4 dev container with the project mounted at /w.
+# A terminal (-t) is attached when run interactively, so prompts (e.g. passwords) work.
+TTY=""; [ -t 0 ] && [ -t 1 ] && TTY="-t"
+exec docker run --rm -i $TTY -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$(cd "$(dirname "$0")/.." && pwd)":/w -w /w ${HRI_DOCKER_OPTS:-} hri-php84:dev "$@"

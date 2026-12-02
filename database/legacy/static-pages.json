@@ -1,0 +1,307 @@
+{
+ "/about/": {
+  "fragment": "about/about.html.php",
+  "locale": "en",
+  "title": "History of HRI"
+ },
+ "/about/council/": {
+  "fragment": "about/council/council.html.php",
+  "locale": "en",
+  "title": "HRI Administration"
+ },
+ "/about/facilities/": {
+  "fragment": "about/facilities/facilities.html.php",
+  "locale": "en",
+  "title": "Facilities available at HRI"
+ },
+ "/about/facilities/cc/": {
+  "fragment": "about/facilities/cc/cc.html.php",
+  "locale": "en",
+  "title": "Computing Facilities at HRI"
+ },
+ "/about/facilities/cc/hi/": {
+  "fragment": "about/facilities/cc/hi/cc-hi.html.php",
+  "locale": "hi",
+  "title": "\u0915\u0902\u092a\u094d\u092f\u0942\u091f\u093f\u0902\u0917 \u0938\u0941\u0935\u093f\u0927\u093e\u090f\u0902"
+ },
+ "/about/facilities/cluster/": {
+  "fragment": "about/facilities/cluster/cluster.html.php",
+  "locale": "en",
+  "title": "High Performance Computing Facilities at HRI"
+ },
+ "/about/facilities/cluster/hi/": {
+  "fragment": "about/facilities/cluster/hi/cluster-hi.html.php",
+  "locale": "hi",
+  "title": "\u0915\u0902\u092a\u094d\u092f\u0942\u091f\u093f\u0902\u0917 \u0938\u0941\u0935\u093f\u0927\u093e\u090f\u0902"
+ },
+ "/about/facilities/library/": {
+  "fragment": "about/facilities/library/lib.html.php",
+  "locale": "en",
+  "title": "HRI Library"
+ },
+ "/about/facilities/mathgradp/": {
+  "fragment": "about/facilities/mathgradp/mathgradp.html.php",
+  "locale": "en",
+  "title": "Admission in Mathematics"
+ },
+ "/about/facilities/mathgradp/hi/": {
+  "fragment": "about/facilities/mathgradp/hi/mathgradp-hi.html.php",
+  "locale": "hi",
+  "title": "\u0917\u0923\u093f\u0924 \u092e\u0947\u0902 \u092a\u094d\u0930\u0935\u0947\u0936"
+ },
+ "/about/facilities/physjest/": {
+  "fragment": "about/facilities/physjest/physjest.html.php",
+  "locale": "en",
+  "title": "Admission in Physics"
+ },
+ "/about/facilities/physjest/hi/": {
+  "fragment": "about/facilities/physjest/hi/physjest-hi.html.php",
+  "locale": "hi",
+  "title": "\u092d\u094c\u0924\u093f\u0915\u0940 \u092e\u0947\u0902 \u092a\u094d\u0930\u0935\u0947\u0936"
+ },
+ "/about/harish-chandra/": {
+  "fragment": "about/harish-chandra/harish-chandra.html.php",
+  "locale": "en",
+  "title": "Brief history of Harish-Chandra"
+ },
+ "/about/history/": {
+  "fragment": "about/history/history.html.php",
+  "locale": "en",
+  "title": "History of HRI"
+ },
+ "/academics/mathematics/fac-positions/": {
+  "fragment": "academics/mathematics/fac-positions/fac-positions.html.php",
+  "locale": "en",
+  "title": "Faculty Positions in Mathematics at HRI"
+ },
+ "/academics/mathematics/grad-studies/": {
+  "fragment": "academics/mathematics/grad-studies/grad-studies.html.php",
+  "locale": "en",
+  "title": "Graduate Programme in Mathematics at HRI"
+ },
+ "/academics/mathematics/inspire-ramanujan-fellowships/": {
+  "fragment": "academics/mathematics/inspire-ramanujan-fellowships/inspire-ramanujan-fellowships.html.php",
+  "locale": "en",
+  "title": "Inspire/Ramanujan Fellowships at HRI"
+ },
+ "/academics/mathematics/math-vsp/": {
+  "fragment": "academics/mathematics/math-vsp/math-vsp.html.php",
+  "locale": "en",
+  "title": "Summer Programme in Mathematics (SPIM) in Mathematics at HRI"
+ },
+ "/academics/mathematics/pdf-fellowships/": {
+  "fragment": "academics/mathematics/pdf-fellowships/pdf-fellowships.html.php",
+  "locale": "en",
+  "title": "Postdoctoral Mathematics at HRI"
+ },
+ "/academics/mathematics/research/": {
+  "fragment": "academics/mathematics/research/research.html.php",
+  "locale": "en",
+  "title": "Research in Mathematics at HRI"
+ },
+ "/academics/physics/fac-positions/": {
+  "fragment": "academics/physics/fac-positions/fac-positions.html.php",
+  "locale": "en",
+  "title": "Faculty Positions in Physics at HRI"
+ },
+ "/academics/physics/grad-studies/": {
+  "fragment": "academics/physics/grad-studies/grad-studies.html.php",
+  "locale": "en",
+  "title": "Graduate Programme in Physics at HRI"
+ },
+ "/academics/physics/inspire-ramanujan-fellowships/": {
+  "fragment": "academics/physics/inspire-ramanujan-fellowships/inspire-ramanujan-fellowships.html.php",
+  "locale": "en",
+  "title": "Inspire/Ramanujan Fellowships at HRI"
+ },
+ "/academics/physics/pdf-fellowships/": {
+  "fragment": "academics/physics/pdf-fellowships/pdf-fellowships.html.php",
+  "locale": "en",
+  "title": "Postdoctoral Fellowships in Physics at HRI"
+ },
+ "/academics/physics/phy-vsp/": {
+  "fragment": "academics/physics/phy-vsp/phy-vsp.html.php",
+  "locale": "en",
+  "title": "Visiting Students Program (VSP) in Physics at HRI"
+ },
+ "/academics/physics/research/": {
+  "fragment": "academics/physics/research/research.html.php",
+  "locale": "en",
+  "title": "Research in Physics at HRI"
+ },
+ "/advertisements/": {
+  "fragment": "advertisements/advertisements.html.php",
+  "locale": "en",
+  "title": "Opportunities"
+ },
+ "/campus-facility/": {
+  "fragment": "campus-facility/campus-facility.html.php",
+  "locale": "en",
+  "title": "Campus Resources"
+ },
+ "/campus-facility/hi/": {
+  "fragment": "campus-facility/hi/campus-facility-hi.html.php",
+  "locale": "hi",
+  "title": ""
+ },
+ "/circulars-notices/": {
+  "fragment": "circulars-notices/circulars-notices.html.php",
+  "locale": "en",
+  "title": "Circulars/Notices/Reports"
+ },
+ "/circulars-notices/hi/": {
+  "fragment": "circulars-notices/hi/circulars-notices-hi.html.php",
+  "locale": "hi",
+  "title": "\u092a\u0930\u093f\u092a\u0924\u094d\u0930\u094b\u0902/\u0928\u094b\u091f\u093f\u0938/\u0930\u093f\u092a\u094b\u0930\u094d\u091f"
+ },
+ "/contact/": {
+  "fragment": "contact/contact.html.php",
+  "locale": "en",
+  "title": "HRI Contact Information"
+ },
+ "/contact/hi/": {
+  "fragment": "contact/hi/contact-hi.html.php",
+  "locale": "hi",
+  "title": "\u0938\u0902\u0938\u094d\u0925\u093e\u0928 \u0938\u0947 \u0938\u0902\u092a\u0930\u094d\u0915 \u0939\u0947\u0924\u0941"
+ },
+ "/disclaimer/": {
+  "fragment": "disclaimer/disclaimer-copyright-policy.html.php",
+  "locale": "en",
+  "title": ""
+ },
+ "/disclaimer/hi/": {
+  "fragment": "disclaimer/hi/disclaimer-copyright-policy.html.php",
+  "locale": "hi",
+  "title": ""
+ },
+ "/for-hri-members/": {
+  "fragment": "for-hri-members/for-hri-members.html.php",
+  "locale": "en",
+  "title": "For HRI Members"
+ },
+ "/for-hri-members/hi/": {
+  "fragment": "for-hri-members/hi/for-hri-members-hi.html.php",
+  "locale": "hi",
+  "title": "\u0906\u0917\u0902\u0924\u0941\u0915 \u0939\u0947\u0924\u0941"
+ },
+ "/for-visitors/": {
+  "fragment": "for-visitors/for-visitors.html.php",
+  "locale": "en",
+  "title": "For Visitors"
+ },
+ "/for-visitors/hi/": {
+  "fragment": "for-visitors/hi/for-visitors-hi.html.php",
+  "locale": "hi",
+  "title": "\u0906\u0917\u0902\u0924\u0941\u0915 \u0939\u0947\u0924\u0941"
+ },
+ "/how-to-reach/": {
+  "fragment": "how-to-reach/how_to_reach.html.php",
+  "locale": "en",
+  "title": "How to reach HRI"
+ },
+ "/hrifeedback-helpdesk/": {
+  "fragment": "hrifeedback-helpdesk/hrifeedback_helpdesk.html.php",
+  "locale": "en",
+  "title": "HRI Feedback/helpdesk"
+ },
+ "/hrifeedback-helpdesk/hi/": {
+  "fragment": "hrifeedback-helpdesk/hi/hrifeedback_helpdesk.html.php",
+  "locale": "hi",
+  "title": "Feedback/helpdesk"
+ },
+ "/opportunities/": {
+  "fragment": "opportunities/opportunities.html.php",
+  "locale": "en",
+  "title": "Opportunities"
+ },
+ "/other-items/": {
+  "fragment": "other-items/other-items.html.php",
+  "locale": "en",
+  "title": "Other items"
+ },
+ "/other-items/hi/": {
+  "fragment": "other-items/hi/other-items-hi.html.php",
+  "locale": "hi",
+  "title": "\u0905\u0928\u094d\u092f \u092e\u0926"
+ },
+ "/privacy-policy/": {
+  "fragment": "privacy-policy/privacy-policy.html.php",
+  "locale": "en",
+  "title": ""
+ },
+ "/privacy-policy/hi/": {
+  "fragment": "privacy-policy/hi/privacy-policy.html.php",
+  "locale": "hi",
+  "title": ""
+ },
+ "/recap/": {
+  "fragment": "recap/recapp.html.php",
+  "locale": "en",
+  "title": "RECAPP"
+ },
+ "/recap/hi/": {
+  "fragment": "recap/hi/recapp-hi.html.php",
+  "locale": "hi",
+  "title": ""
+ },
+ "/rtihri/": {
+  "fragment": "rtihri/rtihri.html.php",
+  "locale": "en",
+  "title": "RTI Disclosures"
+ },
+ "/rtihri/hi/": {
+  "fragment": "rtihri/hi/rtihri-hi.html.php",
+  "locale": "hi",
+  "title": ""
+ },
+ "/terms-conditions/": {
+  "fragment": "terms-conditions/terms-conditions.html.php",
+  "locale": "en",
+  "title": ""
+ },
+ "/terms-conditions/hi/": {
+  "fragment": "terms-conditions/hi/terms-conditions.html.php",
+  "locale": "hi",
+  "title": ""
+ },
+ "/travel-desk/": {
+  "fragment": "travel-desk/travel_desk.html.php",
+  "locale": "en",
+  "title": "HRI Travel Desk"
+ },
+ "/web-info/": {
+  "fragment": "web-info/web-info.html.php",
+  "locale": "en",
+  "title": "Website maintenance information"
+ },
+ "/web-info/hi/": {
+  "fragment": "web-info/hi/web-info-hi.html.php",
+  "locale": "hi",
+  "title": "\u0935\u0947\u092c\u0938\u093e\u0907\u091f \u0930\u0916\u0930\u0916\u093e\u0935 \u0915\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940"
+ },
+ "/webmail/": {
+  "fragment": "webmail/webmail.html.php",
+  "locale": "en",
+  "title": "Webmail"
+ },
+ "/website-copyright-old/": {
+  "fragment": "website-copyright-old/website-copyright.html.php",
+  "locale": "en",
+  "title": "Copyright"
+ },
+ "/website-copyright-old/hi/": {
+  "fragment": "website-copyright-old/hi/website-copyright-hi.html.php",
+  "locale": "hi",
+  "title": "\u0915\u0949\u092a\u0940\u0930\u093e\u0907\u091f "
+ },
+ "/website-copyright/": {
+  "fragment": "website-copyright/website-copyright.html.php",
+  "locale": "en",
+  "title": "Copyright"
+ },
+ "/website-copyright/hi/": {
+  "fragment": "website-copyright/hi/website-copyright-hi.html.php",
+  "locale": "hi",
+  "title": "\u0915\u0949\u092a\u0940\u0930\u093e\u0907\u091f "
+ }
+}

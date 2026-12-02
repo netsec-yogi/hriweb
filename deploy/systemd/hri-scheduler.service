@@ -1,0 +1,8 @@
+[Unit]
+Description=HRI Laravel scheduler tick
+
+[Service]
+Type=oneshot
+User=hri
+WorkingDirectory=/srv/hri/current
+ExecStart=/usr/bin/php8.4 artisan schedule:run

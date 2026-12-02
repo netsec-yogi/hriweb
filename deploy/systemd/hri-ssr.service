@@ -1,0 +1,16 @@
+[Unit]
+Description=HRI Inertia SSR server (Node, localhost:13714)
+After=network.target
+
+[Service]
+User=hri
+Group=hri
+WorkingDirectory=/srv/hri/current
+ExecStart=/usr/bin/php8.4 artisan inertia:start-ssr
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

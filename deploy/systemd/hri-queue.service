@@ -1,0 +1,18 @@
+[Unit]
+Description=HRI queue worker (notifications, mail)
+After=network.target redis-server.service
+
+[Service]
+User=hri
+Group=hri
+WorkingDirectory=/srv/hri/current
+ExecStart=/usr/bin/php8.4 artisan queue:work redis --sleep=3 --tries=3 --max-time=3600 --memory=256
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/srv/hri/shared/storage
+
+[Install]
+WantedBy=multi-user.target
