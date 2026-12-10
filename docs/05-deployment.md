@@ -32,7 +32,7 @@ cd /srv/hri/current
 php artisan hri:import-legacy-db --check          # compare legacy schema with database/legacy/queries.php
 php artisan hri:import-legacy-db --dry-run        # full run inside a transaction, rolled back, prints counts
 php artisan hri:import-legacy-db                  # idempotent: safe to repeat during the parallel run
-php artisan hri:import-legacy-pages /path/to/legacy/docroot
+php artisan hri:import-legacy-pages            # uses the copy bundled in database/legacy/source; never overwrites edited pages
 php artisan hri:sync-legacy-assets /path/to/legacy/docroot --dest=/srv/hri/legacy-public
 ```
 **Images → Media Library** (after the content imports above; idempotent, leaves original files in place):
@@ -89,3 +89,17 @@ are manual and tag-based, with two-person approval in the Git host.
 
 ## 5.8 Maintenance window
 `php artisan down --secret=<token> --render=errors::503`, then work, then `php artisan up`. Announce 48 h ahead on the homepage callout.
+
+## After every deployment: legacy URL check
+
+```bash
+php artisan optimize:clear && php artisan optimize
+php artisan db:seed --class=LegacyPagesSeeder --force   # restores any missing legacy page (/registrar.html, /contact/ …); skips existing ones
+php artisan hri:legacy-url-audit -v                     # exits non-zero if any legacy URL, menu link or in-page link returns 4xx/5xx
+```
+
+Paths served by the old server (`/~tenders/…`, `/~vigilanceinfo/…`, `/recapp/` …) are 301-redirected to
+`HRI_LEGACY_ORIGIN` (default `https://www.hri.res.in`) with path and query kept; prefixes are set by
+`HRI_LEGACY_ORIGIN_PREFIXES` (default `/~,/recapp/`). **When hri.res.in is moved to this application, set
+`HRI_LEGACY_ORIGIN` to the old server's new host name first**, or those links will stop working. If it ever names
+this site's own host, the redirect is skipped and the path returns 404 rather than looping.

@@ -12,14 +12,14 @@ const certification: Record<string, string> = { certified: 'Certified', assessed
 <template>
     <article class="card p-5">
         <div class="flex items-start justify-between gap-4">
-            <div>
+            <div class="min-w-0 [overflow-wrap:anywhere]">
                 <h3 class="font-serif text-xl">{{ s.name }}<span v-if="s.version" class="text-ink-muted"> — {{ s.version }}</span></h3>
                 <p v-if="s.issuing_authority" class="text-sm text-ink-muted">{{ s.issuing_authority }}</p>
             </div>
             <MediaImage v-if="s.badge" :media="s.badge" img-class="h-16 w-auto shrink-0" sizes="64px" />
         </div>
         <p v-if="s.description" class="mt-3">{{ s.description }}</p>
-        <dl class="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
+        <dl class="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 [&>*]:min-w-0 [overflow-wrap:anywhere]">
             <div><dt class="font-semibold">Implementation</dt><dd>{{ compliance[s.compliance_status] }}<template v-if="s.last_verified_on && s.compliance_status === 'compliant'"> (last verified {{ date(s.last_verified_on) }})</template></dd></div>
             <div><dt class="font-semibold">Independent assessment</dt><dd>{{ s.expired ? 'Certificate expired' : certification[s.certification_status] }}</dd></div>
             <div v-if="s.certifying_body && s.certification_status !== 'none'"><dt class="font-semibold">{{ s.certification_status === 'certified' ? 'Certified by' : 'Assessed by' }}</dt><dd>{{ s.certifying_body }}</dd></div>

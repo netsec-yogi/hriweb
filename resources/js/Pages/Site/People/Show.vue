@@ -12,7 +12,7 @@ defineProps<{
 
 <template>
     <PageHeader :title="person.name" :eyebrow="person.positions.map((p) => `${p.title}, ${p.discipline}`).join(' · ')" :crumbs="seo.breadcrumbs" />
-    <div class="container-hri grid gap-12 py-12 lg:grid-cols-12">
+    <div class="container-hri grid grid-cols-1 gap-12 py-12 lg:grid-cols-12 [&>*]:min-w-0">
         <aside class="lg:col-span-4">
             <MediaImage v-if="person.photo" :media="person.photo" sizes="(min-width: 768px) 320px, 100vw" priority img-class="mb-6 w-full max-w-xs border border-rule object-cover" />
             <dl class="space-y-4 text-sm">

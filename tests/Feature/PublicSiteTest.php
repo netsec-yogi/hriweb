@@ -27,9 +27,7 @@ class PublicSiteTest extends TestCase
 
     public function test_core_legacy_urls_resolve(): void
     {
-        $page = new Page(['path' => '/about/history/', 'title' => 'History', 'sections' => []]);
-        $page->status = ContentStatus::Published;
-        $page->save();
+        $this->assertTrue(Page::live()->where('path', '/about/history/')->exists()); // imported by LegacyPagesSeeder
         foreach (['/', '/about/history/', '/about/history', '/seminars/', '/colloquia/', '/events/', '/news/', '/tenders/', '/tele-directory/',
             '/people/Physics/', '/people/Mathematics/fac/', '/tele-directory-just-prev/', '/academics/physics/alumni/', '/academics/mathematics/activities/', '/academics/physics/publications/', '/sitemap/', '/search?q=ab', '/foundation-day/'] as $u) {
             in_array($u, ['/tele-directory-just-prev/'], true) ? $this->get($u)->assertRedirect('/tele-directory/') : $this->get($u)->assertOk();

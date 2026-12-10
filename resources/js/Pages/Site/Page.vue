@@ -17,7 +17,7 @@ defineProps<{
         <PageHeader :title="page.title" :crumbs="seo.breadcrumbs">
             <p v-if="page.alternate" class="mt-5"><Link :href="page.alternate" class="text-sm text-gold-bright underline" :lang="page.locale === 'hi' ? 'en' : 'hi'">{{ page.locale === 'hi' ? 'Read in English' : 'हिन्दी में पढ़ें' }}</Link></p>
         </PageHeader>
-        <div class="container-hri grid gap-12 py-12" :class="siblings.length > 1 && 'lg:grid-cols-12'">
+        <div class="container-hri grid grid-cols-1 gap-12 py-12 [&>*]:min-w-0" :class="siblings.length > 1 && 'lg:grid-cols-12'">
             <nav v-if="siblings.length > 1" aria-label="In this section" class="lg:col-span-3">
                 <div class="lg:sticky lg:top-28">
                     <p class="eyebrow mb-3">In this section</p>

@@ -14,7 +14,7 @@ use Illuminate\Support\Str;
  */
 class ImportLegacyPages extends Command
 {
-    protected $signature = 'hri:import-legacy-pages {root : Path to the legacy web root (OLD_code)} {--force : Overwrite pages that were imported earlier and not edited since}';
+    protected $signature = 'hri:import-legacy-pages {root? : Legacy web root (default: the copy bundled in database/legacy/source)} {--force : Overwrite pages that were imported earlier and not edited since}';
 
     protected $description = 'Import static legacy pages into the CMS at their original URLs';
 
@@ -26,7 +26,7 @@ class ImportLegacyPages extends Command
 
     public function handle(HtmlSanitizer $sanitizer): int
     {
-        $root = rtrim(realpath($this->argument('root')) ?: '', '/');
+        $root = rtrim(realpath($this->argument('root') ?? database_path('legacy/source')) ?: '', '/');
         if (! $root || ! is_dir($root)) {
             $this->error('Legacy root not found.');
 

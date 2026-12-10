@@ -36,6 +36,14 @@ class PageController extends Controller
             return $this->render($page);
         }
 
+        // Legacy ~user directories and apps (e-tenders, vigilance, RECAPP …) live on the old server.
+        $origin = config('hri.legacy_origin');
+        if ($origin && parse_url($origin, PHP_URL_HOST) !== $request->getHost() && collect(config('hri.legacy_origin_prefixes', []))->contains(fn ($p) => str_starts_with($request->getPathInfo(), $p) || $request->getPathInfo() === rtrim($p, '/'))) {
+            $qs = $request->getQueryString();
+
+            return redirect()->away($origin.$request->getPathInfo().($qs ? '?'.$qs : ''), 301);
+        }
+
         return $assets->serve($raw);
     }
 

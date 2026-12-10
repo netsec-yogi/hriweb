@@ -44,6 +44,12 @@ return [
     // private masters and restricted assets to `private_disk`.
     // Automated compliance checks (hri:compliance-check). Link prefixes served by the web server rather than the
     // application (legacy ~user directories are proxied by nginx) are not link-checked.
+    // Old-server ~user directories (e-tenders, vigilance, achievements …) are not part of this application.
+    // When the web server does not proxy them (shared hosting), the app 301-redirects /~… here, path and query kept.
+    // After the hri.res.in domain moves to this application, set HRI_LEGACY_ORIGIN to the old server's new name.
+    'legacy_origin' => rtrim((string) env('HRI_LEGACY_ORIGIN', 'https://www.hri.res.in'), '/'),
+    'legacy_origin_prefixes' => array_values(array_filter(array_map('trim', explode(',', (string) env('HRI_LEGACY_ORIGIN_PREFIXES', '/~,/recapp/'))))),
+
     'compliance' => [
         'skip_link_prefixes' => array_values(array_filter(array_map('trim', explode(',', (string) env('HRI_CHECK_SKIP_LINKS', '/~'))))),
     ],

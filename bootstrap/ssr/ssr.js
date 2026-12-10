@@ -1372,7 +1372,7 @@ const _sfc_main$M = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<!---->`);
       }
-      _push(`</div><div><label for="auth" class="field-label">Issuing authority / standards organisation</label><input id="auth"${ssrRenderAttr("value", unref(form).issuing_authority)} class="field" maxlength="255"${ssrIncludeBooleanAttr(lock("issuing_authority")) ? " disabled" : ""}></div><div><label for="ver" class="field-label">Version</label><input id="ver"${ssrRenderAttr("value", unref(form).version)} class="field" maxlength="64"${ssrIncludeBooleanAttr(lock("version")) ? " disabled" : ""}></div><div><label for="cat" class="field-label">Compliance category</label><select id="cat" class="field"${ssrIncludeBooleanAttr(lock("category")) ? " disabled" : ""}><!--[-->`);
+      _push(`</div><div><label for="auth" class="field-label">Issuing authority / standards organisation</label><input id="auth"${ssrRenderAttr("value", unref(form).issuing_authority)} class="field" maxlength="255"${ssrIncludeBooleanAttr(lock("issuing_authority")) ? " disabled" : ""}></div><div><label for="ver" class="field-label">Version</label><input id="ver"${ssrRenderAttr("value", unref(form).version)} class="field" maxlength="120"${ssrIncludeBooleanAttr(lock("version")) ? " disabled" : ""}></div><div><label for="cat" class="field-label">Compliance category</label><select id="cat" class="field"${ssrIncludeBooleanAttr(lock("category")) ? " disabled" : ""}><!--[-->`);
       ssrRenderList(__props.options.categories, (l, k) => {
         _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(form).category) ? ssrLooseContain(unref(form).category, k) : ssrLooseEqual(unref(form).category, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
       });
@@ -3955,7 +3955,7 @@ const _sfc_main$p = /* @__PURE__ */ defineComponent({
     const compliance = { compliant: "Implemented and internally verified", in_progress: "Implementation in progress", not_verified: "Not yet verified" };
     const certification = { certified: "Certified", assessed: "Formally assessed", assessment_in_progress: "Independent assessment in progress", none: "No formal assessment yet", withdrawn: "Certificate no longer valid" };
     return (_ctx, _push, _parent, _attrs) => {
-      _push(`<article${ssrRenderAttrs(mergeProps({ class: "card p-5" }, _attrs))}><div class="flex items-start justify-between gap-4"><div><h3 class="font-serif text-xl">${ssrInterpolate(__props.s.name)}`);
+      _push(`<article${ssrRenderAttrs(mergeProps({ class: "card p-5" }, _attrs))}><div class="flex items-start justify-between gap-4"><div class="min-w-0 [overflow-wrap:anywhere]"><h3 class="font-serif text-xl">${ssrInterpolate(__props.s.name)}`);
       if (__props.s.version) {
         _push(`<span class="text-ink-muted"> — ${ssrInterpolate(__props.s.version)}</span>`);
       } else {
@@ -3983,7 +3983,7 @@ const _sfc_main$p = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<!---->`);
       }
-      _push(`<dl class="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2"><div><dt class="font-semibold">Implementation</dt><dd>${ssrInterpolate(compliance[__props.s.compliance_status])}`);
+      _push(`<dl class="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 [&amp;&gt;*]:min-w-0 [overflow-wrap:anywhere]"><div><dt class="font-semibold">Implementation</dt><dd>${ssrInterpolate(compliance[__props.s.compliance_status])}`);
       if (__props.s.last_verified_on && __props.s.compliance_status === "compliant") {
         _push(`<!--[--> (last verified ${ssrInterpolate(date2(__props.s.last_verified_on))})<!--]-->`);
       } else {
@@ -5317,7 +5317,7 @@ const _sfc_main$e = /* @__PURE__ */ defineComponent({
         }),
         _: 1
       }, _parent));
-      _push(`<div class="${ssrRenderClass([__props.siblings.length > 1 && "lg:grid-cols-12", "container-hri grid gap-12 py-12"])}">`);
+      _push(`<div class="${ssrRenderClass([__props.siblings.length > 1 && "lg:grid-cols-12", "container-hri grid grid-cols-1 gap-12 py-12 [&>*]:min-w-0"])}">`);
       if (__props.siblings.length > 1) {
         _push(`<nav aria-label="In this section" class="lg:col-span-3"><div class="lg:sticky lg:top-28"><p class="eyebrow mb-3">In this section</p><ul class="border-l border-rule"><!--[-->`);
         ssrRenderList(__props.siblings, (s) => {
@@ -5611,7 +5611,7 @@ const _sfc_main$a = /* @__PURE__ */ defineComponent({
         eyebrow: __props.person.positions.map((p) => `${p.title}, ${p.discipline}`).join(" · "),
         crumbs: __props.seo.breadcrumbs
       }, null, _parent));
-      _push(`<div class="container-hri grid gap-12 py-12 lg:grid-cols-12"><aside class="lg:col-span-4">`);
+      _push(`<div class="container-hri grid grid-cols-1 gap-12 py-12 lg:grid-cols-12 [&amp;&gt;*]:min-w-0"><aside class="lg:col-span-4">`);
       if (__props.person.photo) {
         _push(ssrRenderComponent(_sfc_main$r, {
           media: __props.person.photo,
@@ -6163,13 +6163,13 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
   setup(__props) {
     const emblem = computed(() => usePage().props.site?.emblem ?? null);
     return (_ctx, _push, _parent, _attrs) => {
-      _push(`<span${ssrRenderAttrs(mergeProps({ class: "flex items-center gap-3" }, _attrs))}>`);
+      _push(`<span${ssrRenderAttrs(mergeProps({ class: "flex min-w-0 max-w-full items-center gap-2 sm:gap-3" }, _attrs))}>`);
       if (emblem.value) {
-        _push(`<img${ssrRenderAttr("src", emblem.value.url)}${ssrRenderAttr("alt", emblem.value.alt)}${ssrRenderAttr("width", Math.round(emblem.value.width * 44 / emblem.value.height))} height="44" class="${ssrRenderClass([__props.inverse ? "rounded-sm bg-white/95 p-0.5" : "", "h-11 w-auto shrink-0"])}" decoding="async" fetchpriority="high">`);
+        _push(`<img${ssrRenderAttr("src", emblem.value.url)}${ssrRenderAttr("alt", emblem.value.alt)}${ssrRenderAttr("width", Math.round(emblem.value.width * 44 / emblem.value.height))} height="44" class="${ssrRenderClass([__props.inverse ? "rounded-sm bg-white/95 p-0.5" : "", "h-9 w-auto shrink-0 sm:h-11"])}" decoding="async" fetchpriority="high">`);
       } else {
-        _push(`<svg viewBox="0 0 48 48" class="h-11 w-11 shrink-0" aria-hidden="true"><rect width="48" height="48" rx="2"${ssrRenderAttr("fill", __props.inverse ? "#faf8f3" : "#14213d")}></rect><path d="M8 34 A16 16 0 0 1 40 34 M16 34 A8 8 0 0 1 32 34 M20 34 A4 4 0 0 1 28 34" fill="none" stroke="#d9a441" stroke-width="2"></path><line x1="6" y1="34.5" x2="42" y2="34.5"${ssrRenderAttr("stroke", __props.inverse ? "#14213d" : "#faf8f3")} stroke-width="1.5"></line></svg>`);
+        _push(`<svg viewBox="0 0 48 48" class="h-9 w-9 shrink-0 sm:h-11 sm:w-11" aria-hidden="true"><rect width="48" height="48" rx="2"${ssrRenderAttr("fill", __props.inverse ? "#faf8f3" : "#14213d")}></rect><path d="M8 34 A16 16 0 0 1 40 34 M16 34 A8 8 0 0 1 32 34 M20 34 A4 4 0 0 1 28 34" fill="none" stroke="#d9a441" stroke-width="2"></path><line x1="6" y1="34.5" x2="42" y2="34.5"${ssrRenderAttr("stroke", __props.inverse ? "#14213d" : "#faf8f3")} stroke-width="1.5"></line></svg>`);
       }
-      _push(`<span class="leading-tight whitespace-nowrap"><span class="${ssrRenderClass([__props.inverse ? "text-white" : "text-ink", "block font-serif text-base font-semibold tracking-tight sm:text-lg 2xl:text-xl"])}">Harish-Chandra Research Institute</span><span class="${ssrRenderClass([__props.inverse ? "text-[#c8cfdd]" : "text-ink-muted", "block text-xs"])}" lang="hi">हरीश-चंद्र अनुसंधान संस्थान · Prayagraj</span></span></span>`);
+      _push(`<span class="min-w-0 leading-tight sm:whitespace-nowrap"><span class="${ssrRenderClass([__props.inverse ? "text-white" : "text-ink", "block font-serif text-[clamp(0.9rem,3.6vw,1rem)] font-semibold tracking-tight text-balance sm:text-lg 2xl:text-xl"])}">Harish-Chandra Research Institute</span><span class="${ssrRenderClass([__props.inverse ? "text-[#c8cfdd]" : "text-ink-muted", "mt-0.5 block text-[0.7rem] sm:text-xs"])}" lang="hi">हरीश-चंद्र अनुसंधान संस्थान · Prayagraj</span></span></span>`);
     };
   }
 });
@@ -6469,7 +6469,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
       _push(ssrRenderComponent(unref(Head), {
         title: unref(page).props.seo?.title
       }, null, _parent));
-      _push(`<a href="#main" class="sr-only-focusable fixed left-3 top-3 z-[100] bg-gold-bright px-4 py-2 font-semibold text-indigo-900">Skip to main content</a><div class="bg-indigo-900 text-[0.8rem] text-[#c8cfdd]"><div class="container-hri flex flex-wrap items-center justify-between gap-2 py-1.5"><p>Government of India · Department of Atomic Energy</p><ul class="hidden flex-wrap items-center gap-x-4 md:flex"><!--[-->`);
+      _push(`<a href="#main" class="sr-only-focusable fixed left-3 top-3 z-[100] bg-gold-bright px-4 py-2 font-semibold text-indigo-900">Skip to main content</a><div data-topbar class="bg-indigo-900 text-[0.8rem] text-[#c8cfdd]"><div class="container-hri flex flex-wrap items-center justify-between gap-2 py-1.5"><p class="min-w-0">Government of India · Department of Atomic Energy</p><ul class="hidden flex-wrap items-center gap-x-4 md:flex"><!--[-->`);
       ssrRenderList(menus.value.quick.slice(0, 7), (l) => {
         _push(`<li>`);
         _push(ssrRenderComponent(_sfc_main$q, {
@@ -6490,10 +6490,10 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
         }, _parent));
         _push(`</li>`);
       });
-      _push(`<!--]--><li><a href="/hi/" lang="hi" class="font-medium text-white hover:underline">हिन्दी</a></li></ul></div></div><header class="sticky top-0 z-30 border-b border-rule bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/85"><div class="container-hri relative flex items-center justify-between gap-6">`);
+      _push(`<!--]--><li><a href="/hi/" lang="hi" class="font-medium text-white hover:underline">हिन्दी</a></li></ul></div></div><header class="sticky top-0 z-30 border-b border-rule bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/85"><div class="container-hri relative flex items-center justify-between gap-2 sm:gap-6">`);
       _push(ssrRenderComponent(unref(Link), {
         href: "/",
-        class: "py-3",
+        class: "min-w-0 flex-1 py-3 xl:flex-none",
         title: "Home"
       }, {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
@@ -6507,14 +6507,14 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
         }),
         _: 1
       }, _parent));
-      _push(`<div class="flex items-center gap-2">`);
+      _push(`<div class="flex shrink-0 items-center gap-1 sm:gap-2">`);
       _push(ssrRenderComponent(_sfc_main$3, {
         items: menus.value.primary
       }, null, _parent));
       _push(`<form role="search" class="hidden 2xl:block"><label for="site-search" class="sr-only">Search the website</label><div class="flex items-center border border-rule bg-white focus-within:border-ink"><input id="site-search"${ssrRenderAttr("value", q.value)} type="search" placeholder="Search people, papers, talks…" class="w-56 bg-transparent px-3 py-2 text-sm outline-none" autocomplete="off"><button type="submit" class="px-3 text-ink-soft hover:text-ink" aria-label="Search"><svg class="h-4 w-4" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="1.8"></path></svg></button></div></form>`);
       _push(ssrRenderComponent(unref(Link), {
         href: "/search",
-        class: "btn btn-ghost px-3 py-2 2xl:hidden",
+        class: "btn btn-ghost px-2.5 py-2 sm:px-3 2xl:hidden",
         "aria-label": "Search"
       }, {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
@@ -6552,9 +6552,9 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
       }, null, _parent));
       _push(`</div></div></header><main id="main" tabindex="-1" class="outline-none">`);
       ssrRenderSlot(_ctx.$slots, "default", {}, null, _push, _parent);
-      _push(`</main><footer class="mt-24 bg-ink text-[#c8cfdd]"><div class="container-hri grid gap-10 py-14 md:grid-cols-12"><div class="md:col-span-4">`);
+      _push(`</main><footer class="mt-24 bg-ink text-[#c8cfdd]"><div class="container-hri grid gap-10 py-14 md:grid-cols-12 [&amp;&gt;*]:min-w-0"><div class="md:col-span-4">`);
       _push(ssrRenderComponent(_sfc_main$4, { inverse: "" }, null, _parent));
-      _push(`<address class="mt-5 not-italic leading-relaxed">${ssrInterpolate(unref(page).props.site.contact.address)}<br> Tel: <a${ssrRenderAttr("href", `tel:${unref(page).props.site.contact.phone.replace(/[^+\d]/g, "")}`)} class="text-white hover:underline">${ssrInterpolate(unref(page).props.site.contact.phone)}</a></address><p class="mt-4 text-sm">An autonomous institute aided by the Department of Atomic Energy, Government of India.</p></div><nav aria-label="Footer" class="md:col-span-5"><h2 class="eyebrow !text-gold-bright mb-4">Information</h2><ul class="grid grid-cols-2 gap-x-6 gap-y-2 text-sm"><!--[-->`);
+      _push(`<address class="mt-5 not-italic leading-relaxed [overflow-wrap:anywhere]">${ssrInterpolate(unref(page).props.site.contact.address)}<br> Tel: <a${ssrRenderAttr("href", `tel:${unref(page).props.site.contact.phone.replace(/[^+\d]/g, "")}`)} class="text-white hover:underline">${ssrInterpolate(unref(page).props.site.contact.phone)}</a></address><p class="mt-4 text-sm">An autonomous institute aided by the Department of Atomic Energy, Government of India.</p></div><nav aria-label="Footer" class="md:col-span-5"><h2 class="eyebrow !text-gold-bright mb-4">Information</h2><ul class="grid grid-cols-1 gap-x-6 gap-y-2 text-sm min-[400px]:grid-cols-2 [&amp;&gt;li]:min-w-0 [overflow-wrap:anywhere]"><!--[-->`);
       ssrRenderList(footerLinks.value, (l) => {
         _push(`<li>`);
         _push(ssrRenderComponent(_sfc_main$q, {
@@ -6598,7 +6598,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
       });
       _push(`<!--]--></ul></div></div>`);
       if (compliance.value && Object.keys(compliance.value).length) {
-        _push(`<section class="border-t border-white/10" aria-labelledby="ft-compliance"><div class="container-hri py-8"><h2 id="ft-compliance" class="eyebrow !text-gold-bright">Standards &amp; Compliance</h2><div class="mt-4 grid gap-6 text-sm sm:grid-cols-2 lg:grid-cols-4">`);
+        _push(`<section class="border-t border-white/10" aria-labelledby="ft-compliance"><div class="container-hri py-8"><h2 id="ft-compliance" class="eyebrow !text-gold-bright">Standards &amp; Compliance</h2><div class="mt-4 grid gap-6 text-sm sm:grid-cols-2 lg:grid-cols-4 [&amp;&gt;*]:min-w-0 [overflow-wrap:anywhere]">`);
         if (compliance.value.certified?.length) {
           _push(`<div><h3 class="font-semibold text-white">Certified by</h3><ul class="mt-2 space-y-3"><!--[-->`);
           ssrRenderList(compliance.value.certified, (c) => {
@@ -6612,7 +6612,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
             } else {
               _push(`<!---->`);
             }
-            _push(`<span><span class="text-white">${ssrInterpolate(c.short_name)}</span><br>${ssrInterpolate(c.certifying_body)}`);
+            _push(`<span class="min-w-0"><span class="text-white">${ssrInterpolate(c.short_name)}</span><br>${ssrInterpolate(c.certifying_body)}`);
             if (c.certificate_reference) {
               _push(`<!--[--> · Ref. ${ssrInterpolate(c.certificate_reference)}<!--]-->`);
             } else {
@@ -6642,7 +6642,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
             } else {
               _push(`<!---->`);
             }
-            _push(`<span><span class="text-white">${ssrInterpolate(c.short_name)}</span><br>by ${ssrInterpolate(c.certifying_body)}`);
+            _push(`<span class="min-w-0"><span class="text-white">${ssrInterpolate(c.short_name)}</span><br>by ${ssrInterpolate(c.certifying_body)}`);
             if (c.certificate_reference) {
               _push(`<!--[--> · Ref. ${ssrInterpolate(c.certificate_reference)}<!--]-->`);
             } else {
@@ -6703,7 +6703,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<!---->`);
       }
-      _push(`<div class="border-t border-white/10"><div class="container-hri flex flex-col gap-2 py-5 text-xs sm:flex-row sm:justify-between"><p>© ${ssrInterpolate(unref(year))} Harish-Chandra Research Institute. Content owned and maintained by HRI.</p><p>`);
+      _push(`<div class="border-t border-white/10"><div class="container-hri flex flex-col gap-2 py-5 text-xs sm:flex-row sm:justify-between sm:gap-6 [overflow-wrap:anywhere]"><p>© ${ssrInterpolate(unref(year))} Harish-Chandra Research Institute. Content owned and maintained by HRI.</p><p class="flex flex-wrap gap-x-1">`);
       _push(ssrRenderComponent(unref(Link), {
         href: "/sitemap/",
         class: "hover:text-white"
