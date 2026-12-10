@@ -42,6 +42,12 @@ return [
     // Centralised media library (see app/Services/MediaService.php). Public variants go to `disk`
     // (local "public" disk by default; point at an S3-compatible disk for object storage/CDN),
     // private masters and restricted assets to `private_disk`.
+    // Automated compliance checks (hri:compliance-check). Link prefixes served by the web server rather than the
+    // application (legacy ~user directories are proxied by nginx) are not link-checked.
+    'compliance' => [
+        'skip_link_prefixes' => array_values(array_filter(array_map('trim', explode(',', (string) env('HRI_CHECK_SKIP_LINKS', '/~'))))),
+    ],
+
     'media' => [
         'disk' => env('HRI_MEDIA_DISK', 'public'),
         'private_disk' => env('HRI_MEDIA_PRIVATE_DISK', 'local'),

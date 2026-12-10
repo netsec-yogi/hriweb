@@ -5,6 +5,7 @@ import Logo from '@/Components/Site/Logo.vue';
 import MainNav from '@/Components/Site/MainNav.vue';
 import MobileNav from '@/Components/Site/MobileNav.vue';
 import SmartLink from '@/Components/Site/SmartLink.vue';
+import MediaImage from '@/Components/Site/MediaImage.vue';
 import type { SharedProps } from '@/types';
 
 const page = usePage<SharedProps & { seo?: { title: string } }>();
@@ -15,6 +16,9 @@ const social = ['Facebook', 'X (Twitter)', 'LinkedIn', 'YouTube'];
 const footerLinks = computed(() => menus.value.footer.filter((l) => !social.includes(l.label)));
 const socialLinks = computed(() => menus.value.footer.filter((l) => social.includes(l.label)));
 const year = new Date().getFullYear();
+// Footer compliance statement: entirely from the published register (Admin → Compliance & certifications).
+const compliance = computed(() => page.props.compliance ?? null);
+const fmtDate = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 </script>
 
 <template>
@@ -81,10 +85,51 @@ const year = new Date().getFullYear();
                 </ul>
             </div>
         </div>
+        <section v-if="compliance && Object.keys(compliance).length" class="border-t border-white/10" aria-labelledby="ft-compliance">
+            <div class="container-hri py-8">
+                <h2 id="ft-compliance" class="eyebrow !text-gold-bright">Standards &amp; Compliance</h2>
+                <div class="mt-4 grid gap-6 text-sm sm:grid-cols-2 lg:grid-cols-4">
+                    <div v-if="compliance.certified?.length">
+                        <h3 class="font-semibold text-white">Certified by</h3>
+                        <ul class="mt-2 space-y-3">
+                            <li v-for="c in compliance.certified" :key="c.key" class="flex gap-3">
+                                <MediaImage v-if="c.badge" :media="c.badge" img-class="h-10 w-auto shrink-0 rounded-sm bg-white p-0.5" sizes="40px" />
+                                <span><span class="text-white">{{ c.short_name }}</span><br />{{ c.certifying_body }}<template v-if="c.certificate_reference"> · Ref. {{ c.certificate_reference }}</template>
+                                    <template v-if="c.expires_on"><br />Valid until {{ fmtDate(c.expires_on) }}</template></span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div v-if="compliance.assessed?.length">
+                        <h3 class="font-semibold text-white">Assessed against</h3>
+                        <ul class="mt-2 space-y-3">
+                            <li v-for="c in compliance.assessed" :key="c.key" class="flex gap-3">
+                                <MediaImage v-if="c.badge" :media="c.badge" img-class="h-10 w-auto shrink-0 rounded-sm bg-white p-0.5" sizes="40px" />
+                                <span><span class="text-white">{{ c.short_name }}</span><br />by {{ c.certifying_body }}<template v-if="c.certificate_reference"> · Ref. {{ c.certificate_reference }}</template>
+                                    <template v-if="c.expires_on"><br />Valid until {{ fmtDate(c.expires_on) }}</template></span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div v-if="compliance.compliant?.length">
+                        <h3 class="font-semibold text-white">Compliant with</h3>
+                        <ul class="mt-2 space-y-1">
+                            <li v-for="c in compliance.compliant" :key="c.key">{{ c.short_name }}</li>
+                        </ul>
+                    </div>
+                    <div v-if="compliance.in_progress?.length">
+                        <h3 class="font-semibold text-white">Assessment in progress</h3>
+                        <ul class="mt-2 space-y-1">
+                            <li v-for="c in compliance.in_progress" :key="c.key">{{ c.short_name }}<template v-if="c.certifying_body"> ({{ c.certifying_body }})</template></li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="mt-4 text-xs">“Compliant with” is HRI's own verified declaration; “Certified” and “Assessed” are issued by independent bodies.
+                    <Link href="/website-compliance/" class="text-white underline">Details of each standard</Link></p>
+            </div>
+        </section>
         <div class="border-t border-white/10">
             <div class="container-hri flex flex-col gap-2 py-5 text-xs sm:flex-row sm:justify-between">
                 <p>© {{ year }} Harish-Chandra Research Institute. Content owned and maintained by HRI.</p>
-                <p><Link href="/sitemap/" class="hover:text-white">Sitemap</Link> · <Link href="/web-info/" class="hover:text-white">Accessibility &amp; website policies</Link></p>
+                <p><Link href="/sitemap/" class="hover:text-white">Sitemap</Link> · <Link href="/web-info/" class="hover:text-white">Accessibility &amp; website policies</Link> · <Link href="/website-compliance/" class="hover:text-white">Standards &amp; compliance</Link></p>
             </div>
         </div>
     </footer>

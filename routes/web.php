@@ -70,6 +70,32 @@ Route::prefix(config('hri.admin_prefix'))->name('admin.')->middleware(['admin.ne
                     Route::delete('branding/emblem', [Admin\BrandingController::class, 'destroy'])->name('branding.destroy');
                 });
             });
+            // Website Compliance & Certifications
+            Route::prefix('compliance')->name('compliance.')->middleware('can:compliance.view')->group(function () {
+                Route::get('/', [Admin\ComplianceController::class, 'index'])->name('index');
+                Route::get('checks', [Admin\ComplianceController::class, 'checks'])->name('checks');
+                Route::post('checks/run', [Admin\ComplianceController::class, 'runChecks'])->middleware(['can:compliance.manage', 'throttle:6,60'])->name('checks.run');
+                Route::middleware('can:compliance.evidence')->group(function () {
+                    Route::get('evidence', [Admin\ComplianceEvidenceController::class, 'index'])->name('evidence.index');
+                    Route::post('evidence', [Admin\ComplianceEvidenceController::class, 'store'])->middleware('throttle:uploads')->name('evidence.store');
+                    Route::get('evidence/{evidence}/download', [Admin\ComplianceEvidenceController::class, 'download'])->name('evidence.download');
+                });
+                Route::get('standards/create', [Admin\ComplianceController::class, 'create'])->middleware('can:compliance.manage')->name('create');
+                Route::post('standards', [Admin\ComplianceController::class, 'store'])->middleware('can:compliance.manage')->name('store');
+                Route::post('standards/reorder', [Admin\ComplianceController::class, 'reorder'])->middleware('can:compliance.display')->name('reorder');
+                Route::get('standards/{standard}', [Admin\ComplianceController::class, 'edit'])->name('edit');
+                Route::put('standards/{standard}', [Admin\ComplianceController::class, 'update'])->name('update');
+                Route::delete('standards/{standard}', [Admin\ComplianceController::class, 'destroy'])->middleware(['can:compliance.manage', 'admin.reauth'])->name('destroy');
+                Route::post('standards/{standard}/requirements', [Admin\ComplianceController::class, 'storeRequirement'])->middleware('can:compliance.manage')->name('requirements.store');
+                Route::put('requirements/{requirement}', [Admin\ComplianceController::class, 'updateRequirement'])->middleware('can:compliance.manage')->name('requirements.update');
+                Route::post('requirements/{requirement}/review', [Admin\ComplianceController::class, 'reviewRequirement'])->middleware('can:compliance.verify')->name('requirements.review');
+                Route::delete('requirements/{requirement}', [Admin\ComplianceController::class, 'destroyRequirement'])->middleware('can:compliance.manage')->name('requirements.destroy');
+                // Status changes that make public claims need a fresh authenticator confirmation.
+                Route::post('standards/{standard}/verify', [Admin\ComplianceController::class, 'verify'])->middleware(['can:compliance.verify', 'admin.reauth'])->name('verify');
+                Route::post('standards/{standard}/certify', [Admin\ComplianceController::class, 'certify'])->middleware(['can:compliance.certify', 'admin.reauth'])->name('certify');
+                Route::post('standards/{standard}/publish', [Admin\ComplianceController::class, 'publish'])->middleware(['can:compliance.publish', 'admin.reauth'])->name('publish');
+                Route::post('standards/{standard}/unpublish', [Admin\ComplianceController::class, 'unpublish'])->middleware(['can:compliance.publish', 'admin.reauth'])->name('unpublish');
+            });
             Route::get('audit', [Admin\SecurityController::class, 'audit'])->middleware('can:audit.view')->name('audit');
 
             Route::middleware(['can:users.manage', 'admin.reauth'])->group(function () {
@@ -110,6 +136,8 @@ Route::get('documents/{document}', [Site\LegacyAssetController::class, 'document
 // Stable image addresses used inside rich text; always point at the current file of a library image.
 Route::get('media/{uuid}/{variant?}', Site\MediaController::class)->where(['uuid' => '[0-9a-f\-]{36}', 'variant' => 'thumb|small|medium|large|xlarge|square'])->name('media.stable');
 Route::get('gallery', [Site\GalleryController::class, 'index']);
+Route::get('website-compliance', [Site\ComplianceController::class, 'index']);
+Route::get('website-compliance/certificate/{key}', [Site\ComplianceController::class, 'certificate'])->where('key', '[a-z0-9\-]+');
 Route::get('gallery/{slug}', [Site\GalleryController::class, 'show'])->where('slug', '[a-z0-9\-]+');
 
 Route::get('people/{discipline}', [Site\PeopleController::class, 'discipline'])->where('discipline', 'Mathematics|Physics|Administration');

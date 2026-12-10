@@ -19,7 +19,7 @@ final class Seo
 
         return [
             'title' => $title === $site ? $site : "$title · HRI",
-            'description' => $description ? mb_strimwidth(trim(strip_tags($description)), 0, 300, '…') : 'Harish-Chandra Research Institute, Prayagraj: fundamental research in mathematics and theoretical physics.',
+            'description' => $description ? self::clip(trim(preg_replace('/\s+/u', ' ', strip_tags($description))), 160) : 'Harish-Chandra Research Institute, Prayagraj: fundamental research in mathematics and theoretical physics.',
             'canonical' => $canonical,
             'image' => $image ?? rtrim(config('app.url'), '/').'/images/og-default.png',
             'noindex' => $noindex,
@@ -38,5 +38,17 @@ final class Seo
             'parentOrganization' => ['@type' => 'GovernmentOrganization', 'name' => 'Department of Atomic Energy, Government of India'],
             'knowsAbout' => ['Mathematics', 'Theoretical Physics', 'String Theory', 'Number Theory', 'Quantum Information', 'Astrophysics', 'Condensed Matter Physics'],
         ];
+    }
+
+    /** Shorten to at most $max characters at a word boundary (search engines truncate descriptions at about 160). */
+    private static function clip(string $text, int $max): string
+    {
+        if (mb_strlen($text) <= $max) {
+            return $text;
+        }
+        $cut = mb_substr($text, 0, $max - 1);
+        $space = mb_strrpos($cut, ' ');
+
+        return rtrim($space > $max * 0.6 ? mb_substr($cut, 0, $space) : $cut, " ,;:.-").'…';
     }
 }

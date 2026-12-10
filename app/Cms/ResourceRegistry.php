@@ -14,6 +14,7 @@ class ResourceRegistry
     public static function all(): array
     {
         $disc = fn () => Models\Discipline::orderBy('name')->pluck('name', 'id')->all();
+        $std = fn () => Models\ComplianceStandard::orderBy('short_name')->pluck('short_name', 'id')->all();
         $aff = fn () => Models\Affiliation::orderBy('name')->limit(2000)->pluck('name', 'id')->all();
 
         return [
@@ -151,17 +152,21 @@ class ResourceRegistry
                 ],
             ],
             'compliance' => [
-                'model' => Models\ComplianceRecord::class, 'label' => 'Compliance records', 'singular' => 'Compliance record', 'permission' => 'compliance', 'workflow' => false,
+                'model' => Models\ComplianceRecord::class, 'label' => 'Compliance findings & actions', 'singular' => 'Finding / corrective action', 'permission' => 'compliance', 'workflow' => false,
                 'columns' => ['category', 'title', 'status', 'severity', 'due_on'], 'search' => ['title', 'reference'], 'order' => ['created_at', 'desc'],
                 'fields' => [
                     'category' => ['type' => 'select', 'label' => 'Category', 'options' => Models\ComplianceRecord::CATEGORIES, 'rules' => ['required', 'in:'.implode(',', array_keys(Models\ComplianceRecord::CATEGORIES))]],
+                    'standard_id' => ['type' => 'select', 'label' => 'Related standard', 'options' => $std, 'rules' => ['nullable', 'exists:compliance_standards,id']],
                     'title' => ['type' => 'text', 'label' => 'Title', 'rules' => ['required', 'string', 'max:255']],
                     'status' => ['type' => 'select', 'label' => 'Status', 'options' => ['open' => 'Open', 'in_progress' => 'In progress', 'closed' => 'Closed', 'accepted_risk' => 'Risk accepted'], 'rules' => ['required', 'in:open,in_progress,closed,accepted_risk']],
                     'severity' => ['type' => 'select', 'label' => 'Severity', 'options' => ['' => '—', 'critical' => 'Critical', 'high' => 'High', 'medium' => 'Medium', 'low' => 'Low', 'info' => 'Informational'], 'rules' => ['nullable', 'in:critical,high,medium,low,info']],
                     'performed_on' => ['type' => 'date', 'label' => 'Performed / occurred on', 'rules' => ['nullable', 'date']],
                     'due_on' => ['type' => 'date', 'label' => 'Remediation due', 'rules' => ['nullable', 'date']],
+                    'closed_on' => ['type' => 'date', 'label' => 'Closed on', 'rules' => ['nullable', 'date']],
+                    'responsible_officer' => ['type' => 'text', 'label' => 'Responsible officer', 'rules' => ['nullable', 'string', 'max:255']],
                     'reference' => ['type' => 'text', 'label' => 'Reference (report no., CERT-In ticket)', 'rules' => ['nullable', 'string', 'max:255']],
-                    'summary' => ['type' => 'textarea', 'label' => 'Summary', 'rules' => ['nullable', 'string', 'max:20000']],
+                    'summary' => ['type' => 'textarea', 'label' => 'Summary / finding', 'rules' => ['nullable', 'string', 'max:20000']],
+                    'corrective_action' => ['type' => 'textarea', 'label' => 'Corrective action', 'rules' => ['nullable', 'string', 'max:20000']],
                 ],
             ],
         ];

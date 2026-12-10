@@ -1,5 +1,5 @@
-import { defineComponent, unref, useSSRContext, mergeProps, withCtx, createVNode, openBlock, createBlock, toDisplayString, createCommentVNode, withModifiers, withDirectives, vModelText, createTextVNode, Fragment, renderList, ref, watch, computed, resolveDynamicComponent, reactive, useModel, nextTick, onBeforeUnmount, mergeModels, inject, provide, onMounted, renderSlot, createSSRApp, h } from "vue";
-import { ssrRenderComponent, ssrInterpolate, ssrRenderAttr, ssrIncludeBooleanAttr, ssrRenderList, ssrRenderAttrs, ssrRenderSlot, ssrRenderClass, ssrLooseContain, ssrLooseEqual, ssrRenderVNode, ssrRenderStyle, ssrRenderDynamicModel, renderToString } from "vue/server-renderer";
+import { defineComponent, unref, useSSRContext, mergeProps, withCtx, createVNode, openBlock, createBlock, toDisplayString, createCommentVNode, withModifiers, withDirectives, vModelText, createTextVNode, Fragment, renderList, ref, useModel, watch, nextTick, computed, onBeforeUnmount, mergeModels, inject, reactive, provide, onMounted, resolveDynamicComponent, renderSlot, createSSRApp, h } from "vue";
+import { ssrRenderComponent, ssrInterpolate, ssrRenderAttr, ssrIncludeBooleanAttr, ssrRenderList, ssrRenderAttrs, ssrRenderSlot, ssrRenderClass, ssrRenderStyle, ssrLooseContain, ssrLooseEqual, ssrRenderVNode, ssrRenderDynamicModel, renderToString } from "vue/server-renderer";
 import { usePage, useForm, Head, Link, router, createInertiaApp } from "@inertiajs/vue3";
 import createServer from "@inertiajs/vue3/server";
 const tz = "Asia/Kolkata";
@@ -8,7 +8,7 @@ const fmtDateTime = (d) => fmtDate(d, { day: "numeric", month: "short", year: "n
 const dayParts = (d) => d ? { day: fmtDate(d, { day: "2-digit" }), month: fmtDate(d, { month: "short" }), weekday: fmtDate(d, { weekday: "short" }) } : null;
 const fileSize = (n) => n > 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB";
 const isExternal = (u) => /^https?:\/\//.test(u);
-const _sfc_main$S = /* @__PURE__ */ defineComponent({
+const _sfc_main$Z = /* @__PURE__ */ defineComponent({
   __name: "Account",
   __ssrInlineRender: true,
   props: {
@@ -48,17 +48,17 @@ const _sfc_main$S = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$S = _sfc_main$S.setup;
-_sfc_main$S.setup = (props, ctx) => {
+const _sfc_setup$Z = _sfc_main$Z.setup;
+_sfc_main$Z.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Account.vue");
-  return _sfc_setup$S ? _sfc_setup$S(props, ctx) : void 0;
+  return _sfc_setup$Z ? _sfc_setup$Z(props, ctx) : void 0;
 };
 const __vite_glob_0_0 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$S
+  default: _sfc_main$Z
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$R = /* @__PURE__ */ defineComponent({
+const _sfc_main$Y = /* @__PURE__ */ defineComponent({
   __name: "FareyMotif",
   __ssrInlineRender: true,
   props: {
@@ -97,13 +97,13 @@ const _sfc_main$R = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$R = _sfc_main$R.setup;
-_sfc_main$R.setup = (props, ctx) => {
+const _sfc_setup$Y = _sfc_main$Y.setup;
+_sfc_main$Y.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/FareyMotif.vue");
-  return _sfc_setup$R ? _sfc_setup$R(props, ctx) : void 0;
+  return _sfc_setup$Y ? _sfc_setup$Y(props, ctx) : void 0;
 };
-const _sfc_main$Q = /* @__PURE__ */ defineComponent({
+const _sfc_main$X = /* @__PURE__ */ defineComponent({
   __name: "AuthCard",
   __ssrInlineRender: true,
   props: {
@@ -130,7 +130,7 @@ const _sfc_main$Q = /* @__PURE__ */ defineComponent({
         _: 1
       }, _parent));
       _push(`<main class="relative flex min-h-screen items-center justify-center overflow-hidden bg-ink px-4 py-12">`);
-      _push(ssrRenderComponent(_sfc_main$R, {
+      _push(ssrRenderComponent(_sfc_main$Y, {
         class: "absolute inset-x-0 bottom-0 h-full w-full text-gold-bright/30",
         depth: 6
       }, null, _parent));
@@ -140,13 +140,13 @@ const _sfc_main$Q = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$Q = _sfc_main$Q.setup;
-_sfc_main$Q.setup = (props, ctx) => {
+const _sfc_setup$X = _sfc_main$X.setup;
+_sfc_main$X.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/AuthCard.vue");
-  return _sfc_setup$Q ? _sfc_setup$Q(props, ctx) : void 0;
+  return _sfc_setup$X ? _sfc_setup$X(props, ctx) : void 0;
 };
-const _sfc_main$P = /* @__PURE__ */ defineComponent({
+const _sfc_main$W = /* @__PURE__ */ defineComponent({
   __name: "Login",
   __ssrInlineRender: true,
   props: {
@@ -156,7 +156,7 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
     const form = useForm({ email: "", password: "" });
     const submit = () => form.post(window.location.pathname, { onFinish: () => form.reset("password") });
     return (_ctx, _push, _parent, _attrs) => {
-      _push(ssrRenderComponent(_sfc_main$Q, mergeProps({ title: "Sign in" }, _attrs), {
+      _push(ssrRenderComponent(_sfc_main$X, mergeProps({ title: "Sign in" }, _attrs), {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
           if (_push2) {
             if (__props.status) {
@@ -237,17 +237,17 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$P = _sfc_main$P.setup;
-_sfc_main$P.setup = (props, ctx) => {
+const _sfc_setup$W = _sfc_main$W.setup;
+_sfc_main$W.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Auth/Login.vue");
-  return _sfc_setup$P ? _sfc_setup$P(props, ctx) : void 0;
+  return _sfc_setup$W ? _sfc_setup$W(props, ctx) : void 0;
 };
 const __vite_glob_0_1 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$P
+  default: _sfc_main$W
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$O = /* @__PURE__ */ defineComponent({
+const _sfc_main$V = /* @__PURE__ */ defineComponent({
   __name: "RecoveryCodes",
   __ssrInlineRender: true,
   props: {
@@ -256,7 +256,7 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
   setup(__props) {
     const prefix = "/" + (usePage().url.split("/")[1] ?? "");
     return (_ctx, _push, _parent, _attrs) => {
-      _push(ssrRenderComponent(_sfc_main$Q, mergeProps({ title: "Recovery codes" }, _attrs), {
+      _push(ssrRenderComponent(_sfc_main$X, mergeProps({ title: "Recovery codes" }, _attrs), {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
           if (_push2) {
             if (__props.codes.length) {
@@ -316,17 +316,17 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$O = _sfc_main$O.setup;
-_sfc_main$O.setup = (props, ctx) => {
+const _sfc_setup$V = _sfc_main$V.setup;
+_sfc_main$V.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Auth/RecoveryCodes.vue");
-  return _sfc_setup$O ? _sfc_setup$O(props, ctx) : void 0;
+  return _sfc_setup$V ? _sfc_setup$V(props, ctx) : void 0;
 };
 const __vite_glob_0_2 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$O
+  default: _sfc_main$V
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$N = /* @__PURE__ */ defineComponent({
+const _sfc_main$U = /* @__PURE__ */ defineComponent({
   __name: "TwoFactorChallenge",
   __ssrInlineRender: true,
   props: {
@@ -337,7 +337,7 @@ const _sfc_main$N = /* @__PURE__ */ defineComponent({
     const form = useForm({ code: "", recovery_code: "" });
     const submit = () => form.post(window.location.pathname, { onFinish: () => form.reset() });
     return (_ctx, _push, _parent, _attrs) => {
-      _push(ssrRenderComponent(_sfc_main$Q, mergeProps({
+      _push(ssrRenderComponent(_sfc_main$X, mergeProps({
         title: __props.reauth ? "Confirm it’s you" : "Two-factor authentication"
       }, _attrs), {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
@@ -424,17 +424,17 @@ const _sfc_main$N = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$N = _sfc_main$N.setup;
-_sfc_main$N.setup = (props, ctx) => {
+const _sfc_setup$U = _sfc_main$U.setup;
+_sfc_main$U.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Auth/TwoFactorChallenge.vue");
-  return _sfc_setup$N ? _sfc_setup$N(props, ctx) : void 0;
+  return _sfc_setup$U ? _sfc_setup$U(props, ctx) : void 0;
 };
 const __vite_glob_0_3 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$N
+  default: _sfc_main$U
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$M = /* @__PURE__ */ defineComponent({
+const _sfc_main$T = /* @__PURE__ */ defineComponent({
   __name: "TwoFactorSetup",
   __ssrInlineRender: true,
   props: {
@@ -445,7 +445,7 @@ const _sfc_main$M = /* @__PURE__ */ defineComponent({
     const form = useForm({ code: "" });
     const submit = () => form.post(window.location.pathname);
     return (_ctx, _push, _parent, _attrs) => {
-      _push(ssrRenderComponent(_sfc_main$Q, mergeProps({ title: "Set up two-factor authentication" }, _attrs), {
+      _push(ssrRenderComponent(_sfc_main$X, mergeProps({ title: "Set up two-factor authentication" }, _attrs), {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
           if (_push2) {
             _push2(`<p class="mt-3 text-sm text-ink-soft"${_scopeId}>Two-factor authentication is mandatory for every administrator. Scan this code with an authenticator app (e.g. Google Authenticator, Microsoft Authenticator, FreeOTP, Aegis).</p><div class="mx-auto mt-5 w-56 border border-rule p-2" role="img" aria-label="QR code for authenticator enrolment"${_scopeId}>${__props.qr ?? ""}</div><details class="mt-3 text-sm"${_scopeId}><summary class="cursor-pointer text-ink-soft underline"${_scopeId}>Can’t scan? Enter this key manually</summary><p class="mt-2 break-all font-mono text-ink"${_scopeId}>${ssrInterpolate(__props.secret)}</p></details><form class="mt-6 space-y-3"${_scopeId}><label for="code" class="field-label"${_scopeId}>Enter the 6-digit code shown in the app</label><input id="code"${ssrRenderAttr("value", unref(form).code)} inputmode="numeric" autocomplete="one-time-code" maxlength="7" class="field text-center font-mono text-2xl tracking-[0.4em]" required${_scopeId}>`);
@@ -506,17 +506,17 @@ const _sfc_main$M = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$M = _sfc_main$M.setup;
-_sfc_main$M.setup = (props, ctx) => {
+const _sfc_setup$T = _sfc_main$T.setup;
+_sfc_main$T.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Auth/TwoFactorSetup.vue");
-  return _sfc_setup$M ? _sfc_setup$M(props, ctx) : void 0;
+  return _sfc_setup$T ? _sfc_setup$T(props, ctx) : void 0;
 };
 const __vite_glob_0_4 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$M
+  default: _sfc_main$T
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$L = /* @__PURE__ */ defineComponent({
+const _sfc_main$S = /* @__PURE__ */ defineComponent({
   __name: "Branding",
   __ssrInlineRender: true,
   props: {
@@ -528,7 +528,7 @@ const _sfc_main$L = /* @__PURE__ */ defineComponent({
     usePage().props.admin.prefix;
     const upload = useForm({ file: null, alt: props.current?.alt ?? "Harish-Chandra Research Institute emblem" });
     const alt = useForm({ alt: props.current?.alt ?? "" });
-    const when = (s) => new Date(s).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
+    const when2 = (s) => new Date(s).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
       _push(ssrRenderComponent(unref(Head), { title: "Official emblem · HRI Admin" }, null, _parent));
@@ -539,7 +539,7 @@ const _sfc_main$L = /* @__PURE__ */ defineComponent({
         _push(`<p class="mt-3 text-sm">No emblem uploaded — the placeholder monogram is shown.</p>`);
       }
       if (__props.current) {
-        _push(`<p class="mt-2 text-xs text-ink-muted">${ssrInterpolate(__props.current.width)}×${ssrInterpolate(__props.current.height)} px · ${ssrInterpolate(when(__props.current.uploaded_at))}`);
+        _push(`<p class="mt-2 text-xs text-ink-muted">${ssrInterpolate(__props.current.width)}×${ssrInterpolate(__props.current.height)} px · ${ssrInterpolate(when2(__props.current.uploaded_at))}`);
         if (__props.current.uploaded_by) {
           _push(`<!--[--> · ${ssrInterpolate(__props.current.uploaded_by)}<!--]-->`);
         } else {
@@ -580,7 +580,7 @@ const _sfc_main$L = /* @__PURE__ */ defineComponent({
       if (__props.history.length > 1) {
         _push(`<section class="mt-8" aria-labelledby="hist"><h2 id="hist" class="font-serif text-xl">Previous emblems</h2><ul class="mt-3 grid gap-4 sm:grid-cols-3 lg:grid-cols-5"><!--[-->`);
         ssrRenderList(__props.history, (h2) => {
-          _push(`<li class="card flex flex-col items-center gap-2 p-3 text-center text-xs"><img${ssrRenderAttr("src", h2.url)}${ssrRenderAttr("alt", h2.alt)} class="h-16 w-auto" loading="lazy"><span class="text-ink-muted">${ssrInterpolate(when(h2.uploaded_at))}</span>`);
+          _push(`<li class="card flex flex-col items-center gap-2 p-3 text-center text-xs"><img${ssrRenderAttr("src", h2.url)}${ssrRenderAttr("alt", h2.alt)} class="h-16 w-auto" loading="lazy"><span class="text-ink-muted">${ssrInterpolate(when2(h2.uploaded_at))}</span>`);
           if (__props.current?.path === h2.path) {
             _push(`<span class="font-medium text-success">Active</span>`);
           } else {
@@ -596,17 +596,1681 @@ const _sfc_main$L = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$L = _sfc_main$L.setup;
-_sfc_main$L.setup = (props, ctx) => {
+const _sfc_setup$S = _sfc_main$S.setup;
+_sfc_main$S.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Branding.vue");
-  return _sfc_setup$L ? _sfc_setup$L(props, ctx) : void 0;
+  return _sfc_setup$S ? _sfc_setup$S(props, ctx) : void 0;
 };
 const __vite_glob_0_5 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$L
+  default: _sfc_main$S
 }, Symbol.toStringTag, { value: "Module" }));
+const tone = {
+  compliant: "bg-[#e3f0e5] text-success",
+  certified: "bg-[#e3f0e5] text-success",
+  assessed: "bg-[#e3f0e5] text-success",
+  in_progress: "bg-[#fff4d6] text-[#6b4e00]",
+  assessment_in_progress: "bg-[#fff4d6] text-[#6b4e00]",
+  partial: "bg-[#fff4d6] text-[#6b4e00]",
+  not_verified: "bg-paper text-ink-muted",
+  none: "bg-paper text-ink-muted",
+  not_assessed: "bg-paper text-ink-muted",
+  implemented: "bg-[#e3f0e5] text-success",
+  not_applicable: "bg-paper text-ink-muted",
+  gap: "bg-[#fbe4e1] text-alert",
+  withdrawn: "bg-[#fbe4e1] text-alert",
+  expired: "bg-[#fbe4e1] text-alert",
+  pass: "bg-[#e3f0e5] text-success",
+  warn: "bg-[#fff4d6] text-[#6b4e00]",
+  fail: "bg-[#fbe4e1] text-alert",
+  error: "bg-[#fbe4e1] text-alert",
+  skip: "bg-paper text-ink-muted"
+};
+const tag = "inline-block rounded-sm px-1.5 py-0.5 text-xs font-medium";
+const date = (s) => s ? new Date(s).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "—";
+const when = (s) => s ? new Date(s.replace(" ", "T")).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }) : "—";
+const _sfc_main$R = /* @__PURE__ */ defineComponent({
+  __name: "Checks",
+  __ssrInlineRender: true,
+  props: {
+    labels: {},
+    results: {},
+    runs: {}
+  },
+  setup(__props) {
+    const p = usePage().props.admin.prefix;
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(unref(Head), { title: "Automated compliance checks · HRI Admin" }, null, _parent));
+      _push(`<p class="text-sm">`);
+      _push(ssrRenderComponent(unref(Link), {
+        href: `${unref(p)}/compliance`,
+        class: "link"
+      }, {
+        default: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`← Compliance &amp; certifications`);
+          } else {
+            return [
+              createTextVNode("← Compliance & certifications")
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(`</p><div class="mt-2 flex flex-wrap items-end justify-between gap-3"><h1 class="font-serif text-3xl">Automated compliance checks</h1><button type="button" class="btn btn-primary">Run checks now</button></div><p class="mt-2 max-w-3xl rounded-sm border-l-4 border-gold bg-paper p-3 text-sm"> These checks run every night at 02:30 IST against the live website. They detect common, machine-testable problems only. They are <strong>monitoring indicators, not a formal or independent assessment</strong>, and they never change a standard&#39;s compliance or certification status. WCAG conformance in particular needs manual testing with keyboard and screen readers. </p>`);
+      if (__props.results.length) {
+        _push(`<p class="mt-4 text-sm text-ink-muted">Latest run: ${ssrInterpolate(unref(when)(__props.results[0].created_at))} against ${ssrInterpolate(__props.results[0].target)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<ul class="mt-4 space-y-3"><!--[-->`);
+      ssrRenderList(__props.results, (r) => {
+        _push(`<li class="card p-4"><div class="flex flex-wrap items-start gap-3"><span class="${ssrRenderClass([[unref(tag), unref(tone)[r.status]], "w-12 text-center uppercase"])}">${ssrInterpolate(r.status)}</span><div class="min-w-0 grow"><h2 class="font-medium">${ssrInterpolate(__props.labels[r.check] ?? r.check)}</h2><p class="text-sm">${ssrInterpolate(r.summary)}</p>`);
+        if (r.details && Object.values(r.details).some((v) => Array.isArray(v) ? v.length : v)) {
+          _push(`<details class="mt-2 text-xs"><summary class="cursor-pointer">Details</summary><pre class="mt-2 max-h-80 overflow-auto whitespace-pre-wrap bg-paper p-2">${ssrInterpolate(JSON.stringify(r.details, null, 2))}</pre></details>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div></div></li>`);
+      });
+      _push(`<!--]-->`);
+      if (!__props.results.length) {
+        _push(`<li class="text-ink-muted">No checks have run yet. Select “Run checks now” or wait for the nightly run.</li>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</ul>`);
+      if (__props.runs.length > 1) {
+        _push(`<section class="mt-8" aria-labelledby="hist"><h2 id="hist" class="font-serif text-xl">Recent runs</h2><ul class="mt-2 text-sm"><!--[-->`);
+        ssrRenderList(__props.runs, (r) => {
+          _push(`<li>${ssrInterpolate(unref(when)(r.at))} — ${ssrInterpolate(r.fail)} failed, ${ssrInterpolate(r.warn)} warnings</li>`);
+        });
+        _push(`<!--]--></ul></section>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<!--]-->`);
+    };
+  }
+});
+const _sfc_setup$R = _sfc_main$R.setup;
+_sfc_main$R.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Compliance/Checks.vue");
+  return _sfc_setup$R ? _sfc_setup$R(props, ctx) : void 0;
+};
+const __vite_glob_0_6 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$R
+}, Symbol.toStringTag, { value: "Module" }));
+function xsrf() {
+  const m = document.cookie.match(/(?:^|;\s*)XSRF-TOKEN=([^;]+)/);
+  return m ? decodeURIComponent(m[1]) : "";
+}
+class ApiError extends Error {
+  constructor(message, errors = {}, status = 0) {
+    super(message);
+    this.errors = errors;
+    this.status = status;
+  }
+  errors;
+  status;
+}
+async function api(url, init = {}) {
+  const isForm = init.body instanceof FormData;
+  const res = await fetch(url, {
+    method: init.method ?? "GET",
+    credentials: "same-origin",
+    headers: {
+      Accept: "application/json",
+      "X-Requested-With": "XMLHttpRequest",
+      "X-XSRF-TOKEN": xsrf(),
+      ...init.body && !isForm ? { "Content-Type": "application/json" } : {}
+    },
+    body: init.body ? isForm ? init.body : JSON.stringify(init.body) : void 0
+  });
+  if (res.status === 204) return void 0;
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const errs = data?.errors ?? {};
+    const first = Object.values(errs)[0]?.[0];
+    throw new ApiError(first ?? data?.message ?? (res.status === 419 ? "Your session expired. Reload the page." : `Request failed (${res.status}).`), errs, res.status);
+  }
+  return data;
+}
+const _sfc_main$Q = /* @__PURE__ */ defineComponent({
+  __name: "MediaPicker",
+  __ssrInlineRender: true,
+  props: /* @__PURE__ */ mergeModels({
+    multiple: { type: Boolean, default: false },
+    category: { default: null },
+    startTab: { default: "library" },
+    title: { default: "Choose an image" }
+  }, {
+    "open": { type: Boolean, ...{ default: false } },
+    "openModifiers": {}
+  }),
+  emits: /* @__PURE__ */ mergeModels(["select"], ["update:open"]),
+  setup(__props, { emit: __emit }) {
+    const props = __props;
+    const open = useModel(__props, "open");
+    const base = `${usePage().props.admin.prefix}/media`;
+    const dlg = ref();
+    const tab = ref(props.startTab);
+    const q = ref("");
+    const cat = ref("");
+    const items = ref([]);
+    const next = ref(1);
+    const loading = ref(false);
+    const error = ref("");
+    const chosen = ref(/* @__PURE__ */ new Map());
+    const categories = ref([]);
+    const status = ref("");
+    const pending = ref([]);
+    const uploadCat = ref("");
+    const uploading = ref(false);
+    let timer;
+    async function load(reset = false) {
+      if (reset) {
+        items.value = [];
+        next.value = 1;
+      }
+      if (!next.value || loading.value) return;
+      loading.value = true;
+      error.value = "";
+      try {
+        const params = new URLSearchParams({ page: String(next.value), pickable: "1", q: q.value, ...cat.value ? { category: cat.value } : {}, ...categories.value.length ? {} : { with_categories: "1" } });
+        const r = await api(`${base}?${params}`);
+        if (r.categories) {
+          categories.value = r.categories;
+          const def = r.categories.find((c) => c.slug === props.category);
+          if (def && !uploadCat.value) uploadCat.value = String(def.id);
+          if (def && !cat.value && reset) {
+            cat.value = String(def.id);
+            loading.value = false;
+            return;
+          }
+        }
+        items.value.push(...r.data);
+        next.value = r.next;
+        status.value = `${r.total} image${r.total === 1 ? "" : "s"} found`;
+      } catch (e) {
+        error.value = e.message;
+      } finally {
+        loading.value = false;
+      }
+    }
+    watch([q, cat], () => {
+      clearTimeout(timer);
+      timer = window.setTimeout(() => load(true), 300);
+    });
+    watch(open, async (v) => {
+      if (v) {
+        tab.value = props.startTab;
+        chosen.value = /* @__PURE__ */ new Map();
+        error.value = "";
+        await nextTick();
+        dlg.value?.showModal();
+        if (!items.value.length) load(true);
+      } else if (dlg.value?.open) dlg.value.close();
+    });
+    const canUpload = computed(() => pending.value.length > 0 && pending.value.every((p) => p.decorative || p.alt.trim().length >= 3));
+    onBeforeUnmount(() => pending.value.forEach((p) => URL.revokeObjectURL(p.url)));
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<dialog${ssrRenderAttrs(mergeProps({
+        ref_key: "dlg",
+        ref: dlg,
+        class: "m-auto w-[min(72rem,96vw)] max-h-[92vh] border border-rule bg-white p-0 text-ink shadow-2xl backdrop:bg-ink/60",
+        "aria-labelledby": "mp-title"
+      }, _attrs))}><div class="flex items-center justify-between border-b border-rule bg-paper-deep px-5 py-3"><h2 id="mp-title" class="font-serif text-xl">${ssrInterpolate(__props.title)}</h2><button type="button" class="btn btn-ghost px-3 py-1">Close<span class="sr-only"> image picker</span></button></div><div class="flex gap-1 border-b border-rule px-5 pt-3" role="tablist"><button type="button" role="tab"${ssrRenderAttr("aria-selected", tab.value === "library")} class="${ssrRenderClass([tab.value === "library" ? "border-b-2 border-ink" : "text-ink-muted", "px-4 py-2 text-sm font-medium"])}">Media Library</button><button type="button" role="tab"${ssrRenderAttr("aria-selected", tab.value === "upload")} class="${ssrRenderClass([tab.value === "upload" ? "border-b-2 border-ink" : "text-ink-muted", "px-4 py-2 text-sm font-medium"])}">Upload new</button></div><p class="sr-only" aria-live="polite">${ssrInterpolate(status.value)}</p>`);
+      if (error.value) {
+        _push(`<p class="mx-5 mt-3 border-l-4 border-alert bg-[#fbeeec] p-3 text-sm" role="alert">${ssrInterpolate(error.value)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div class="p-5" style="${ssrRenderStyle(tab.value === "library" ? null : { display: "none" })}"><div class="flex flex-wrap gap-3"><div class="grow"><label for="mp-q" class="sr-only">Search images</label><input id="mp-q"${ssrRenderAttr("value", q.value)} type="search" class="field" placeholder="Search by title, alt text, file name, tag or where it is used…"></div><div><label for="mp-c" class="sr-only">Category</label><select id="mp-c" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(cat.value) ? ssrLooseContain(cat.value, "") : ssrLooseEqual(cat.value, "")) ? " selected" : ""}>All categories</option><!--[-->`);
+      ssrRenderList(categories.value, (c) => {
+        _push(`<option${ssrRenderAttr("value", String(c.id))}${ssrIncludeBooleanAttr(Array.isArray(cat.value) ? ssrLooseContain(cat.value, String(c.id)) : ssrLooseEqual(cat.value, String(c.id))) ? " selected" : ""}>${ssrInterpolate(c.name)}</option>`);
+      });
+      _push(`<!--]--></select></div></div><ul class="mt-4 grid max-h-[55vh] grid-cols-2 gap-3 overflow-y-auto sm:grid-cols-4 lg:grid-cols-6" aria-label="Library images"><!--[-->`);
+      ssrRenderList(items.value, (m) => {
+        _push(`<li><button type="button" class="${ssrRenderClass([chosen.value.has(m.id) ? "border-ink" : "border-transparent hover:border-rule", "group relative block w-full border-2 text-left focus-visible:outline-offset-2"])}"${ssrRenderAttr("aria-pressed", chosen.value.has(m.id))}${ssrRenderAttr("title", m.title ?? "")}><img${ssrRenderAttr("src", m.thumb ?? "")} alt="" loading="lazy" class="aspect-square w-full bg-paper-deep object-cover"><span class="block truncate px-1 py-1 text-xs">${ssrInterpolate(m.title || "Untitled")}</span><span class="sr-only">${ssrInterpolate(m.alt ? `Alternative text: ${m.alt}` : "No alternative text")}</span>`);
+        if (m.needs_alt) {
+          _push(`<span class="absolute left-1 top-1 bg-alert px-1 text-[10px] font-semibold text-white">No alt text</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (chosen.value.has(m.id)) {
+          _push(`<span class="absolute right-1 top-1 bg-ink px-1.5 text-xs text-white" aria-hidden="true">✓</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</button></li>`);
+      });
+      _push(`<!--]--></ul>`);
+      if (!loading.value && !items.value.length) {
+        _push(`<p class="mt-6 text-sm text-ink-muted">No images found. Use “Upload new” to add one.</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div class="mt-4 flex items-center gap-3">`);
+      if (next.value) {
+        _push(`<button type="button" class="btn btn-ghost"${ssrIncludeBooleanAttr(loading.value) ? " disabled" : ""}>${ssrInterpolate(loading.value ? "Loading…" : "Load more")}</button>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.multiple) {
+        _push(`<!--[--><span class="ml-auto text-sm">${ssrInterpolate(chosen.value.size)} selected</span><button type="button" class="btn btn-primary"${ssrIncludeBooleanAttr(!chosen.value.size) ? " disabled" : ""}>Use selected</button><!--]-->`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div></div><div class="p-5" style="${ssrRenderStyle(tab.value === "upload" ? null : { display: "none" })}"><label class="flex cursor-pointer flex-col items-center justify-center border-2 border-dashed border-rule bg-paper p-6 text-center hover:border-ink"><span class="font-medium">Drop images here or <span class="link">choose files</span></span><span class="mt-1 text-xs text-ink-muted">JPEG, PNG, WebP or GIF · up to 15 MB each${ssrInterpolate(__props.multiple ? " · several at once" : "")}</span><input type="file" class="sr-only" accept=".jpg,.jpeg,.png,.webp,.gif"${ssrIncludeBooleanAttr(__props.multiple) ? " multiple" : ""}></label>`);
+      if (pending.value.length) {
+        _push(`<div class="mt-4 max-h-[48vh] space-y-3 overflow-y-auto"><!--[-->`);
+        ssrRenderList(pending.value, (p, i) => {
+          _push(`<div class="grid gap-3 border border-rule p-3 md:grid-cols-[7rem_1fr]"><img${ssrRenderAttr("src", p.url)} alt="" class="h-28 w-28 bg-paper-deep object-contain"><div class="grid gap-2 md:grid-cols-2"><p class="text-xs text-ink-muted md:col-span-2">${ssrInterpolate(p.file.name)} · ${ssrInterpolate(unref(fileSize)(p.file.size))}</p><div class="md:col-span-2"><label${ssrRenderAttr("for", `mp-alt-${i}`)} class="field-label">Alternative text`);
+          if (!p.decorative) {
+            _push(`<span class="text-alert" aria-hidden="true"> *</span>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</label><input${ssrRenderAttr("id", `mp-alt-${i}`)}${ssrRenderAttr("value", p.alt)} class="field"${ssrIncludeBooleanAttr(p.decorative) ? " disabled" : ""}${ssrIncludeBooleanAttr(!p.decorative) ? " required" : ""} maxlength="500" placeholder="Describe what the image shows, e.g. “Prof. A. Sen lecturing in the main auditorium”"></div><label class="flex items-center gap-2 text-sm md:col-span-2"><input${ssrIncludeBooleanAttr(Array.isArray(p.decorative) ? ssrLooseContain(p.decorative, null) : p.decorative) ? " checked" : ""} type="checkbox" class="accent-ink"> Decorative only (conveys no information; screen readers skip it)</label><div><label${ssrRenderAttr("for", `mp-t-${i}`)} class="field-label">Title</label><input${ssrRenderAttr("id", `mp-t-${i}`)}${ssrRenderAttr("value", p.title)} class="field" maxlength="255"></div><div><label${ssrRenderAttr("for", `mp-cr-${i}`)} class="field-label">Credit / copyright</label><input${ssrRenderAttr("id", `mp-cr-${i}`)}${ssrRenderAttr("value", p.credit)} class="field" maxlength="500" placeholder="e.g. Photo: HRI / A. Kumar"></div><div class="md:col-span-2"><label${ssrRenderAttr("for", `mp-ca-${i}`)} class="field-label">Caption</label><input${ssrRenderAttr("id", `mp-ca-${i}`)}${ssrRenderAttr("value", p.caption)} class="field" maxlength="1000"></div>`);
+          if (p.err) {
+            _push(`<p class="field-error md:col-span-2" role="alert">${ssrInterpolate(p.err)}</p>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`<button type="button" class="justify-self-start text-xs text-alert underline">Remove</button></div></div>`);
+        });
+        _push(`<!--]--></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div class="mt-4 flex flex-wrap items-end gap-3"><div><label for="mp-uc" class="field-label">Category</label><select id="mp-uc" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(uploadCat.value) ? ssrLooseContain(uploadCat.value, "") : ssrLooseEqual(uploadCat.value, "")) ? " selected" : ""}>—</option><!--[-->`);
+      ssrRenderList(categories.value, (c) => {
+        _push(`<option${ssrRenderAttr("value", String(c.id))}${ssrIncludeBooleanAttr(Array.isArray(uploadCat.value) ? ssrLooseContain(uploadCat.value, String(c.id)) : ssrLooseEqual(uploadCat.value, String(c.id))) ? " selected" : ""}>${ssrInterpolate(c.name)}</option>`);
+      });
+      _push(`<!--]--></select></div><button type="button" class="btn btn-primary ml-auto"${ssrIncludeBooleanAttr(!canUpload.value || uploading.value) ? " disabled" : ""}>${ssrInterpolate(uploading.value ? "Uploading…" : `Upload ${pending.value.length || ""} and use`)}</button></div>`);
+      if (pending.value.length && !canUpload.value) {
+        _push(`<p class="mt-2 text-xs text-ink-muted">Each image needs alternative text (at least 3 characters) or must be marked decorative.</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div></dialog>`);
+    };
+  }
+});
+const _sfc_setup$Q = _sfc_main$Q.setup;
+_sfc_main$Q.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/MediaPicker.vue");
+  return _sfc_setup$Q ? _sfc_setup$Q(props, ctx) : void 0;
+};
+const _sfc_main$P = /* @__PURE__ */ defineComponent({
+  __name: "MediaDetailsDialog",
+  __ssrInlineRender: true,
+  props: /* @__PURE__ */ mergeModels({
+    item: {}
+  }, {
+    "open": { type: Boolean, ...{ default: false } },
+    "openModifiers": {}
+  }),
+  emits: /* @__PURE__ */ mergeModels(["updated"], ["update:open"]),
+  setup(__props, { emit: __emit }) {
+    const props = __props;
+    const open = useModel(__props, "open");
+    const prefix = usePage().props.admin.prefix;
+    const dlg = ref();
+    const form = ref({ title: "", alt: "", is_decorative: false, caption: "", credit: "", source: "", focal_x: 50, focal_y: 50 });
+    const error = ref("");
+    const saving = ref(false);
+    watch(open, async (v) => {
+      if (v) {
+        const i = props.item;
+        form.value = { title: i.title ?? "", alt: i.alt ?? "", is_decorative: i.is_decorative, caption: i.caption ?? "", credit: i.credit ?? "", source: i.source ?? "", focal_x: i.focal_x, focal_y: i.focal_y };
+        error.value = "";
+        await nextTick();
+        dlg.value?.showModal();
+      } else dlg.value?.close();
+    });
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<dialog${ssrRenderAttrs(mergeProps({
+        ref_key: "dlg",
+        ref: dlg,
+        class: "m-auto w-[min(44rem,96vw)] border border-rule bg-white p-0 backdrop:bg-ink/60",
+        "aria-labelledby": "md-t"
+      }, _attrs))}><form class="grid gap-3 p-5"><h2 id="md-t" class="font-serif text-xl">Image details</h2><p class="text-xs text-ink-muted">Changes apply wherever this image is used (${ssrInterpolate(__props.item.usages ?? "n/a")} place(s)).</p><div><p class="field-label">Focal point <span class="font-normal text-ink-muted">(click the image; keeps the subject visible when cropped to fit)</span></p><div class="relative inline-block cursor-crosshair"><img${ssrRenderAttr("src", __props.item.preview ?? __props.item.thumb ?? "")} alt="" class="max-h-56 w-auto"><span class="pointer-events-none absolute h-5 w-5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-gold/80 shadow" style="${ssrRenderStyle({ left: `${form.value.focal_x}%`, top: `${form.value.focal_y}%` })}" aria-hidden="true"></span></div><div class="mt-1 flex gap-3 text-sm"><label>X % <input${ssrRenderAttr("value", form.value.focal_x)} type="number" min="0" max="100" class="field w-20"></label><label>Y % <input${ssrRenderAttr("value", form.value.focal_y)} type="number" min="0" max="100" class="field w-20"></label></div></div><div><label for="md-alt" class="field-label">Alternative text`);
+      if (!form.value.is_decorative) {
+        _push(`<span class="text-alert" aria-hidden="true"> *</span>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</label><input id="md-alt"${ssrRenderAttr("value", form.value.alt)} class="field" maxlength="500"${ssrIncludeBooleanAttr(form.value.is_decorative) ? " disabled" : ""}></div><label class="flex items-center gap-2 text-sm"><input${ssrIncludeBooleanAttr(Array.isArray(form.value.is_decorative) ? ssrLooseContain(form.value.is_decorative, null) : form.value.is_decorative) ? " checked" : ""} type="checkbox" class="accent-ink"> Decorative only</label><div class="grid gap-3 md:grid-cols-2"><div><label for="md-ti" class="field-label">Title</label><input id="md-ti"${ssrRenderAttr("value", form.value.title)} class="field" maxlength="255"></div><div><label for="md-cr" class="field-label">Credit / copyright</label><input id="md-cr"${ssrRenderAttr("value", form.value.credit)} class="field" maxlength="500"></div><div class="md:col-span-2"><label for="md-ca" class="field-label">Caption</label><input id="md-ca"${ssrRenderAttr("value", form.value.caption)} class="field" maxlength="1000"></div><div class="md:col-span-2"><label for="md-so" class="field-label">Photographer / source</label><input id="md-so"${ssrRenderAttr("value", form.value.source)} class="field" maxlength="500"></div></div>`);
+      if (error.value) {
+        _push(`<p class="field-error" role="alert">${ssrInterpolate(error.value)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div class="flex flex-wrap items-center gap-2"><button class="btn btn-primary"${ssrIncludeBooleanAttr(saving.value) ? " disabled" : ""}>Save</button><button type="button" class="btn btn-ghost">Cancel</button><a${ssrRenderAttr("href", `${unref(prefix)}/media/${__props.item.id}`)} target="_blank" class="link ml-auto text-sm">Crop, replace or view usage in the Media Library ↗</a></div></form></dialog>`);
+    };
+  }
+});
+const _sfc_setup$P = _sfc_main$P.setup;
+_sfc_main$P.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/MediaDetailsDialog.vue");
+  return _sfc_setup$P ? _sfc_setup$P(props, ctx) : void 0;
+};
+const KEY = /* @__PURE__ */ Symbol("mediaMap");
+function provideMediaMap(initial = {}) {
+  const map = reactive({ ...initial });
+  provide(KEY, map);
+  return map;
+}
+function useMediaMap(prefix) {
+  const map = inject(KEY, reactive({}));
+  const pending = /* @__PURE__ */ new Set();
+  async function ensure(ids) {
+    const missing = ids.filter((i) => i && !map[i] && !pending.has(i));
+    if (!missing.length) return;
+    missing.forEach((i) => pending.add(i));
+    const r = await api(`${prefix}/media/lookup?ids=${missing.join(",")}`).catch(() => ({}));
+    Object.assign(map, r);
+  }
+  const put = (items) => items.forEach((m) => map[m.id] = m);
+  return { map, ensure, put };
+}
+const _sfc_main$O = /* @__PURE__ */ defineComponent({
+  __name: "MediaField",
+  __ssrInlineRender: true,
+  props: /* @__PURE__ */ mergeModels({
+    id: {},
+    label: {},
+    required: { type: Boolean },
+    category: {},
+    help: {},
+    error: {}
+  }, {
+    "modelValue": {},
+    "modelModifiers": {}
+  }),
+  emits: ["update:modelValue"],
+  setup(__props) {
+    const model = useModel(__props, "modelValue");
+    const prefix = usePage().props.admin.prefix;
+    const { map, ensure, put } = useMediaMap(prefix);
+    const picker = ref(false);
+    const startTab = ref("library");
+    const details = ref(false);
+    ref();
+    const item = computed(() => typeof model.value === "number" || typeof model.value === "string" && /^\d+$/.test(model.value) ? map[Number(model.value)] ?? null : null);
+    const legacy = computed(() => typeof model.value === "string" && !/^\d+$/.test(model.value) ? model.value : null);
+    onMounted(() => item.value === null && model.value && !legacy.value && ensure([Number(model.value)]));
+    watch(model, (v) => v && !legacy.value && ensure([Number(v)]));
+    const pick = (items) => {
+      if (items[0]) {
+        put(items);
+        model.value = items[0].id;
+      }
+    };
+    const updated = (m) => put([m]);
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<div${ssrRenderAttrs(mergeProps({
+        id: __props.id,
+        role: "group",
+        "aria-labelledby": `${__props.id}-l`,
+        "aria-describedby": [__props.help && `${__props.id}-h`, __props.error && `${__props.id}-e`].filter(Boolean).join(" ") || void 0
+      }, _attrs))}><p${ssrRenderAttr("id", `${__props.id}-l`)} class="field-label">${ssrInterpolate(__props.label)}`);
+      if (__props.required) {
+        _push(`<span class="text-alert" aria-hidden="true"> *</span>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</p><div class="flex flex-wrap items-start gap-4 border border-rule bg-paper p-3"><div class="h-28 w-28 shrink-0 bg-paper-deep">`);
+      if (item.value?.thumb) {
+        _push(`<img${ssrRenderAttr("src", item.value.thumb)}${ssrRenderAttr("alt", item.value.alt ?? "")} class="h-28 w-28 object-cover">`);
+      } else if (legacy.value) {
+        _push(`<img${ssrRenderAttr("src", legacy.value)} alt="" class="h-28 w-28 object-cover">`);
+      } else {
+        _push(`<span class="flex h-full items-center justify-center text-xs text-ink-muted">No image</span>`);
+      }
+      _push(`</div><div class="min-w-0 grow text-sm">`);
+      if (item.value) {
+        _push(`<!--[--><p class="font-medium">${ssrInterpolate(item.value.title || "Untitled image")}</p><p class="text-ink-muted">${ssrInterpolate(item.value.width)}×${ssrInterpolate(item.value.height)} px`);
+        if (item.value.category) {
+          _push(`<span> · ${ssrInterpolate(item.value.category)}</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</p><p class="mt-1"><span class="text-ink-muted">Alt text:</span> ${ssrInterpolate(item.value.is_decorative ? "(decorative)" : item.value.alt || "—")}</p>`);
+        if (item.value.needs_alt) {
+          _push(`<p class="mt-1 font-medium text-alert">Add alternative text before saving.</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`<!--]-->`);
+      } else if (legacy.value) {
+        _push(`<p class="text-ink-muted">Legacy image <code class="break-all">${ssrInterpolate(legacy.value)}</code> — choose a library image to replace it.</p>`);
+      } else if (model.value) {
+        _push(`<p class="text-ink-muted">Loading…</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div class="mt-2 flex flex-wrap gap-2"><button type="button" class="btn btn-ghost px-2 py-1 text-xs">Upload new image</button><button type="button" class="btn btn-ghost px-2 py-1 text-xs">${ssrInterpolate(model.value ? "Replace…" : "Select from Media Library")}</button>`);
+      if (item.value) {
+        _push(`<!--[--><button type="button" class="btn btn-ghost px-2 py-1 text-xs">Preview</button><button type="button" class="btn btn-ghost px-2 py-1 text-xs">Edit image details</button><!--]-->`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (model.value) {
+        _push(`<button type="button" class="px-2 py-1 text-xs text-alert underline">Remove</button>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div></div></div>`);
+      if (__props.help) {
+        _push(`<p${ssrRenderAttr("id", `${__props.id}-h`)} class="mt-1 text-xs text-ink-muted">${ssrInterpolate(__props.help)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.error) {
+        _push(`<p${ssrRenderAttr("id", `${__props.id}-e`)} class="field-error" role="alert">${ssrInterpolate(__props.error)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(ssrRenderComponent(_sfc_main$Q, {
+        open: picker.value,
+        "onUpdate:open": ($event) => picker.value = $event,
+        category: __props.category,
+        "start-tab": startTab.value,
+        title: __props.label,
+        onSelect: pick
+      }, null, _parent));
+      if (item.value) {
+        _push(ssrRenderComponent(_sfc_main$P, {
+          open: details.value,
+          "onUpdate:open": ($event) => details.value = $event,
+          item: item.value,
+          onUpdated: updated
+        }, null, _parent));
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<dialog class="m-auto max-w-[94vw] border border-rule bg-white p-3 backdrop:bg-ink/70"${ssrRenderAttr("aria-label", `Preview: ${item.value?.title ?? "image"}`)}>`);
+      if (item.value?.preview) {
+        _push(`<img${ssrRenderAttr("src", item.value.preview)}${ssrRenderAttr("alt", item.value.alt ?? "")} class="max-h-[80vh] w-auto">`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<form method="dialog" class="mt-2 text-right"><button class="btn btn-ghost px-3 py-1">Close preview</button></form></dialog></div>`);
+    };
+  }
+});
+const _sfc_setup$O = _sfc_main$O.setup;
+_sfc_main$O.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/MediaField.vue");
+  return _sfc_setup$O ? _sfc_setup$O(props, ctx) : void 0;
+};
+const _sfc_main$N = /* @__PURE__ */ defineComponent({
+  __name: "EvidenceUpload",
+  __ssrInlineRender: true,
+  props: {
+    kinds: {},
+    standards: {},
+    records: {},
+    standardId: {},
+    kind: {},
+    supersedes: {},
+    accept: {},
+    idPrefix: {}
+  },
+  emits: ["done"],
+  setup(__props, { emit: __emit }) {
+    const props = __props;
+    usePage().props.admin.prefix;
+    const id = (s) => `${props.idPrefix ?? "ev"}-${s}`;
+    const form = useForm({
+      kind: props.kind ?? "",
+      title: props.supersedes?.title ?? "",
+      standard_id: props.standardId ?? null,
+      compliance_record_id: null,
+      supersedes_id: props.supersedes?.id ?? null,
+      assessed_on: "",
+      agency: "",
+      responsible_officer: "",
+      notes: "",
+      file: null
+    });
+    watch(() => props.supersedes, (s) => {
+      form.supersedes_id = s?.id ?? null;
+      if (s) form.title = s.title;
+    });
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<form${ssrRenderAttrs(mergeProps({ class: "grid gap-3 sm:grid-cols-2" }, _attrs))}>`);
+      if (__props.supersedes) {
+        _push(`<p class="sm:col-span-2 rounded-sm bg-paper p-2 text-sm" role="status"> Uploading <strong>version ${ssrInterpolate(__props.supersedes.version + 1)}</strong> of “${ssrInterpolate(__props.supersedes.title)}”. Version ${ssrInterpolate(__props.supersedes.version)} stays available. </p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (!__props.supersedes) {
+        _push(`<div><label${ssrRenderAttr("for", id("kind"))} class="field-label">Type of evidence</label><select${ssrRenderAttr("id", id("kind"))} class="field" required${ssrRenderAttr("aria-invalid", !!unref(form).errors.kind)}><option value="" disabled${ssrIncludeBooleanAttr(Array.isArray(unref(form).kind) ? ssrLooseContain(unref(form).kind, "") : ssrLooseEqual(unref(form).kind, "")) ? " selected" : ""}>Choose…</option><!--[-->`);
+        ssrRenderList(__props.kinds, (l, k) => {
+          _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(form).kind) ? ssrLooseContain(unref(form).kind, k) : ssrLooseEqual(unref(form).kind, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+        });
+        _push(`<!--]--></select>`);
+        if (unref(form).errors.kind) {
+          _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.kind)}</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div><label${ssrRenderAttr("for", id("title"))} class="field-label">Title</label><input${ssrRenderAttr("id", id("title"))}${ssrRenderAttr("value", unref(form).title)} class="field" required maxlength="255"${ssrRenderAttr("aria-invalid", !!unref(form).errors.title)}>`);
+      if (unref(form).errors.title) {
+        _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.title)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div>`);
+      if (__props.standards && !__props.supersedes) {
+        _push(`<div><label${ssrRenderAttr("for", id("std"))} class="field-label">Related standard</label><select${ssrRenderAttr("id", id("std"))} class="field"><option${ssrRenderAttr("value", null)}${ssrIncludeBooleanAttr(Array.isArray(unref(form).standard_id) ? ssrLooseContain(unref(form).standard_id, null) : ssrLooseEqual(unref(form).standard_id, null)) ? " selected" : ""}>— none —</option><!--[-->`);
+        ssrRenderList(__props.standards, (l, k) => {
+          _push(`<option${ssrRenderAttr("value", Number(k))}${ssrIncludeBooleanAttr(Array.isArray(unref(form).standard_id) ? ssrLooseContain(unref(form).standard_id, Number(k)) : ssrLooseEqual(unref(form).standard_id, Number(k))) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+        });
+        _push(`<!--]--></select></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.records && !__props.supersedes) {
+        _push(`<div><label${ssrRenderAttr("for", id("rec"))} class="field-label">Related finding / corrective action</label><select${ssrRenderAttr("id", id("rec"))} class="field"><option${ssrRenderAttr("value", null)}${ssrIncludeBooleanAttr(Array.isArray(unref(form).compliance_record_id) ? ssrLooseContain(unref(form).compliance_record_id, null) : ssrLooseEqual(unref(form).compliance_record_id, null)) ? " selected" : ""}>— none —</option><!--[-->`);
+        ssrRenderList(__props.records, (l, k) => {
+          _push(`<option${ssrRenderAttr("value", Number(k))}${ssrIncludeBooleanAttr(Array.isArray(unref(form).compliance_record_id) ? ssrLooseContain(unref(form).compliance_record_id, Number(k)) : ssrLooseEqual(unref(form).compliance_record_id, Number(k))) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+        });
+        _push(`<!--]--></select></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div><label${ssrRenderAttr("for", id("date"))} class="field-label">Assessment / report date</label><input${ssrRenderAttr("id", id("date"))}${ssrRenderAttr("value", unref(form).assessed_on)} type="date" class="field"></div><div><label${ssrRenderAttr("for", id("agency"))} class="field-label">Agency / auditor</label><input${ssrRenderAttr("id", id("agency"))}${ssrRenderAttr("value", unref(form).agency)} class="field" maxlength="255"></div><div><label${ssrRenderAttr("for", id("officer"))} class="field-label">Responsible officer</label><input${ssrRenderAttr("id", id("officer"))}${ssrRenderAttr("value", unref(form).responsible_officer)} class="field" maxlength="255"></div><div class="sm:col-span-2"><label${ssrRenderAttr("for", id("notes"))} class="field-label">Notes</label><textarea${ssrRenderAttr("id", id("notes"))} rows="2" class="field" maxlength="4000">${ssrInterpolate(unref(form).notes)}</textarea></div><div class="sm:col-span-2"><label${ssrRenderAttr("for", id("file"))} class="field-label">File</label><input${ssrRenderAttr("id", id("file"))} type="file" class="field" required${ssrRenderAttr("accept", __props.accept ?? ".pdf,.docx,.xlsx,.odt,.ods,.csv,.txt,.png,.jpg,.jpeg")}${ssrRenderAttr("aria-describedby", id("fh"))}${ssrRenderAttr("aria-invalid", !!unref(form).errors.file)}><p${ssrRenderAttr("id", id("fh"))} class="mt-1 text-xs text-ink-muted">Stored privately, scanned for malware and fingerprinted (SHA-256). Certificates must be PDF.</p>`);
+      if (unref(form).errors.file) {
+        _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.file)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><div class="sm:col-span-2"><button class="btn btn-primary"${ssrIncludeBooleanAttr(unref(form).processing) ? " disabled" : ""}>${ssrInterpolate(__props.supersedes ? "Upload new version" : "Upload evidence")}</button></div></form>`);
+    };
+  }
+});
+const _sfc_setup$N = _sfc_main$N.setup;
+_sfc_main$N.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/EvidenceUpload.vue");
+  return _sfc_setup$N ? _sfc_setup$N(props, ctx) : void 0;
+};
+const _sfc_main$M = /* @__PURE__ */ defineComponent({
+  __name: "Edit",
+  __ssrInlineRender: true,
+  props: {
+    standard: {},
+    requirements: {},
+    evidence: {},
+    certificates: {},
+    records: {},
+    history: {},
+    revisions: {},
+    checks: {},
+    options: {},
+    can: {}
+  },
+  setup(__props) {
+    const props = __props;
+    const p = usePage().props.admin.prefix;
+    const s = props.standard;
+    const isNew = !s;
+    const displayOnly = !props.can.manage && props.can.display;
+    const lock = (field) => !props.can.manage && !(props.can.display && ["short_name", "description", "display_order", "show_in_footer", "show_on_page", "details_url"].includes(field));
+    const form = useForm({
+      key: "",
+      name: s?.name ?? "",
+      short_name: s?.short_name ?? "",
+      issuing_authority: s?.issuing_authority ?? "",
+      version: s?.version ?? "",
+      category: s?.category ?? "government",
+      jurisdiction: s?.jurisdiction ?? "india",
+      applicability: s?.applicability ?? "mandatory",
+      applicability_note: s?.applicability_note ?? "",
+      description: s?.description ?? "",
+      compliance_status: s?.compliance_status ?? "not_verified",
+      effective_on: s?.effective_on ?? "",
+      verification_url: s?.verification_url ?? "",
+      details_url: s?.details_url ?? "",
+      display_order: s?.display_order ?? 100,
+      show_in_footer: s?.show_in_footer ?? false,
+      show_on_page: s?.show_on_page ?? true,
+      show_badge: s?.show_badge ?? false,
+      badge_media_id: s?.badge_media_id ?? null,
+      badge_authorisation: s?.badge_authorisation ?? "",
+      certificate_public: s?.certificate_public ?? false,
+      internal_remarks: s?.internal_remarks ?? "",
+      publication_mode: s?.publication_mode ?? "manual"
+    });
+    const reqFilter = ref("all");
+    const reqs = computed(() => (props.requirements ?? []).filter((r) => reqFilter.value === "all" || reqFilter.value === "open" && r.obligation !== "recommended" && !["implemented", "not_applicable"].includes(r.status) || reqFilter.value === "unreviewed" && !r.reviewed_at));
+    const openCount = computed(() => (props.requirements ?? []).filter((r) => r.obligation !== "recommended" && !["implemented", "not_applicable"].includes(r.status)).length);
+    const editing = ref(null);
+    const reqForm = useForm({ ref: "", title: "", obligation: "mandatory", condition_note: "", status: "not_assessed", implementation: "", check_key: "" });
+    const newReq = useForm({ ref: "", title: "", obligation: "mandatory", condition_note: "", status: "not_assessed", implementation: "", check_key: null });
+    const verifyForm = useForm({ note: "" });
+    const certForm = useForm({
+      certification_status: s?.certification_status ?? "none",
+      certificate_evidence_id: s?.certificate_evidence_id ?? null,
+      certificate_reference: s?.certificate_reference ?? "",
+      certifying_body: s?.certifying_body ?? "",
+      certified_on: s?.certified_on ?? "",
+      expires_on: s?.expires_on ?? "",
+      approved_by: "",
+      approval_reference: "",
+      note: "",
+      confirm: false
+    });
+    const formal = computed(() => ["certified", "assessed"].includes(certForm.certification_status));
+    const publicLabel = (d) => {
+      if (!d) return "Not shown";
+      const valid = ["certified", "assessed"].includes(d.certification_status) && (!d.expires_on || new Date(d.expires_on) >= new Date((/* @__PURE__ */ new Date()).toDateString()));
+      if (valid) return d.certification_status === "certified" ? "Certified by " + (d.certifying_body ?? "…") : "Assessed by " + (d.certifying_body ?? "…");
+      if (d.certification_status === "assessment_in_progress") return "Assessment in progress" + (d.compliance_status === "compliant" ? " (also listed as “Compliant with”)" : "");
+      return d.compliance_status === "compliant" ? "Compliant with" : "Listed on the compliance page only, as “" + props.options.compliance[d.compliance_status] + "”";
+    };
+    const newVersionOf = ref(null);
+    const uploadKind = ref(null);
+    const showUpload = ref(false);
+    const fmtSize = (n) => n > 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.ceil(n / 1024) + " KB";
+    const fmtVal = (v) => v === null || v === void 0 || v === "" ? "—" : typeof v === "object" ? JSON.stringify(v) : String(v);
+    const sections = isNew ? [] : [
+      ["details", "Details"],
+      ["requirements", "Requirements"],
+      ["verification", "Verification"],
+      ["certification", "Certification"],
+      ["publication", "Publication"],
+      ["evidence", "Evidence"],
+      ["findings", "Findings"],
+      ["history", "History"]
+    ];
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(unref(Head), {
+        title: `${unref(s)?.short_name ?? "New standard"} · Compliance · HRI Admin`
+      }, null, _parent));
+      _push(`<p class="text-sm">`);
+      _push(ssrRenderComponent(unref(Link), {
+        href: `${unref(p)}/compliance`,
+        class: "link"
+      }, {
+        default: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`← Compliance &amp; certifications`);
+          } else {
+            return [
+              createTextVNode("← Compliance & certifications")
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(`</p><h1 class="mt-2 font-serif text-3xl">${ssrInterpolate(unref(s)?.name ?? "Add a standard")}</h1>`);
+      if (unref(s)) {
+        _push(`<div class="mt-2 flex flex-wrap gap-2 text-sm"><span class="${ssrRenderClass([unref(tag), unref(tone)[unref(s).compliance_status]])}">${ssrInterpolate(__props.options.compliance[unref(s).compliance_status])}</span><span class="${ssrRenderClass([unref(tag), unref(tone)[unref(s).expired ? "expired" : unref(s).certification_status]])}">${ssrInterpolate(unref(s).expired ? "Certificate expired" : __props.options.certification[unref(s).certification_status])}</span>`);
+        if (unref(s).has_unpublished_changes) {
+          _push(`<span class="${ssrRenderClass([unref(tag), unref(tone).partial])}">Unpublished changes</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (unref(sections).length) {
+        _push(`<nav aria-label="Sections of this record" class="mt-4 flex flex-wrap gap-x-4 gap-y-1 border-b border-rule pb-3 text-sm"><!--[-->`);
+        ssrRenderList(unref(sections), ([id, l]) => {
+          _push(`<a${ssrRenderAttr("href", `#${id}`)} class="link">${ssrInterpolate(l)}</a>`);
+        });
+        _push(`<!--]--></nav>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<form id="details" class="card mt-6 scroll-mt-24 p-5" aria-labelledby="h-details"><h2 id="h-details" class="font-serif text-xl">Details</h2>`);
+      if (unref(displayOnly)) {
+        _push(`<p class="mt-1 text-sm text-ink-muted">You can change the public wording, order and visibility. Other fields are managed by the Compliance Administrator.</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div class="mt-4 grid gap-4 md:grid-cols-2">`);
+      if (isNew) {
+        _push(`<div><label for="key" class="field-label">Key (permanent, used in links)</label><input id="key"${ssrRenderAttr("value", unref(form).key)} class="field" required pattern="[a-z0-9][a-z0-9\\-]*" maxlength="64" aria-describedby="key-h"${ssrRenderAttr("aria-invalid", !!unref(form).errors.key)}><p id="key-h" class="mt-1 text-xs text-ink-muted">Lower-case letters, digits and hyphens, e.g. <code>iso-27001</code>.</p>`);
+        if (unref(form).errors.key) {
+          _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.key)}</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div><label for="name" class="field-label">Standard or certification name</label><input id="name"${ssrRenderAttr("value", unref(form).name)} class="field" required maxlength="255"${ssrIncludeBooleanAttr(lock("name")) ? " disabled" : ""}>`);
+      if (unref(form).errors.name) {
+        _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.name)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><div><label for="short" class="field-label">Display name (footer)</label><input id="short"${ssrRenderAttr("value", unref(form).short_name)} class="field" required maxlength="120"${ssrIncludeBooleanAttr(lock("short_name")) ? " disabled" : ""}>`);
+      if (unref(form).errors.short_name) {
+        _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.short_name)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><div><label for="auth" class="field-label">Issuing authority / standards organisation</label><input id="auth"${ssrRenderAttr("value", unref(form).issuing_authority)} class="field" maxlength="255"${ssrIncludeBooleanAttr(lock("issuing_authority")) ? " disabled" : ""}></div><div><label for="ver" class="field-label">Version</label><input id="ver"${ssrRenderAttr("value", unref(form).version)} class="field" maxlength="64"${ssrIncludeBooleanAttr(lock("version")) ? " disabled" : ""}></div><div><label for="cat" class="field-label">Compliance category</label><select id="cat" class="field"${ssrIncludeBooleanAttr(lock("category")) ? " disabled" : ""}><!--[-->`);
+      ssrRenderList(__props.options.categories, (l, k) => {
+        _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(form).category) ? ssrLooseContain(unref(form).category, k) : ssrLooseEqual(unref(form).category, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+      });
+      _push(`<!--]--></select></div><div><label for="app" class="field-label">Applicability to HRI</label><select id="app" class="field"${ssrIncludeBooleanAttr(lock("applicability")) ? " disabled" : ""}><!--[-->`);
+      ssrRenderList(__props.options.applicability, (l, k) => {
+        _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(form).applicability) ? ssrLooseContain(unref(form).applicability, k) : ssrLooseEqual(unref(form).applicability, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+      });
+      _push(`<!--]--></select></div><div><label for="jur" class="field-label">Jurisdiction</label><select id="jur" class="field"${ssrIncludeBooleanAttr(lock("jurisdiction")) ? " disabled" : ""}><option value="india"${ssrIncludeBooleanAttr(Array.isArray(unref(form).jurisdiction) ? ssrLooseContain(unref(form).jurisdiction, "india") : ssrLooseEqual(unref(form).jurisdiction, "india")) ? " selected" : ""}>Government of India</option><option value="international"${ssrIncludeBooleanAttr(Array.isArray(unref(form).jurisdiction) ? ssrLooseContain(unref(form).jurisdiction, "international") : ssrLooseEqual(unref(form).jurisdiction, "international")) ? " selected" : ""}>International</option></select></div><div class="md:col-span-2"><label for="appn" class="field-label">Why it applies (internal)</label><textarea id="appn" rows="2" class="field" maxlength="2000"${ssrIncludeBooleanAttr(lock("applicability_note")) ? " disabled" : ""}>${ssrInterpolate(unref(form).applicability_note)}</textarea></div><div class="md:col-span-2"><label for="desc" class="field-label">Public description</label><textarea id="desc" rows="3" class="field" maxlength="2000"${ssrIncludeBooleanAttr(lock("description")) ? " disabled" : ""}>${ssrInterpolate(unref(form).description)}</textarea></div>`);
+      if (!isNew) {
+        _push(`<div><label for="cs" class="field-label">Compliance status</label><select id="cs" class="field"${ssrIncludeBooleanAttr(lock("compliance_status")) ? " disabled" : ""} aria-describedby="cs-h"><option value="not_verified"${ssrIncludeBooleanAttr(Array.isArray(unref(form).compliance_status) ? ssrLooseContain(unref(form).compliance_status, "not_verified") : ssrLooseEqual(unref(form).compliance_status, "not_verified")) ? " selected" : ""}>${ssrInterpolate(__props.options.compliance.not_verified)}</option><option value="in_progress"${ssrIncludeBooleanAttr(Array.isArray(unref(form).compliance_status) ? ssrLooseContain(unref(form).compliance_status, "in_progress") : ssrLooseEqual(unref(form).compliance_status, "in_progress")) ? " selected" : ""}>${ssrInterpolate(__props.options.compliance.in_progress)}</option><option value="compliant" disabled${ssrIncludeBooleanAttr(Array.isArray(unref(form).compliance_status) ? ssrLooseContain(unref(form).compliance_status, "compliant") : ssrLooseEqual(unref(form).compliance_status, "compliant")) ? " selected" : ""}>${ssrInterpolate(__props.options.compliance.compliant)} — use “Record internal verification”</option></select><p id="cs-h" class="mt-1 text-xs text-ink-muted">You can downgrade a standard here at any time. Upgrading to “Compliant” needs the verification procedure below.</p>`);
+        if (unref(form).errors.compliance_status) {
+          _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.compliance_status)}</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div><label for="eff" class="field-label">Effective date</label><input id="eff"${ssrRenderAttr("value", unref(form).effective_on)} type="date" class="field"${ssrIncludeBooleanAttr(lock("effective_on")) ? " disabled" : ""}></div><div><label for="vurl" class="field-label">Verification URL (issuer&#39;s register)</label><input id="vurl"${ssrRenderAttr("value", unref(form).verification_url)} type="url" class="field" placeholder="https://"${ssrIncludeBooleanAttr(lock("verification_url")) ? " disabled" : ""}>`);
+      if (unref(form).errors.verification_url) {
+        _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.verification_url)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><div><label for="durl" class="field-label">Link to more information</label><input id="durl"${ssrRenderAttr("value", unref(form).details_url)} class="field" placeholder="/accessibility-statement/ or https://…"${ssrIncludeBooleanAttr(lock("details_url")) ? " disabled" : ""}>`);
+      if (unref(form).errors.details_url) {
+        _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.details_url)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><div><label for="ord" class="field-label">Display order</label><input id="ord"${ssrRenderAttr("value", unref(form).display_order)} type="number" min="0" class="field"${ssrIncludeBooleanAttr(lock("display_order")) ? " disabled" : ""}></div><fieldset class="md:col-span-2"><legend class="field-label">Public visibility</legend><label class="mr-6 inline-flex items-center gap-2"><input${ssrIncludeBooleanAttr(Array.isArray(unref(form).show_in_footer) ? ssrLooseContain(unref(form).show_in_footer, null) : unref(form).show_in_footer) ? " checked" : ""} type="checkbox"${ssrIncludeBooleanAttr(lock("show_in_footer")) ? " disabled" : ""}> Show in the footer</label><label class="mr-6 inline-flex items-center gap-2"><input${ssrIncludeBooleanAttr(Array.isArray(unref(form).show_on_page) ? ssrLooseContain(unref(form).show_on_page, null) : unref(form).show_on_page) ? " checked" : ""} type="checkbox"${ssrIncludeBooleanAttr(lock("show_on_page")) ? " disabled" : ""}> Show on the compliance page</label><label class="inline-flex items-center gap-2"><input${ssrIncludeBooleanAttr(Array.isArray(unref(form).certificate_public) ? ssrLooseContain(unref(form).certificate_public, null) : unref(form).certificate_public) ? " checked" : ""} type="checkbox"${ssrIncludeBooleanAttr(lock("certificate_public")) ? " disabled" : ""}> Offer the certificate PDF for public download</label><p class="mt-1 text-xs text-ink-muted">The footer only ever lists a standard once it is verified or formally certified/assessed and published, whatever is ticked here.</p></fieldset>`);
+      if (__props.can.manage) {
+        _push(`<fieldset class="md:col-span-2 border-t border-rule pt-4"><legend class="field-label">Certification mark / badge</legend><label class="inline-flex items-center gap-2"><input${ssrIncludeBooleanAttr(Array.isArray(unref(form).show_badge) ? ssrLooseContain(unref(form).show_badge, null) : unref(form).show_badge) ? " checked" : ""} type="checkbox"> Display the mark next to a valid certificate</label><div class="mt-3 grid gap-4 md:grid-cols-2">`);
+        _push(ssrRenderComponent(_sfc_main$O, {
+          id: "badge",
+          modelValue: unref(form).badge_media_id,
+          "onUpdate:modelValue": ($event) => unref(form).badge_media_id = $event,
+          label: "Badge image (from the media library)",
+          category: "general",
+          error: unref(form).errors.badge_media_id
+        }, null, _parent));
+        _push(`<div><label for="bauth" class="field-label">Authorisation to use the mark</label><input id="bauth"${ssrRenderAttr("value", unref(form).badge_authorisation)} class="field" maxlength="255" aria-describedby="bauth-h"><p id="bauth-h" class="mt-1 text-xs text-ink-muted">Required to display any logo or mark: letter, licence or terms reference from the issuing body. Upload the document as evidence of type “Authorisation”.</p>`);
+        if (unref(form).errors.badge_authorisation) {
+          _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.badge_authorisation)}</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div></div></fieldset>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.can.manage) {
+        _push(`<div class="md:col-span-2"><label for="rem" class="field-label">Internal administrative remarks (never public)</label><textarea id="rem" rows="3" class="field" maxlength="5000">${ssrInterpolate(unref(form).internal_remarks)}</textarea></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.can.publish) {
+        _push(`<fieldset class="md:col-span-2"><legend class="field-label">Publication workflow</legend><label class="mr-6 inline-flex items-center gap-2"><input${ssrIncludeBooleanAttr(ssrLooseEqual(unref(form).publication_mode, "manual")) ? " checked" : ""} type="radio" value="manual"> Manual: changes go live when published</label><label class="inline-flex items-center gap-2"><input${ssrIncludeBooleanAttr(ssrLooseEqual(unref(form).publication_mode, "auto")) ? " checked" : ""} type="radio" value="auto"> Automatic: saved changes go live immediately</label>`);
+        if (unref(form).errors.publication_mode) {
+          _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(form).errors.publication_mode)}</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</fieldset>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><div class="mt-5 flex flex-wrap items-center gap-3">`);
+      if (__props.can.display || isNew) {
+        _push(`<button class="btn btn-primary"${ssrIncludeBooleanAttr(unref(form).processing) ? " disabled" : ""}>${ssrInterpolate(isNew ? "Add standard" : "Save")}</button>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (!isNew && __props.can.manage) {
+        _push(`<button type="button" class="btn btn-ghost text-alert">Remove from register</button>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div></form>`);
+      if (unref(s)) {
+        _push(`<!--[--><section id="requirements" class="card mt-8 scroll-mt-24 p-5" aria-labelledby="h-req"><div class="flex flex-wrap items-baseline justify-between gap-3"><h2 id="h-req" class="font-serif text-xl">Applicable requirements</h2><div role="group" aria-label="Filter requirements" class="flex gap-1 text-sm"><!--[-->`);
+        ssrRenderList(["all", "open", "unreviewed"], (f) => {
+          _push(`<button type="button" class="${ssrRenderClass([reqFilter.value === f ? "btn-primary" : "btn-ghost", "btn !px-3 !py-1"])}"${ssrRenderAttr("aria-pressed", reqFilter.value === f)}>${ssrInterpolate(f === "all" ? "All" : f === "open" ? `Open mandatory (${openCount.value})` : "Not reviewed")}</button>`);
+        });
+        _push(`<!--]--></div></div><p class="mt-1 text-sm text-ink-muted">Mandatory and conditional requirements must each be implemented or ruled not applicable before the standard can be verified. Recommended items are good practice.</p><div class="mt-3 overflow-x-auto"><table class="w-full text-left text-sm"><caption class="sr-only">Requirements of ${ssrInterpolate(unref(s).short_name)}</caption><thead class="text-xs uppercase tracking-wider text-ink-muted"><tr><th scope="col" class="p-2">Ref</th><th scope="col" class="p-2">Requirement</th><th scope="col" class="p-2">Obligation</th><th scope="col" class="p-2">Status</th><th scope="col" class="p-2">Review</th><th scope="col" class="p-2"><span class="sr-only">Actions</span></th></tr></thead><tbody class="divide-y divide-rule align-top"><!--[-->`);
+        ssrRenderList(reqs.value, (r) => {
+          _push(`<!--[--><tr><td class="whitespace-nowrap p-2 font-mono text-xs">${ssrInterpolate(r.ref)}</td><td class="p-2">${ssrInterpolate(r.title)} `);
+          if (r.condition_note) {
+            _push(`<span class="block text-xs text-ink-muted">Condition: ${ssrInterpolate(r.condition_note)}</span>`);
+          } else {
+            _push(`<!---->`);
+          }
+          if (r.implementation) {
+            _push(`<span class="block text-xs text-ink-muted">${ssrInterpolate(r.implementation)}</span>`);
+          } else {
+            _push(`<!---->`);
+          }
+          if (r.check_key) {
+            _push(`<span class="mt-1 block text-xs">Automated check: ${ssrInterpolate(__props.options.checks[r.check_key])} `);
+            if (__props.checks?.[r.check_key]) {
+              _push(`<span class="${ssrRenderClass([[unref(tag), unref(tone)[__props.checks[r.check_key].status]], "uppercase"])}">${ssrInterpolate(__props.checks[r.check_key].status)}</span>`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</span>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</td><td class="p-2">${ssrInterpolate(__props.options.obligations[r.obligation])}</td><td class="p-2">`);
+          if (__props.can.manage) {
+            _push(`<label class="sr-only"${ssrRenderAttr("for", `st-${r.id}`)}>Status of ${ssrInterpolate(r.ref)}</label>`);
+          } else {
+            _push(`<!---->`);
+          }
+          if (__props.can.manage) {
+            _push(`<select${ssrRenderAttr("id", `st-${r.id}`)}${ssrRenderAttr("value", r.status)} class="field !py-1 text-xs"><!--[-->`);
+            ssrRenderList(__props.options.requirementStatuses, (l, k) => {
+              _push(`<option${ssrRenderAttr("value", k)}>${ssrInterpolate(l)}</option>`);
+            });
+            _push(`<!--]--></select>`);
+          } else {
+            _push(`<span class="${ssrRenderClass([unref(tag), unref(tone)[r.status]])}">${ssrInterpolate(__props.options.requirementStatuses[r.status])}</span>`);
+          }
+          _push(`</td><td class="p-2 text-xs">`);
+          if (r.reviewed_at) {
+            _push(`<!--[-->${ssrInterpolate(r.reviewer)}<br>${ssrInterpolate(unref(date)(r.reviewed_at))}<!--]-->`);
+          } else if (__props.can.verify) {
+            _push(`<button type="button" class="link">Mark reviewed</button>`);
+          } else {
+            _push(`<span class="text-ink-muted">Not reviewed</span>`);
+          }
+          _push(`</td><td class="whitespace-nowrap p-2 text-xs">`);
+          if (__props.can.manage) {
+            _push(`<button type="button" class="link"${ssrRenderAttr("aria-expanded", editing.value === r.id)}>Edit</button>`);
+          } else {
+            _push(`<!---->`);
+          }
+          if (__props.can.manage) {
+            _push(`<button type="button" class="link ml-2 text-alert">Remove</button>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</td></tr>`);
+          if (editing.value === r.id) {
+            _push(`<tr><td colspan="6" class="bg-paper p-3"><form class="grid gap-3 md:grid-cols-4"><div><label${ssrRenderAttr("for", `rr-${r.id}`)} class="field-label">Ref</label><input${ssrRenderAttr("id", `rr-${r.id}`)}${ssrRenderAttr("value", unref(reqForm).ref)} class="field" maxlength="48"></div><div class="md:col-span-3"><label${ssrRenderAttr("for", `rt-${r.id}`)} class="field-label">Requirement</label><input${ssrRenderAttr("id", `rt-${r.id}`)}${ssrRenderAttr("value", unref(reqForm).title)} class="field" required maxlength="500"></div><div><label${ssrRenderAttr("for", `ro-${r.id}`)} class="field-label">Obligation</label><select${ssrRenderAttr("id", `ro-${r.id}`)} class="field"><!--[-->`);
+            ssrRenderList(__props.options.obligations, (l, k) => {
+              _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(reqForm).obligation) ? ssrLooseContain(unref(reqForm).obligation, k) : ssrLooseEqual(unref(reqForm).obligation, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+            });
+            _push(`<!--]--></select></div><div><label${ssrRenderAttr("for", `rs-${r.id}`)} class="field-label">Status</label><select${ssrRenderAttr("id", `rs-${r.id}`)} class="field"><!--[-->`);
+            ssrRenderList(__props.options.requirementStatuses, (l, k) => {
+              _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(reqForm).status) ? ssrLooseContain(unref(reqForm).status, k) : ssrLooseEqual(unref(reqForm).status, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+            });
+            _push(`<!--]--></select></div><div><label${ssrRenderAttr("for", `rc-${r.id}`)} class="field-label">Automated check</label><select${ssrRenderAttr("id", `rc-${r.id}`)} class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(unref(reqForm).check_key) ? ssrLooseContain(unref(reqForm).check_key, "") : ssrLooseEqual(unref(reqForm).check_key, "")) ? " selected" : ""}>— none —</option><!--[-->`);
+            ssrRenderList(__props.options.checks, (l, k) => {
+              _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(reqForm).check_key) ? ssrLooseContain(unref(reqForm).check_key, k) : ssrLooseEqual(unref(reqForm).check_key, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+            });
+            _push(`<!--]--></select></div><div><label${ssrRenderAttr("for", `rn-${r.id}`)} class="field-label">Condition (if conditional)</label><input${ssrRenderAttr("id", `rn-${r.id}`)}${ssrRenderAttr("value", unref(reqForm).condition_note)} class="field" maxlength="255"></div><div class="md:col-span-4"><label${ssrRenderAttr("for", `ri-${r.id}`)} class="field-label">How and where it is met / what remains</label><textarea${ssrRenderAttr("id", `ri-${r.id}`)} rows="2" class="field" maxlength="4000">${ssrInterpolate(unref(reqForm).implementation)}</textarea></div><div class="md:col-span-4 flex gap-2"><button class="btn btn-primary"${ssrIncludeBooleanAttr(unref(reqForm).processing) ? " disabled" : ""}>Save requirement</button><button type="button" class="btn btn-ghost">Cancel</button></div><p class="md:col-span-4 text-xs text-ink-muted">Saving a change clears the previous review, so a reviewer must look at it again.</p></form></td></tr>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`<!--]-->`);
+        });
+        _push(`<!--]-->`);
+        if (!reqs.value.length) {
+          _push(`<tr><td colspan="6" class="p-3 text-ink-muted">No requirements in this view.</td></tr>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</tbody></table></div>`);
+        if (__props.can.manage) {
+          _push(`<details class="mt-4"><summary class="cursor-pointer text-sm font-medium">Add a requirement</summary><form class="mt-3 grid gap-3 md:grid-cols-4"><div><label for="nr" class="field-label">Ref</label><input id="nr"${ssrRenderAttr("value", unref(newReq).ref)} class="field" maxlength="48"></div><div class="md:col-span-3"><label for="nt" class="field-label">Requirement</label><input id="nt"${ssrRenderAttr("value", unref(newReq).title)} class="field" required maxlength="500">`);
+          if (unref(newReq).errors.title) {
+            _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(newReq).errors.title)}</p>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</div><div><label for="no" class="field-label">Obligation</label><select id="no" class="field"><!--[-->`);
+          ssrRenderList(__props.options.obligations, (l, k) => {
+            _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(newReq).obligation) ? ssrLooseContain(unref(newReq).obligation, k) : ssrLooseEqual(unref(newReq).obligation, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+          });
+          _push(`<!--]--></select></div><div><label for="ns" class="field-label">Status</label><select id="ns" class="field"><!--[-->`);
+          ssrRenderList(__props.options.requirementStatuses, (l, k) => {
+            _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(newReq).status) ? ssrLooseContain(unref(newReq).status, k) : ssrLooseEqual(unref(newReq).status, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+          });
+          _push(`<!--]--></select></div><div class="md:col-span-2"><label for="ni" class="field-label">Implementation note</label><input id="ni"${ssrRenderAttr("value", unref(newReq).implementation)} class="field" maxlength="4000"></div><div><button class="btn btn-primary"${ssrIncludeBooleanAttr(unref(newReq).processing) ? " disabled" : ""}>Add</button></div></form></details>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</section><section id="verification" class="card mt-8 scroll-mt-24 p-5" aria-labelledby="h-ver"><h2 id="h-ver" class="font-serif text-xl">Internal verification — “Compliant with”</h2><p class="mt-1 text-sm text-ink-muted">Records that HRI has implemented the standard&#39;s applicable requirements and checked them. This is a self-declaration. It is <strong>not</strong> a certification and never changes the certification status.</p>`);
+        if (unref(s).last_verified_on) {
+          _push(`<p class="mt-3 text-sm">Last verified ${ssrInterpolate(unref(date)(unref(s).last_verified_on))} by ${ssrInterpolate(unref(s).verifier ?? "—")}.`);
+          if (unref(s).verification_note) {
+            _push(`<span class="block text-ink-muted">“${ssrInterpolate(unref(s).verification_note)}”</span>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (openCount.value) {
+          _push(`<p class="mt-3 text-sm text-alert" role="status">${ssrInterpolate(openCount.value)} mandatory or conditional requirement(s) are still open, so the standard cannot be verified yet.</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (__props.can.verify) {
+          _push(`<form class="mt-3"><label for="vn" class="field-label">Verification note (method, scope, who checked)</label><textarea id="vn" rows="3" class="field" required minlength="10" maxlength="2000"${ssrRenderAttr("aria-invalid", !!(unref(verifyForm).errors.note || unref(verifyForm).errors.verify))}>${ssrInterpolate(unref(verifyForm).note)}</textarea>`);
+          if (unref(verifyForm).errors.note) {
+            _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(verifyForm).errors.note)}</p>`);
+          } else {
+            _push(`<!---->`);
+          }
+          if (unref(verifyForm).errors.verify) {
+            _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(verifyForm).errors.verify)}</p>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`<button class="btn btn-primary mt-3"${ssrIncludeBooleanAttr(unref(verifyForm).processing || openCount.value > 0) ? " disabled" : ""}>Record internal verification</button><p class="mt-1 text-xs text-ink-muted">You will be asked for your authenticator code.</p></form>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</section><section id="certification" class="card mt-8 scroll-mt-24 p-5" aria-labelledby="h-cert"><h2 id="h-cert" class="font-serif text-xl">Formal certification or independent assessment</h2><dl class="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 lg:grid-cols-3"><div><dt class="text-ink-muted">Status</dt><dd><span class="${ssrRenderClass([unref(tag), unref(tone)[unref(s).expired ? "expired" : unref(s).certification_status]])}">${ssrInterpolate(unref(s).expired ? "Expired" : __props.options.certification[unref(s).certification_status])}</span></dd></div><div><dt class="text-ink-muted">Certifying / assessing body</dt><dd>${ssrInterpolate(unref(s).certifying_body ?? "—")}</dd></div><div><dt class="text-ink-muted">Certificate reference</dt><dd>${ssrInterpolate(unref(s).certificate_reference ?? "—")}</dd></div><div><dt class="text-ink-muted">Certification date</dt><dd>${ssrInterpolate(unref(date)(unref(s).certified_on))}</dd></div><div><dt class="text-ink-muted">Valid until</dt><dd>${ssrInterpolate(unref(date)(unref(s).expires_on))}</dd></div>`);
+        if (unref(s).certification_approval) {
+          _push(`<div><dt class="text-ink-muted">Approval</dt><dd>${ssrInterpolate(unref(s).certification_approval.approved_by)}`);
+          if (unref(s).certification_approval.approval_reference) {
+            _push(`<!--[--> (${ssrInterpolate(unref(s).certification_approval.approval_reference)})<!--]-->`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`, recorded by ${ssrInterpolate(unref(s).certification_approval.recorded_by)} on ${ssrInterpolate(unref(when)(unref(s).certification_approval.recorded_at))}</dd></div>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</dl>`);
+        if (__props.can.certify) {
+          _push(`<form class="mt-5 grid gap-4 border-t border-rule pt-4 md:grid-cols-2"><div><label for="cst" class="field-label">New certification status</label><select id="cst" class="field"><!--[-->`);
+          ssrRenderList(__props.options.certification, (l, k) => {
+            _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(unref(certForm).certification_status) ? ssrLooseContain(unref(certForm).certification_status, k) : ssrLooseEqual(unref(certForm).certification_status, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+          });
+          _push(`<!--]--></select></div>`);
+          if (formal.value || unref(certForm).certification_status === "assessment_in_progress") {
+            _push(`<div><label for="cb" class="field-label">Certifying / assessing body</label><input id="cb"${ssrRenderAttr("value", unref(certForm).certifying_body)} class="field" maxlength="255" required>`);
+            if (unref(certForm).errors.certifying_body) {
+              _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(certForm).errors.certifying_body)}</p>`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</div>`);
+          } else {
+            _push(`<!---->`);
+          }
+          if (formal.value) {
+            _push(`<!--[--><div class="md:col-span-2"><label for="cev" class="field-label">Certificate or assessment document</label><select id="cev" class="field" required aria-describedby="cev-h"><option${ssrRenderAttr("value", null)} disabled${ssrIncludeBooleanAttr(Array.isArray(unref(certForm).certificate_evidence_id) ? ssrLooseContain(unref(certForm).certificate_evidence_id, null) : ssrLooseEqual(unref(certForm).certificate_evidence_id, null)) ? " selected" : ""}>Choose an uploaded certificate…</option><!--[-->`);
+            ssrRenderList(__props.certificates, (c) => {
+              _push(`<option${ssrRenderAttr("value", c.id)}${ssrIncludeBooleanAttr(Array.isArray(unref(certForm).certificate_evidence_id) ? ssrLooseContain(unref(certForm).certificate_evidence_id, c.id) : ssrLooseEqual(unref(certForm).certificate_evidence_id, c.id)) ? " selected" : ""}>${ssrInterpolate(c.title)} (v${ssrInterpolate(c.version)}${ssrInterpolate(c.agency ? ", " + c.agency : "")}${ssrInterpolate(c.assessed_on ? ", " + unref(date)(c.assessed_on) : "")})</option>`);
+            });
+            _push(`<!--]--></select><p id="cev-h" class="mt-1 text-xs text-ink-muted">Upload the PDF under <a href="#evidence" class="link">Evidence</a> with type “Certificate” first.</p>`);
+            if (unref(certForm).errors.certificate_evidence_id) {
+              _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(certForm).errors.certificate_evidence_id)}</p>`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</div><div><label for="cref" class="field-label">Certificate / assessment reference number</label><input id="cref"${ssrRenderAttr("value", unref(certForm).certificate_reference)} class="field" required maxlength="255">`);
+            if (unref(certForm).errors.certificate_reference) {
+              _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(certForm).errors.certificate_reference)}</p>`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</div><div><label for="con" class="field-label">Certification date</label><input id="con"${ssrRenderAttr("value", unref(certForm).certified_on)} type="date" class="field" required>`);
+            if (unref(certForm).errors.certified_on) {
+              _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(certForm).errors.certified_on)}</p>`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</div><div><label for="cex" class="field-label">Expiry date (if any)</label><input id="cex"${ssrRenderAttr("value", unref(certForm).expires_on)} type="date" class="field">`);
+            if (unref(certForm).errors.expires_on) {
+              _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(certForm).errors.expires_on)}</p>`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</div><!--]-->`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`<div><label for="cap" class="field-label">Approved by (name and designation)</label><input id="cap"${ssrRenderAttr("value", unref(certForm).approved_by)} class="field" required minlength="3" maxlength="255">`);
+          if (unref(certForm).errors.approved_by) {
+            _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(certForm).errors.approved_by)}</p>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</div><div><label for="capr" class="field-label">Approval reference (office order / file no.)</label><input id="capr"${ssrRenderAttr("value", unref(certForm).approval_reference)} class="field" maxlength="255"></div><div class="md:col-span-2"><label for="cnote" class="field-label">Note</label><textarea id="cnote" rows="2" class="field" maxlength="2000">${ssrInterpolate(unref(certForm).note)}</textarea>`);
+          if (unref(certForm).errors.note) {
+            _push(`<p class="field-error" role="alert">${ssrInterpolate(unref(certForm).errors.note)}</p>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</div><label class="md:col-span-2 inline-flex items-start gap-2 text-sm"><input${ssrIncludeBooleanAttr(Array.isArray(unref(certForm).confirm) ? ssrLooseContain(unref(certForm).confirm, null) : unref(certForm).confirm) ? " checked" : ""} type="checkbox" class="mt-1"><span>I confirm that this status reflects a certificate or assessment actually issued to HRI by the named body, and that the attached document is authentic.</span></label>`);
+          if (unref(certForm).errors.confirm) {
+            _push(`<p class="field-error md:col-span-2" role="alert">${ssrInterpolate(unref(certForm).errors.confirm)}</p>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`<div class="md:col-span-2"><button class="btn btn-primary"${ssrIncludeBooleanAttr(unref(certForm).processing) ? " disabled" : ""}>Record certification status</button><span class="ml-2 text-xs text-ink-muted">Requires your authenticator code. Logged with your name, IP address and the evidence.</span></div></form>`);
+        } else {
+          _push(`<p class="mt-4 text-sm text-ink-muted">Only users with the certification permission can record or change a certification.</p>`);
+        }
+        _push(`</section><section id="publication" class="card mt-8 scroll-mt-24 p-5" aria-labelledby="h-pub"><h2 id="h-pub" class="font-serif text-xl">Publication</h2><p class="mt-1 text-sm text-ink-muted">Mode: <strong>${ssrInterpolate(unref(s).publication_mode === "auto" ? "automatic" : "manual")}</strong>. `);
+        if (unref(s).published_at) {
+          _push(`<!--[-->Last published ${ssrInterpolate(unref(when)(unref(s).published_at))}`);
+          if (unref(s).publisher) {
+            _push(`<!--[--> by ${ssrInterpolate(unref(s).publisher)}<!--]-->`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`.<!--]-->`);
+        } else {
+          _push(`<!--[-->Not published.<!--]-->`);
+        }
+        _push(`</p><div class="mt-3 grid gap-4 md:grid-cols-2"><div class="border border-rule p-3"><h3 class="text-xs uppercase tracking-wider text-ink-muted">Public website now</h3><p class="mt-1 font-medium">${ssrInterpolate(unref(s).published?.short_name ?? "—")}</p><p class="text-sm">${ssrInterpolate(publicLabel(unref(s).published))}</p><p class="text-xs text-ink-muted">${ssrInterpolate(unref(s).published?.show_in_footer ? "Footer" : "Not in footer")} · ${ssrInterpolate(unref(s).published?.show_on_page ? "Compliance page" : "Not on page")}</p></div><div class="${ssrRenderClass([unref(s).has_unpublished_changes && "border-gold", "border border-rule p-3"])}"><h3 class="text-xs uppercase tracking-wider text-ink-muted">After publishing</h3><p class="mt-1 font-medium">${ssrInterpolate(unref(s).draft.short_name)}</p><p class="text-sm">${ssrInterpolate(publicLabel(unref(s).draft))}</p><p class="text-xs text-ink-muted">${ssrInterpolate(unref(s).draft.show_in_footer ? "Footer" : "Not in footer")} · ${ssrInterpolate(unref(s).draft.show_on_page ? "Compliance page" : "Not on page")}</p></div></div>`);
+        if (__props.can.publish) {
+          _push(`<div class="mt-4 flex flex-wrap gap-2"><button type="button" class="btn btn-primary"${ssrIncludeBooleanAttr(!unref(s).has_unpublished_changes && !!unref(s).published) ? " disabled" : ""}>Publish to website</button>`);
+          if (unref(s).published) {
+            _push(`<button type="button" class="btn btn-ghost">Withdraw from website</button>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</div>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</section><section id="evidence" class="card mt-8 scroll-mt-24 p-5" aria-labelledby="h-ev"><div class="flex flex-wrap items-baseline justify-between gap-3"><h2 id="h-ev" class="font-serif text-xl">Evidence</h2>`);
+        if (__props.can.evidence) {
+          _push(`<button type="button" class="btn btn-ghost"${ssrRenderAttr("aria-expanded", showUpload.value)}>Upload evidence</button>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
+        if (!__props.can.evidence) {
+          _push(`<p class="mt-2 text-sm text-ink-muted">Evidence is confidential and visible only to users with the evidence permission.</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (showUpload.value && __props.can.evidence) {
+          _push(`<div class="mt-4 border border-rule p-4">`);
+          _push(ssrRenderComponent(_sfc_main$N, {
+            kinds: __props.options.evidenceKinds,
+            "standard-id": unref(s).id,
+            kind: uploadKind.value,
+            supersedes: newVersionOf.value,
+            "id-prefix": "sev",
+            onDone: ($event) => {
+              showUpload.value = false;
+              newVersionOf.value = null;
+            }
+          }, null, _parent));
+          _push(`</div>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (__props.evidence?.length) {
+          _push(`<ul class="mt-4 divide-y divide-rule text-sm"><!--[-->`);
+          ssrRenderList(__props.evidence, (e) => {
+            _push(`<li class="${ssrRenderClass([!e.current && "opacity-70", "flex flex-wrap items-start justify-between gap-3 py-3"])}"><div><a${ssrRenderAttr("href", `${unref(p)}/compliance/evidence/${e.id}/download`)} class="link font-medium">${ssrInterpolate(e.title)}</a><span class="ml-1 text-xs">v${ssrInterpolate(e.version)}`);
+            if (!e.current) {
+              _push(`<!--[--> (superseded)<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</span><span class="block text-xs text-ink-muted">${ssrInterpolate(e.kind_label)} · ${ssrInterpolate(fmtSize(e.size))}`);
+            if (e.agency) {
+              _push(`<!--[--> · ${ssrInterpolate(e.agency)}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            if (e.assessed_on) {
+              _push(`<!--[--> · ${ssrInterpolate(unref(date)(e.assessed_on))}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            if (e.officer) {
+              _push(`<!--[--> · Officer: ${ssrInterpolate(e.officer)}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</span><span class="block text-xs text-ink-muted">Uploaded ${ssrInterpolate(unref(when)(e.uploaded_at))} by ${ssrInterpolate(e.uploaded_by ?? "—")} · scan: ${ssrInterpolate(e.scan)} · SHA-256 ${ssrInterpolate(e.sha256.slice(0, 16))}…</span></div>`);
+            if (e.current) {
+              _push(`<button type="button" class="link text-xs">Upload new version</button>`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</li>`);
+          });
+          _push(`<!--]--></ul>`);
+        } else if (__props.can.evidence) {
+          _push(`<p class="mt-3 text-sm text-ink-muted">No evidence uploaded for this standard yet.</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</section><section id="findings" class="card mt-8 scroll-mt-24 p-5" aria-labelledby="h-fi"><div class="flex flex-wrap items-baseline justify-between gap-3"><h2 id="h-fi" class="font-serif text-xl">Findings &amp; corrective actions</h2>`);
+        if (__props.can.records) {
+          _push(ssrRenderComponent(unref(Link), {
+            href: `${unref(p)}/content/compliance/create`,
+            class: "link text-sm"
+          }, {
+            default: withCtx((_, _push2, _parent2, _scopeId) => {
+              if (_push2) {
+                _push2(`Record a finding`);
+              } else {
+                return [
+                  createTextVNode("Record a finding")
+                ];
+              }
+            }),
+            _: 1
+          }, _parent));
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
+        if (__props.records?.length) {
+          _push(`<ul class="mt-3 divide-y divide-rule text-sm"><!--[-->`);
+          ssrRenderList(__props.records, (r) => {
+            _push(`<li class="flex flex-wrap justify-between gap-2 py-2"><span>`);
+            if (__props.can.records) {
+              _push(ssrRenderComponent(unref(Link), {
+                href: `${unref(p)}/content/compliance/${r.id}`,
+                class: "link"
+              }, {
+                default: withCtx((_, _push2, _parent2, _scopeId) => {
+                  if (_push2) {
+                    _push2(`${ssrInterpolate(r.title)}`);
+                  } else {
+                    return [
+                      createTextVNode(toDisplayString(r.title), 1)
+                    ];
+                  }
+                }),
+                _: 2
+              }, _parent));
+            } else {
+              _push(`<!--[-->${ssrInterpolate(r.title)}<!--]-->`);
+            }
+            _push(`<span class="block text-xs text-ink-muted">${ssrInterpolate(r.category)}`);
+            if (r.responsible_officer) {
+              _push(`<!--[--> · ${ssrInterpolate(r.responsible_officer)}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</span></span><span class="text-xs">${ssrInterpolate(r.status.replace("_", " "))}`);
+            if (r.severity) {
+              _push(`<!--[--> · ${ssrInterpolate(r.severity)}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            if (r.due_on) {
+              _push(`<!--[--> · due ${ssrInterpolate(unref(date)(r.due_on))}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</span></li>`);
+          });
+          _push(`<!--]--></ul>`);
+        } else {
+          _push(`<p class="mt-3 text-sm text-ink-muted">No findings are linked to this standard.</p>`);
+        }
+        _push(`</section><section id="history" class="card mt-8 scroll-mt-24 p-5" aria-labelledby="h-hi"><h2 id="h-hi" class="font-serif text-xl">Version history and audit trail</h2><div class="mt-3 grid gap-6 lg:grid-cols-2"><div><h3 class="text-sm font-semibold">Versions</h3><ol class="mt-2 divide-y divide-rule text-sm"><!--[-->`);
+        ssrRenderList(__props.revisions, (r) => {
+          _push(`<li class="py-2"><span class="font-mono text-xs">v${ssrInterpolate(r.version)}</span> ${ssrInterpolate(r.note)} <span class="block text-xs text-ink-muted">${ssrInterpolate(unref(when)(r.at))} · ${ssrInterpolate(r.user ?? "system")} · ${ssrInterpolate(r.status)}</span></li>`);
+        });
+        _push(`<!--]--></ol></div><div><h3 class="text-sm font-semibold">Audit log</h3><ol class="mt-2 divide-y divide-rule text-sm"><!--[-->`);
+        ssrRenderList(__props.history, (a) => {
+          _push(`<li class="py-2"><details><summary class="cursor-pointer">${ssrInterpolate(a.event.replace("compliance.", "").replaceAll("_", " "))} <span class="text-xs text-ink-muted">— ${ssrInterpolate(a.user ?? "system")}, ${ssrInterpolate(unref(when)(a.at))}, IP ${ssrInterpolate(a.ip ?? "—")}</span></summary>`);
+          if (a.new || a.old) {
+            _push(`<table class="mt-2 w-full text-xs"><caption class="sr-only">Changed values</caption><thead><tr><th scope="col" class="p-1 text-left">Field</th><th scope="col" class="p-1 text-left">Before</th><th scope="col" class="p-1 text-left">After</th></tr></thead><tbody><!--[-->`);
+            ssrRenderList(Object.keys({ ...a.old ?? {}, ...a.new ?? {} }), (k) => {
+              _push(`<tr class="align-top"><th scope="row" class="p-1 text-left font-normal">${ssrInterpolate(k)}</th><td class="break-all p-1 text-ink-muted">${ssrInterpolate(fmtVal(a.old?.[k]))}</td><td class="break-all p-1">${ssrInterpolate(fmtVal(a.new?.[k]))}</td></tr>`);
+            });
+            _push(`<!--]--></tbody></table>`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</details></li>`);
+        });
+        _push(`<!--]-->`);
+        if (!__props.history?.length) {
+          _push(`<li class="py-2 text-ink-muted">No changes recorded yet.</li>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</ol></div></div></section><!--]-->`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<!--]-->`);
+    };
+  }
+});
+const _sfc_setup$M = _sfc_main$M.setup;
+_sfc_main$M.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Compliance/Edit.vue");
+  return _sfc_setup$M ? _sfc_setup$M(props, ctx) : void 0;
+};
+const __vite_glob_0_7 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$M
+}, Symbol.toStringTag, { value: "Module" }));
+const _sfc_main$L = /* @__PURE__ */ defineComponent({
+  __name: "Pagination",
+  __ssrInlineRender: true,
+  props: {
+    links: {}
+  },
+  setup(__props) {
+    const clean = (l) => l.replace("&laquo;", "«").replace("&raquo;", "»");
+    return (_ctx, _push, _parent, _attrs) => {
+      if (__props.links.length > 3) {
+        _push(`<nav${ssrRenderAttrs(mergeProps({
+          "aria-label": "Pagination",
+          class: "mt-10"
+        }, _attrs))}><ul class="flex flex-wrap gap-1"><!--[-->`);
+        ssrRenderList(__props.links, (l, i) => {
+          _push(`<li>`);
+          if (l.url) {
+            _push(ssrRenderComponent(unref(Link), {
+              href: l.url,
+              "preserve-scroll": "",
+              class: ["block min-w-10 border px-3 py-2 text-center text-sm", l.active ? "border-ink bg-ink text-white" : "border-rule bg-white text-ink hover:border-ink"],
+              "aria-current": l.active ? "page" : void 0
+            }, {
+              default: withCtx((_, _push2, _parent2, _scopeId) => {
+                if (_push2) {
+                  _push2(`${ssrInterpolate(clean(l.label))}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString(clean(l.label)), 1)
+                  ];
+                }
+              }),
+              _: 2
+            }, _parent));
+          } else {
+            _push(`<span class="block min-w-10 border border-rule px-3 py-2 text-center text-sm text-ink-muted">${ssrInterpolate(clean(l.label))}</span>`);
+          }
+          _push(`</li>`);
+        });
+        _push(`<!--]--></ul></nav>`);
+      } else {
+        _push(`<!---->`);
+      }
+    };
+  }
+});
+const _sfc_setup$L = _sfc_main$L.setup;
+_sfc_main$L.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/Pagination.vue");
+  return _sfc_setup$L ? _sfc_setup$L(props, ctx) : void 0;
+};
 const _sfc_main$K = /* @__PURE__ */ defineComponent({
+  __name: "Evidence",
+  __ssrInlineRender: true,
+  props: {
+    evidence: {},
+    filters: {},
+    kinds: {},
+    standards: {},
+    records: {},
+    accept: {}
+  },
+  setup(__props) {
+    const props = __props;
+    const p = usePage().props.admin.prefix;
+    const f = reactive({ kind: props.filters.kind ?? "", standard: props.filters.standard ?? "", q: props.filters.q ?? "", all_versions: !!props.filters.all_versions });
+    const newVersionOf = ref(null);
+    const fmtSize = (n) => n > 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.ceil(n / 1024) + " KB";
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(unref(Head), { title: "Compliance evidence · HRI Admin" }, null, _parent));
+      _push(`<p class="text-sm">`);
+      _push(ssrRenderComponent(unref(Link), {
+        href: `${unref(p)}/compliance`,
+        class: "link"
+      }, {
+        default: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`← Compliance &amp; certifications`);
+          } else {
+            return [
+              createTextVNode("← Compliance & certifications")
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(`</p><h1 class="mt-2 font-serif text-3xl">Evidence library</h1><p class="mt-2 max-w-3xl text-sm text-ink-muted">Assessment, audit, VAPT and penetration-test reports, certificates, checklists and corrective-action records. Files are confidential: they are stored outside the website, never shown publicly (except a certificate an administrator explicitly publishes), and every download is logged.</p><section class="card mt-6 p-5" aria-labelledby="up"><h2 id="up" class="font-serif text-xl">${ssrInterpolate(newVersionOf.value ? "Upload a new version" : "Upload evidence")}</h2><div class="mt-3">`);
+      _push(ssrRenderComponent(_sfc_main$N, {
+        kinds: __props.kinds,
+        standards: __props.standards,
+        records: __props.records,
+        supersedes: newVersionOf.value,
+        accept: __props.accept,
+        onDone: ($event) => newVersionOf.value = null
+      }, null, _parent));
+      _push(`</div>`);
+      if (newVersionOf.value) {
+        _push(`<button type="button" class="link mt-2 text-sm">Cancel new version</button>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</section><form class="mt-8 flex flex-wrap items-end gap-3" role="search"><div><label for="q" class="field-label">Search title</label><input id="q"${ssrRenderAttr("value", f.q)} type="search" class="field"></div><div><label for="k" class="field-label">Type</label><select id="k" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(f.kind) ? ssrLooseContain(f.kind, "") : ssrLooseEqual(f.kind, "")) ? " selected" : ""}>All</option><!--[-->`);
+      ssrRenderList(__props.kinds, (l, k) => {
+        _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(f.kind) ? ssrLooseContain(f.kind, k) : ssrLooseEqual(f.kind, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+      });
+      _push(`<!--]--></select></div><div><label for="s" class="field-label">Standard</label><select id="s" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(f.standard) ? ssrLooseContain(f.standard, "") : ssrLooseEqual(f.standard, "")) ? " selected" : ""}>All</option><!--[-->`);
+      ssrRenderList(__props.standards, (l, k) => {
+        _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(f.standard) ? ssrLooseContain(f.standard, k) : ssrLooseEqual(f.standard, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+      });
+      _push(`<!--]--></select></div><label class="inline-flex items-center gap-2 pb-2 text-sm"><input${ssrIncludeBooleanAttr(Array.isArray(f.all_versions) ? ssrLooseContain(f.all_versions, null) : f.all_versions) ? " checked" : ""} type="checkbox"> Include superseded versions</label><button class="btn btn-ghost">Filter</button></form><div class="mt-3 overflow-x-auto border border-rule bg-white"><table class="w-full text-left text-sm"><caption class="sr-only">Evidence files</caption><thead class="bg-paper text-xs uppercase tracking-wider text-ink-muted"><tr><th scope="col" class="p-3">Document</th><th scope="col" class="p-3">Type</th><th scope="col" class="p-3">Standard</th><th scope="col" class="p-3">Date / agency / officer</th><th scope="col" class="p-3">Uploaded</th><th scope="col" class="p-3"><span class="sr-only">Actions</span></th></tr></thead><tbody class="divide-y divide-rule align-top"><!--[-->`);
+      ssrRenderList(__props.evidence.data, (e) => {
+        _push(`<tr class="${ssrRenderClass(!e.current && "opacity-70")}"><th scope="row" class="p-3 font-normal"><a${ssrRenderAttr("href", `${unref(p)}/compliance/evidence/${e.id}/download`)} class="link font-medium">${ssrInterpolate(e.title)}</a><span class="block text-xs text-ink-muted">v${ssrInterpolate(e.version)}${ssrInterpolate(e.current ? "" : " (superseded)")} · ${ssrInterpolate(fmtSize(e.size))} · scan: ${ssrInterpolate(e.scan)}</span></th><td class="p-3">${ssrInterpolate(e.kind_label)}</td><td class="p-3">${ssrInterpolate(e.standard ?? "—")}</td><td class="p-3 text-xs">${ssrInterpolate(unref(date)(e.assessed_on))}<br>${ssrInterpolate(e.agency ?? "")}<br>${ssrInterpolate(e.officer ?? "")}</td><td class="p-3 text-xs">${ssrInterpolate(unref(when)(e.uploaded_at))}<br>${ssrInterpolate(e.uploaded_by)}</td><td class="p-3 text-xs">`);
+        if (e.current) {
+          _push(`<button type="button" class="link">New version</button>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</td></tr>`);
+      });
+      _push(`<!--]-->`);
+      if (!__props.evidence.data.length) {
+        _push(`<tr><td colspan="6" class="p-4 text-ink-muted">No evidence matches.</td></tr>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</tbody></table></div>`);
+      _push(ssrRenderComponent(_sfc_main$L, {
+        links: __props.evidence.links,
+        class: "mt-4"
+      }, null, _parent));
+      _push(`<!--]-->`);
+    };
+  }
+});
+const _sfc_setup$K = _sfc_main$K.setup;
+_sfc_main$K.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Compliance/Evidence.vue");
+  return _sfc_setup$K ? _sfc_setup$K(props, ctx) : void 0;
+};
+const __vite_glob_0_8 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$K
+}, Symbol.toStringTag, { value: "Module" }));
+const _sfc_main$J = /* @__PURE__ */ defineComponent({
+  __name: "Index",
+  __ssrInlineRender: true,
+  props: {
+    stats: {},
+    standards: {},
+    checks: {},
+    options: {},
+    can: {}
+  },
+  setup(__props) {
+    const props = __props;
+    const p = usePage().props.admin.prefix;
+    const category = ref("");
+    const status = ref("");
+    const order = ref([...props.standards]);
+    const reordered = ref(false);
+    const rows = computed(() => order.value.filter((s) => (!category.value || s.category === category.value) && (!status.value || s.compliance_status === status.value || s.certification_status === status.value)));
+    const announce = ref("");
+    const tiles = computed(() => [
+      { label: "Applicable standards", n: props.stats.applicable },
+      { label: "Compliant (internally verified)", n: props.stats.compliant, good: true },
+      { label: "Formal certifications / assessments", n: props.stats.certified, good: true },
+      { label: "Assessments in progress", n: props.stats.in_assessment },
+      { label: "Not yet verified", n: props.stats.not_verified },
+      { label: "Open mandatory requirements", n: props.stats.pending_requirements, bad: props.stats.pending_requirements > 0 },
+      { label: "Expired certificates", n: props.stats.expired, bad: props.stats.expired > 0 },
+      { label: "Expiring within 90 days", n: props.stats.expiring, bad: props.stats.expiring > 0 },
+      { label: "Open findings & corrective actions", n: props.stats.open_actions, bad: props.stats.overdue_actions > 0, note: props.stats.overdue_actions ? `${props.stats.overdue_actions} overdue` : "" },
+      { label: "Unpublished changes", n: props.stats.unpublished }
+    ]);
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(unref(Head), { title: "Compliance & certifications · HRI Admin" }, null, _parent));
+      _push(`<div class="flex flex-wrap items-end justify-between gap-4"><div><h1 class="font-serif text-3xl">Website compliance &amp; certifications</h1><p class="mt-2 max-w-3xl text-sm text-ink-muted"> The standards register drives the “Standards &amp; Compliance” footer and the public <a href="/website-compliance/" target="_blank" class="link">website compliance page</a>. “Compliant with” means HRI has implemented and internally verified a standard. “Certified” is recorded only with a certificate issued by the authorised body. </p></div><div class="flex flex-wrap gap-2">`);
+      if (__props.can.evidence) {
+        _push(ssrRenderComponent(unref(Link), {
+          href: `${unref(p)}/compliance/evidence`,
+          class: "btn btn-ghost"
+        }, {
+          default: withCtx((_, _push2, _parent2, _scopeId) => {
+            if (_push2) {
+              _push2(`Evidence library`);
+            } else {
+              return [
+                createTextVNode("Evidence library")
+              ];
+            }
+          }),
+          _: 1
+        }, _parent));
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.can.records) {
+        _push(ssrRenderComponent(unref(Link), {
+          href: `${unref(p)}/content/compliance`,
+          class: "btn btn-ghost"
+        }, {
+          default: withCtx((_, _push2, _parent2, _scopeId) => {
+            if (_push2) {
+              _push2(`Findings &amp; actions`);
+            } else {
+              return [
+                createTextVNode("Findings & actions")
+              ];
+            }
+          }),
+          _: 1
+        }, _parent));
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.can.manage) {
+        _push(ssrRenderComponent(unref(Link), {
+          href: `${unref(p)}/compliance/standards/create`,
+          class: "btn btn-primary"
+        }, {
+          default: withCtx((_, _push2, _parent2, _scopeId) => {
+            if (_push2) {
+              _push2(`Add standard`);
+            } else {
+              return [
+                createTextVNode("Add standard")
+              ];
+            }
+          }),
+          _: 1
+        }, _parent));
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div></div><dl class="mt-6 grid grid-cols-2 gap-px border border-rule bg-rule sm:grid-cols-3 lg:grid-cols-5"><!--[-->`);
+      ssrRenderList(tiles.value, (t) => {
+        _push(`<div class="bg-white p-4"><dt class="text-xs uppercase tracking-wider text-ink-muted">${ssrInterpolate(t.label)}</dt><dd class="${ssrRenderClass([t.bad ? "text-alert" : t.good && t.n ? "text-success" : "", "font-serif text-3xl"])}">${ssrInterpolate(t.n)}`);
+        if (t.note) {
+          _push(`<span class="ml-2 font-sans text-xs text-alert">${ssrInterpolate(t.note)}</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</dd></div>`);
+      });
+      _push(`<!--]--></dl><section class="card mt-8 p-5" aria-labelledby="auto"><div class="flex flex-wrap items-baseline justify-between gap-3"><h2 id="auto" class="font-serif text-xl">Automated checks</h2><div class="flex gap-3 text-sm">`);
+      _push(ssrRenderComponent(unref(Link), {
+        href: `${unref(p)}/compliance/checks`,
+        class: "link"
+      }, {
+        default: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`Details and history`);
+          } else {
+            return [
+              createTextVNode("Details and history")
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      if (__props.can.manage) {
+        _push(`<button type="button" class="link">Run now</button>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div></div><p class="mt-1 text-sm text-ink-muted"><strong>Monitoring indicators only.</strong> Automated results are not a formal or independent assessment and never change a standard&#39;s status.</p><ul class="mt-3 grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3"><!--[-->`);
+      ssrRenderList(__props.checks, (c) => {
+        _push(`<li class="flex items-start gap-2"><span class="${ssrRenderClass([[unref(tag), unref(tone)[c.status ?? "skip"]], "w-12 shrink-0 text-center uppercase"])}">${ssrInterpolate(c.status ?? "n/a")}</span><span><span class="font-medium">${ssrInterpolate(c.label)}</span><br><span class="text-ink-muted">${ssrInterpolate(c.summary ?? "Not run yet.")}</span></span></li>`);
+      });
+      _push(`<!--]--></ul></section><section class="mt-8" aria-labelledby="reg"><div class="flex flex-wrap items-end justify-between gap-3"><h2 id="reg" class="font-serif text-2xl">Standards register</h2><div class="flex flex-wrap items-end gap-2"><div><label for="fc" class="field-label">Category</label><select id="fc" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(category.value) ? ssrLooseContain(category.value, "") : ssrLooseEqual(category.value, "")) ? " selected" : ""}>All</option><!--[-->`);
+      ssrRenderList(__props.options.categories, (l, k) => {
+        _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(category.value) ? ssrLooseContain(category.value, k) : ssrLooseEqual(category.value, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+      });
+      _push(`<!--]--></select></div><div><label for="fs" class="field-label">Status</label><select id="fs" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(status.value) ? ssrLooseContain(status.value, "") : ssrLooseEqual(status.value, "")) ? " selected" : ""}>All</option><!--[-->`);
+      ssrRenderList(__props.options.compliance, (l, k) => {
+        _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(status.value) ? ssrLooseContain(status.value, k) : ssrLooseEqual(status.value, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+      });
+      _push(`<!--]--><!--[-->`);
+      ssrRenderList(__props.options.certification, (l, k) => {
+        _push(`<option${ssrRenderAttr("value", k)}${ssrIncludeBooleanAttr(Array.isArray(status.value) ? ssrLooseContain(status.value, k) : ssrLooseEqual(status.value, k)) ? " selected" : ""}>${ssrInterpolate(l)}</option>`);
+      });
+      _push(`<!--]--></select></div>`);
+      if (reordered.value && __props.can.display) {
+        _push(`<button type="button" class="btn btn-primary">Save order</button>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div></div><p class="sr-only" aria-live="polite">${ssrInterpolate(announce.value)}</p><div class="mt-3 overflow-x-auto border border-rule bg-white"><table class="w-full text-left text-sm"><caption class="sr-only">Standards register, in public display order</caption><thead class="bg-paper text-xs uppercase tracking-wider text-ink-muted"><tr><th scope="col" class="p-3">Standard</th><th scope="col" class="p-3">Applicability</th><th scope="col" class="p-3">Compliance</th><th scope="col" class="p-3">Certification</th><th scope="col" class="p-3">Requirements</th><th scope="col" class="p-3">Public</th>`);
+      if (__props.can.display) {
+        _push(`<th scope="col" class="p-3"><span class="sr-only">Order</span></th>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</tr></thead><tbody class="divide-y divide-rule"><!--[-->`);
+      ssrRenderList(rows.value, (s) => {
+        _push(`<tr><th scope="row" class="p-3 font-normal">`);
+        _push(ssrRenderComponent(unref(Link), {
+          href: `${unref(p)}/compliance/standards/${s.id}`,
+          class: "link font-medium"
+        }, {
+          default: withCtx((_, _push2, _parent2, _scopeId) => {
+            if (_push2) {
+              _push2(`${ssrInterpolate(s.short_name)}`);
+            } else {
+              return [
+                createTextVNode(toDisplayString(s.short_name), 1)
+              ];
+            }
+          }),
+          _: 2
+        }, _parent));
+        _push(`<span class="block text-xs text-ink-muted">${ssrInterpolate(__props.options.categories[s.category])}`);
+        if (s.version) {
+          _push(`<!--[--> · ${ssrInterpolate(s.version)}<!--]-->`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</span></th><td class="p-3">${ssrInterpolate(__props.options.applicability[s.applicability])}</td><td class="p-3"><span class="${ssrRenderClass([unref(tag), unref(tone)[s.compliance_status]])}">${ssrInterpolate(__props.options.compliance[s.compliance_status])}</span>`);
+        if (s.last_verified_on) {
+          _push(`<span class="block text-xs text-ink-muted">Verified ${ssrInterpolate(unref(date)(s.last_verified_on))}</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</td><td class="p-3"><span class="${ssrRenderClass([unref(tag), unref(tone)[s.expired ? "expired" : s.certification_status]])}">${ssrInterpolate(s.expired ? "Expired" : __props.options.certification[s.certification_status])}</span>`);
+        if (s.expires_on) {
+          _push(`<span class="block text-xs text-ink-muted">Valid to ${ssrInterpolate(unref(date)(s.expires_on))}</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</td><td class="p-3">${ssrInterpolate(s.done)} / ${ssrInterpolate(s.requirements)} met `);
+        if (s.open) {
+          _push(`<span class="block text-xs text-alert">${ssrInterpolate(s.open)} mandatory open</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</td><td class="p-3 text-xs">`);
+        if (s.show_in_footer) {
+          _push(`<span>Footer · </span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (s.show_on_page) {
+          _push(`<span>Page</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (!s.show_in_footer && !s.show_on_page) {
+          _push(`<span>Hidden</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`<span class="${ssrRenderClass([s.unpublished ? "font-medium text-[#6b4e00]" : "text-ink-muted", "block"])}">${ssrInterpolate(!s.published ? "Not published" : s.unpublished ? "Unpublished changes" : "Published")} (${ssrInterpolate(s.mode)})</span></td>`);
+        if (__props.can.display) {
+          _push(`<td class="whitespace-nowrap p-3">`);
+          if (!category.value && !status.value) {
+            _push(`<!--[--><button type="button" class="btn btn-ghost !px-2 !py-1"${ssrRenderAttr("aria-label", `Move ${s.short_name} up`)}>↑</button><button type="button" class="btn btn-ghost ml-1 !px-2 !py-1"${ssrRenderAttr("aria-label", `Move ${s.short_name} down`)}>↓</button><!--]-->`);
+          } else {
+            _push(`<!---->`);
+          }
+          _push(`</td>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</tr>`);
+      });
+      _push(`<!--]-->`);
+      if (!rows.value.length) {
+        _push(`<tr><td colspan="7" class="p-4 text-ink-muted">No standards match.</td></tr>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</tbody></table></div><p class="mt-2 text-xs text-ink-muted">Last automated run: ${ssrInterpolate(unref(when)(__props.checks.find((c) => c.at)?.at))}</p></section><!--]-->`);
+    };
+  }
+});
+const _sfc_setup$J = _sfc_main$J.setup;
+_sfc_main$J.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Compliance/Index.vue");
+  return _sfc_setup$J ? _sfc_setup$J(props, ctx) : void 0;
+};
+const __vite_glob_0_9 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$J
+}, Symbol.toStringTag, { value: "Module" }));
+const _sfc_main$I = /* @__PURE__ */ defineComponent({
   __name: "Dashboard",
   __ssrInlineRender: true,
   props: {
@@ -702,69 +2366,17 @@ const _sfc_main$K = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$K = _sfc_main$K.setup;
-_sfc_main$K.setup = (props, ctx) => {
+const _sfc_setup$I = _sfc_main$I.setup;
+_sfc_main$I.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Dashboard.vue");
-  return _sfc_setup$K ? _sfc_setup$K(props, ctx) : void 0;
+  return _sfc_setup$I ? _sfc_setup$I(props, ctx) : void 0;
 };
-const __vite_glob_0_6 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_10 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$K
+  default: _sfc_main$I
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$J = /* @__PURE__ */ defineComponent({
-  __name: "Pagination",
-  __ssrInlineRender: true,
-  props: {
-    links: {}
-  },
-  setup(__props) {
-    const clean = (l) => l.replace("&laquo;", "«").replace("&raquo;", "»");
-    return (_ctx, _push, _parent, _attrs) => {
-      if (__props.links.length > 3) {
-        _push(`<nav${ssrRenderAttrs(mergeProps({
-          "aria-label": "Pagination",
-          class: "mt-10"
-        }, _attrs))}><ul class="flex flex-wrap gap-1"><!--[-->`);
-        ssrRenderList(__props.links, (l, i) => {
-          _push(`<li>`);
-          if (l.url) {
-            _push(ssrRenderComponent(unref(Link), {
-              href: l.url,
-              "preserve-scroll": "",
-              class: ["block min-w-10 border px-3 py-2 text-center text-sm", l.active ? "border-ink bg-ink text-white" : "border-rule bg-white text-ink hover:border-ink"],
-              "aria-current": l.active ? "page" : void 0
-            }, {
-              default: withCtx((_, _push2, _parent2, _scopeId) => {
-                if (_push2) {
-                  _push2(`${ssrInterpolate(clean(l.label))}`);
-                } else {
-                  return [
-                    createTextVNode(toDisplayString(clean(l.label)), 1)
-                  ];
-                }
-              }),
-              _: 2
-            }, _parent));
-          } else {
-            _push(`<span class="block min-w-10 border border-rule px-3 py-2 text-center text-sm text-ink-muted">${ssrInterpolate(clean(l.label))}</span>`);
-          }
-          _push(`</li>`);
-        });
-        _push(`<!--]--></ul></nav>`);
-      } else {
-        _push(`<!---->`);
-      }
-    };
-  }
-});
-const _sfc_setup$J = _sfc_main$J.setup;
-_sfc_main$J.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/Pagination.vue");
-  return _sfc_setup$J ? _sfc_setup$J(props, ctx) : void 0;
-};
-const _sfc_main$I = /* @__PURE__ */ defineComponent({
+const _sfc_main$H = /* @__PURE__ */ defineComponent({
   __name: "Documents",
   __ssrInlineRender: true,
   props: {
@@ -809,24 +2421,24 @@ const _sfc_main$I = /* @__PURE__ */ defineComponent({
         _push(`</td><td class="p-3">${ssrInterpolate(d.category)}</td><td class="p-3">${ssrInterpolate(unref(fileSize)(d.size))}</td><td class="${ssrRenderClass([scanClass[d.scan], "p-3 font-medium"])}">${ssrInterpolate(d.scan)}</td><td class="p-3">${ssrInterpolate(d.at)}</td><td class="p-3 text-right"><button type="button" class="text-alert underline">Delete</button></td></tr>`);
       });
       _push(`<!--]--></tbody></table></div>`);
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.documents.links
       }, null, _parent));
       _push(`<!--]-->`);
     };
   }
 });
-const _sfc_setup$I = _sfc_main$I.setup;
-_sfc_main$I.setup = (props, ctx) => {
+const _sfc_setup$H = _sfc_main$H.setup;
+_sfc_main$H.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Documents.vue");
-  return _sfc_setup$I ? _sfc_setup$I(props, ctx) : void 0;
+  return _sfc_setup$H ? _sfc_setup$H(props, ctx) : void 0;
 };
-const __vite_glob_0_7 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_11 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$I
+  default: _sfc_main$H
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$H = /* @__PURE__ */ defineComponent({
+const _sfc_main$G = /* @__PURE__ */ defineComponent({
   __name: "Index",
   __ssrInlineRender: true,
   props: {
@@ -1026,17 +2638,17 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$H = _sfc_main$H.setup;
-_sfc_main$H.setup = (props, ctx) => {
+const _sfc_setup$G = _sfc_main$G.setup;
+_sfc_main$G.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Media/Index.vue");
-  return _sfc_setup$H ? _sfc_setup$H(props, ctx) : void 0;
+  return _sfc_setup$G ? _sfc_setup$G(props, ctx) : void 0;
 };
-const __vite_glob_0_8 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_12 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$H
+  default: _sfc_main$G
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$G = /* @__PURE__ */ defineComponent({
+const _sfc_main$F = /* @__PURE__ */ defineComponent({
   __name: "Show",
   __ssrInlineRender: true,
   props: {
@@ -1199,17 +2811,17 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$G = _sfc_main$G.setup;
-_sfc_main$G.setup = (props, ctx) => {
+const _sfc_setup$F = _sfc_main$F.setup;
+_sfc_main$F.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Media/Show.vue");
-  return _sfc_setup$G ? _sfc_setup$G(props, ctx) : void 0;
+  return _sfc_setup$F ? _sfc_setup$F(props, ctx) : void 0;
 };
-const __vite_glob_0_9 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_13 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$G
+  default: _sfc_main$F
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$F = /* @__PURE__ */ defineComponent({
+const _sfc_main$E = /* @__PURE__ */ defineComponent({
   __name: "Menus",
   __ssrInlineRender: true,
   props: {
@@ -1250,426 +2862,17 @@ const _sfc_main$F = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$F = _sfc_main$F.setup;
-_sfc_main$F.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Menus.vue");
-  return _sfc_setup$F ? _sfc_setup$F(props, ctx) : void 0;
-};
-const __vite_glob_0_10 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
-  __proto__: null,
-  default: _sfc_main$F
-}, Symbol.toStringTag, { value: "Module" }));
-function xsrf() {
-  const m = document.cookie.match(/(?:^|;\s*)XSRF-TOKEN=([^;]+)/);
-  return m ? decodeURIComponent(m[1]) : "";
-}
-class ApiError extends Error {
-  constructor(message, errors = {}, status = 0) {
-    super(message);
-    this.errors = errors;
-    this.status = status;
-  }
-  errors;
-  status;
-}
-async function api(url, init = {}) {
-  const isForm = init.body instanceof FormData;
-  const res = await fetch(url, {
-    method: init.method ?? "GET",
-    credentials: "same-origin",
-    headers: {
-      Accept: "application/json",
-      "X-Requested-With": "XMLHttpRequest",
-      "X-XSRF-TOKEN": xsrf(),
-      ...init.body && !isForm ? { "Content-Type": "application/json" } : {}
-    },
-    body: init.body ? isForm ? init.body : JSON.stringify(init.body) : void 0
-  });
-  if (res.status === 204) return void 0;
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) {
-    const errs = data?.errors ?? {};
-    const first = Object.values(errs)[0]?.[0];
-    throw new ApiError(first ?? data?.message ?? (res.status === 419 ? "Your session expired. Reload the page." : `Request failed (${res.status}).`), errs, res.status);
-  }
-  return data;
-}
-const _sfc_main$E = /* @__PURE__ */ defineComponent({
-  __name: "MediaPicker",
-  __ssrInlineRender: true,
-  props: /* @__PURE__ */ mergeModels({
-    multiple: { type: Boolean, default: false },
-    category: { default: null },
-    startTab: { default: "library" },
-    title: { default: "Choose an image" }
-  }, {
-    "open": { type: Boolean, ...{ default: false } },
-    "openModifiers": {}
-  }),
-  emits: /* @__PURE__ */ mergeModels(["select"], ["update:open"]),
-  setup(__props, { emit: __emit }) {
-    const props = __props;
-    const open = useModel(__props, "open");
-    const base = `${usePage().props.admin.prefix}/media`;
-    const dlg = ref();
-    const tab = ref(props.startTab);
-    const q = ref("");
-    const cat = ref("");
-    const items = ref([]);
-    const next = ref(1);
-    const loading = ref(false);
-    const error = ref("");
-    const chosen = ref(/* @__PURE__ */ new Map());
-    const categories = ref([]);
-    const status = ref("");
-    const pending = ref([]);
-    const uploadCat = ref("");
-    const uploading = ref(false);
-    let timer;
-    async function load(reset = false) {
-      if (reset) {
-        items.value = [];
-        next.value = 1;
-      }
-      if (!next.value || loading.value) return;
-      loading.value = true;
-      error.value = "";
-      try {
-        const params = new URLSearchParams({ page: String(next.value), pickable: "1", q: q.value, ...cat.value ? { category: cat.value } : {}, ...categories.value.length ? {} : { with_categories: "1" } });
-        const r = await api(`${base}?${params}`);
-        if (r.categories) {
-          categories.value = r.categories;
-          const def = r.categories.find((c) => c.slug === props.category);
-          if (def && !uploadCat.value) uploadCat.value = String(def.id);
-          if (def && !cat.value && reset) {
-            cat.value = String(def.id);
-            loading.value = false;
-            return;
-          }
-        }
-        items.value.push(...r.data);
-        next.value = r.next;
-        status.value = `${r.total} image${r.total === 1 ? "" : "s"} found`;
-      } catch (e) {
-        error.value = e.message;
-      } finally {
-        loading.value = false;
-      }
-    }
-    watch([q, cat], () => {
-      clearTimeout(timer);
-      timer = window.setTimeout(() => load(true), 300);
-    });
-    watch(open, async (v) => {
-      if (v) {
-        tab.value = props.startTab;
-        chosen.value = /* @__PURE__ */ new Map();
-        error.value = "";
-        await nextTick();
-        dlg.value?.showModal();
-        if (!items.value.length) load(true);
-      } else if (dlg.value?.open) dlg.value.close();
-    });
-    const canUpload = computed(() => pending.value.length > 0 && pending.value.every((p) => p.decorative || p.alt.trim().length >= 3));
-    onBeforeUnmount(() => pending.value.forEach((p) => URL.revokeObjectURL(p.url)));
-    return (_ctx, _push, _parent, _attrs) => {
-      _push(`<dialog${ssrRenderAttrs(mergeProps({
-        ref_key: "dlg",
-        ref: dlg,
-        class: "m-auto w-[min(72rem,96vw)] max-h-[92vh] border border-rule bg-white p-0 text-ink shadow-2xl backdrop:bg-ink/60",
-        "aria-labelledby": "mp-title"
-      }, _attrs))}><div class="flex items-center justify-between border-b border-rule bg-paper-deep px-5 py-3"><h2 id="mp-title" class="font-serif text-xl">${ssrInterpolate(__props.title)}</h2><button type="button" class="btn btn-ghost px-3 py-1">Close<span class="sr-only"> image picker</span></button></div><div class="flex gap-1 border-b border-rule px-5 pt-3" role="tablist"><button type="button" role="tab"${ssrRenderAttr("aria-selected", tab.value === "library")} class="${ssrRenderClass([tab.value === "library" ? "border-b-2 border-ink" : "text-ink-muted", "px-4 py-2 text-sm font-medium"])}">Media Library</button><button type="button" role="tab"${ssrRenderAttr("aria-selected", tab.value === "upload")} class="${ssrRenderClass([tab.value === "upload" ? "border-b-2 border-ink" : "text-ink-muted", "px-4 py-2 text-sm font-medium"])}">Upload new</button></div><p class="sr-only" aria-live="polite">${ssrInterpolate(status.value)}</p>`);
-      if (error.value) {
-        _push(`<p class="mx-5 mt-3 border-l-4 border-alert bg-[#fbeeec] p-3 text-sm" role="alert">${ssrInterpolate(error.value)}</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<div class="p-5" style="${ssrRenderStyle(tab.value === "library" ? null : { display: "none" })}"><div class="flex flex-wrap gap-3"><div class="grow"><label for="mp-q" class="sr-only">Search images</label><input id="mp-q"${ssrRenderAttr("value", q.value)} type="search" class="field" placeholder="Search by title, alt text, file name, tag or where it is used…"></div><div><label for="mp-c" class="sr-only">Category</label><select id="mp-c" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(cat.value) ? ssrLooseContain(cat.value, "") : ssrLooseEqual(cat.value, "")) ? " selected" : ""}>All categories</option><!--[-->`);
-      ssrRenderList(categories.value, (c) => {
-        _push(`<option${ssrRenderAttr("value", String(c.id))}${ssrIncludeBooleanAttr(Array.isArray(cat.value) ? ssrLooseContain(cat.value, String(c.id)) : ssrLooseEqual(cat.value, String(c.id))) ? " selected" : ""}>${ssrInterpolate(c.name)}</option>`);
-      });
-      _push(`<!--]--></select></div></div><ul class="mt-4 grid max-h-[55vh] grid-cols-2 gap-3 overflow-y-auto sm:grid-cols-4 lg:grid-cols-6" aria-label="Library images"><!--[-->`);
-      ssrRenderList(items.value, (m) => {
-        _push(`<li><button type="button" class="${ssrRenderClass([chosen.value.has(m.id) ? "border-ink" : "border-transparent hover:border-rule", "group relative block w-full border-2 text-left focus-visible:outline-offset-2"])}"${ssrRenderAttr("aria-pressed", chosen.value.has(m.id))}${ssrRenderAttr("title", m.title ?? "")}><img${ssrRenderAttr("src", m.thumb ?? "")} alt="" loading="lazy" class="aspect-square w-full bg-paper-deep object-cover"><span class="block truncate px-1 py-1 text-xs">${ssrInterpolate(m.title || "Untitled")}</span><span class="sr-only">${ssrInterpolate(m.alt ? `Alternative text: ${m.alt}` : "No alternative text")}</span>`);
-        if (m.needs_alt) {
-          _push(`<span class="absolute left-1 top-1 bg-alert px-1 text-[10px] font-semibold text-white">No alt text</span>`);
-        } else {
-          _push(`<!---->`);
-        }
-        if (chosen.value.has(m.id)) {
-          _push(`<span class="absolute right-1 top-1 bg-ink px-1.5 text-xs text-white" aria-hidden="true">✓</span>`);
-        } else {
-          _push(`<!---->`);
-        }
-        _push(`</button></li>`);
-      });
-      _push(`<!--]--></ul>`);
-      if (!loading.value && !items.value.length) {
-        _push(`<p class="mt-6 text-sm text-ink-muted">No images found. Use “Upload new” to add one.</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<div class="mt-4 flex items-center gap-3">`);
-      if (next.value) {
-        _push(`<button type="button" class="btn btn-ghost"${ssrIncludeBooleanAttr(loading.value) ? " disabled" : ""}>${ssrInterpolate(loading.value ? "Loading…" : "Load more")}</button>`);
-      } else {
-        _push(`<!---->`);
-      }
-      if (__props.multiple) {
-        _push(`<!--[--><span class="ml-auto text-sm">${ssrInterpolate(chosen.value.size)} selected</span><button type="button" class="btn btn-primary"${ssrIncludeBooleanAttr(!chosen.value.size) ? " disabled" : ""}>Use selected</button><!--]-->`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`</div></div><div class="p-5" style="${ssrRenderStyle(tab.value === "upload" ? null : { display: "none" })}"><label class="flex cursor-pointer flex-col items-center justify-center border-2 border-dashed border-rule bg-paper p-6 text-center hover:border-ink"><span class="font-medium">Drop images here or <span class="link">choose files</span></span><span class="mt-1 text-xs text-ink-muted">JPEG, PNG, WebP or GIF · up to 15 MB each${ssrInterpolate(__props.multiple ? " · several at once" : "")}</span><input type="file" class="sr-only" accept=".jpg,.jpeg,.png,.webp,.gif"${ssrIncludeBooleanAttr(__props.multiple) ? " multiple" : ""}></label>`);
-      if (pending.value.length) {
-        _push(`<div class="mt-4 max-h-[48vh] space-y-3 overflow-y-auto"><!--[-->`);
-        ssrRenderList(pending.value, (p, i) => {
-          _push(`<div class="grid gap-3 border border-rule p-3 md:grid-cols-[7rem_1fr]"><img${ssrRenderAttr("src", p.url)} alt="" class="h-28 w-28 bg-paper-deep object-contain"><div class="grid gap-2 md:grid-cols-2"><p class="text-xs text-ink-muted md:col-span-2">${ssrInterpolate(p.file.name)} · ${ssrInterpolate(unref(fileSize)(p.file.size))}</p><div class="md:col-span-2"><label${ssrRenderAttr("for", `mp-alt-${i}`)} class="field-label">Alternative text`);
-          if (!p.decorative) {
-            _push(`<span class="text-alert" aria-hidden="true"> *</span>`);
-          } else {
-            _push(`<!---->`);
-          }
-          _push(`</label><input${ssrRenderAttr("id", `mp-alt-${i}`)}${ssrRenderAttr("value", p.alt)} class="field"${ssrIncludeBooleanAttr(p.decorative) ? " disabled" : ""}${ssrIncludeBooleanAttr(!p.decorative) ? " required" : ""} maxlength="500" placeholder="Describe what the image shows, e.g. “Prof. A. Sen lecturing in the main auditorium”"></div><label class="flex items-center gap-2 text-sm md:col-span-2"><input${ssrIncludeBooleanAttr(Array.isArray(p.decorative) ? ssrLooseContain(p.decorative, null) : p.decorative) ? " checked" : ""} type="checkbox" class="accent-ink"> Decorative only (conveys no information; screen readers skip it)</label><div><label${ssrRenderAttr("for", `mp-t-${i}`)} class="field-label">Title</label><input${ssrRenderAttr("id", `mp-t-${i}`)}${ssrRenderAttr("value", p.title)} class="field" maxlength="255"></div><div><label${ssrRenderAttr("for", `mp-cr-${i}`)} class="field-label">Credit / copyright</label><input${ssrRenderAttr("id", `mp-cr-${i}`)}${ssrRenderAttr("value", p.credit)} class="field" maxlength="500" placeholder="e.g. Photo: HRI / A. Kumar"></div><div class="md:col-span-2"><label${ssrRenderAttr("for", `mp-ca-${i}`)} class="field-label">Caption</label><input${ssrRenderAttr("id", `mp-ca-${i}`)}${ssrRenderAttr("value", p.caption)} class="field" maxlength="1000"></div>`);
-          if (p.err) {
-            _push(`<p class="field-error md:col-span-2" role="alert">${ssrInterpolate(p.err)}</p>`);
-          } else {
-            _push(`<!---->`);
-          }
-          _push(`<button type="button" class="justify-self-start text-xs text-alert underline">Remove</button></div></div>`);
-        });
-        _push(`<!--]--></div>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<div class="mt-4 flex flex-wrap items-end gap-3"><div><label for="mp-uc" class="field-label">Category</label><select id="mp-uc" class="field"><option value=""${ssrIncludeBooleanAttr(Array.isArray(uploadCat.value) ? ssrLooseContain(uploadCat.value, "") : ssrLooseEqual(uploadCat.value, "")) ? " selected" : ""}>—</option><!--[-->`);
-      ssrRenderList(categories.value, (c) => {
-        _push(`<option${ssrRenderAttr("value", String(c.id))}${ssrIncludeBooleanAttr(Array.isArray(uploadCat.value) ? ssrLooseContain(uploadCat.value, String(c.id)) : ssrLooseEqual(uploadCat.value, String(c.id))) ? " selected" : ""}>${ssrInterpolate(c.name)}</option>`);
-      });
-      _push(`<!--]--></select></div><button type="button" class="btn btn-primary ml-auto"${ssrIncludeBooleanAttr(!canUpload.value || uploading.value) ? " disabled" : ""}>${ssrInterpolate(uploading.value ? "Uploading…" : `Upload ${pending.value.length || ""} and use`)}</button></div>`);
-      if (pending.value.length && !canUpload.value) {
-        _push(`<p class="mt-2 text-xs text-ink-muted">Each image needs alternative text (at least 3 characters) or must be marked decorative.</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`</div></dialog>`);
-    };
-  }
-});
 const _sfc_setup$E = _sfc_main$E.setup;
 _sfc_main$E.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/MediaPicker.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Menus.vue");
   return _sfc_setup$E ? _sfc_setup$E(props, ctx) : void 0;
 };
+const __vite_glob_0_14 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$E
+}, Symbol.toStringTag, { value: "Module" }));
 const _sfc_main$D = /* @__PURE__ */ defineComponent({
-  __name: "MediaDetailsDialog",
-  __ssrInlineRender: true,
-  props: /* @__PURE__ */ mergeModels({
-    item: {}
-  }, {
-    "open": { type: Boolean, ...{ default: false } },
-    "openModifiers": {}
-  }),
-  emits: /* @__PURE__ */ mergeModels(["updated"], ["update:open"]),
-  setup(__props, { emit: __emit }) {
-    const props = __props;
-    const open = useModel(__props, "open");
-    const prefix = usePage().props.admin.prefix;
-    const dlg = ref();
-    const form = ref({ title: "", alt: "", is_decorative: false, caption: "", credit: "", source: "", focal_x: 50, focal_y: 50 });
-    const error = ref("");
-    const saving = ref(false);
-    watch(open, async (v) => {
-      if (v) {
-        const i = props.item;
-        form.value = { title: i.title ?? "", alt: i.alt ?? "", is_decorative: i.is_decorative, caption: i.caption ?? "", credit: i.credit ?? "", source: i.source ?? "", focal_x: i.focal_x, focal_y: i.focal_y };
-        error.value = "";
-        await nextTick();
-        dlg.value?.showModal();
-      } else dlg.value?.close();
-    });
-    return (_ctx, _push, _parent, _attrs) => {
-      _push(`<dialog${ssrRenderAttrs(mergeProps({
-        ref_key: "dlg",
-        ref: dlg,
-        class: "m-auto w-[min(44rem,96vw)] border border-rule bg-white p-0 backdrop:bg-ink/60",
-        "aria-labelledby": "md-t"
-      }, _attrs))}><form class="grid gap-3 p-5"><h2 id="md-t" class="font-serif text-xl">Image details</h2><p class="text-xs text-ink-muted">Changes apply wherever this image is used (${ssrInterpolate(__props.item.usages ?? "n/a")} place(s)).</p><div><p class="field-label">Focal point <span class="font-normal text-ink-muted">(click the image; keeps the subject visible when cropped to fit)</span></p><div class="relative inline-block cursor-crosshair"><img${ssrRenderAttr("src", __props.item.preview ?? __props.item.thumb ?? "")} alt="" class="max-h-56 w-auto"><span class="pointer-events-none absolute h-5 w-5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-gold/80 shadow" style="${ssrRenderStyle({ left: `${form.value.focal_x}%`, top: `${form.value.focal_y}%` })}" aria-hidden="true"></span></div><div class="mt-1 flex gap-3 text-sm"><label>X % <input${ssrRenderAttr("value", form.value.focal_x)} type="number" min="0" max="100" class="field w-20"></label><label>Y % <input${ssrRenderAttr("value", form.value.focal_y)} type="number" min="0" max="100" class="field w-20"></label></div></div><div><label for="md-alt" class="field-label">Alternative text`);
-      if (!form.value.is_decorative) {
-        _push(`<span class="text-alert" aria-hidden="true"> *</span>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`</label><input id="md-alt"${ssrRenderAttr("value", form.value.alt)} class="field" maxlength="500"${ssrIncludeBooleanAttr(form.value.is_decorative) ? " disabled" : ""}></div><label class="flex items-center gap-2 text-sm"><input${ssrIncludeBooleanAttr(Array.isArray(form.value.is_decorative) ? ssrLooseContain(form.value.is_decorative, null) : form.value.is_decorative) ? " checked" : ""} type="checkbox" class="accent-ink"> Decorative only</label><div class="grid gap-3 md:grid-cols-2"><div><label for="md-ti" class="field-label">Title</label><input id="md-ti"${ssrRenderAttr("value", form.value.title)} class="field" maxlength="255"></div><div><label for="md-cr" class="field-label">Credit / copyright</label><input id="md-cr"${ssrRenderAttr("value", form.value.credit)} class="field" maxlength="500"></div><div class="md:col-span-2"><label for="md-ca" class="field-label">Caption</label><input id="md-ca"${ssrRenderAttr("value", form.value.caption)} class="field" maxlength="1000"></div><div class="md:col-span-2"><label for="md-so" class="field-label">Photographer / source</label><input id="md-so"${ssrRenderAttr("value", form.value.source)} class="field" maxlength="500"></div></div>`);
-      if (error.value) {
-        _push(`<p class="field-error" role="alert">${ssrInterpolate(error.value)}</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<div class="flex flex-wrap items-center gap-2"><button class="btn btn-primary"${ssrIncludeBooleanAttr(saving.value) ? " disabled" : ""}>Save</button><button type="button" class="btn btn-ghost">Cancel</button><a${ssrRenderAttr("href", `${unref(prefix)}/media/${__props.item.id}`)} target="_blank" class="link ml-auto text-sm">Crop, replace or view usage in the Media Library ↗</a></div></form></dialog>`);
-    };
-  }
-});
-const _sfc_setup$D = _sfc_main$D.setup;
-_sfc_main$D.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/MediaDetailsDialog.vue");
-  return _sfc_setup$D ? _sfc_setup$D(props, ctx) : void 0;
-};
-const KEY = /* @__PURE__ */ Symbol("mediaMap");
-function provideMediaMap(initial = {}) {
-  const map = reactive({ ...initial });
-  provide(KEY, map);
-  return map;
-}
-function useMediaMap(prefix) {
-  const map = inject(KEY, reactive({}));
-  const pending = /* @__PURE__ */ new Set();
-  async function ensure(ids) {
-    const missing = ids.filter((i) => i && !map[i] && !pending.has(i));
-    if (!missing.length) return;
-    missing.forEach((i) => pending.add(i));
-    const r = await api(`${prefix}/media/lookup?ids=${missing.join(",")}`).catch(() => ({}));
-    Object.assign(map, r);
-  }
-  const put = (items) => items.forEach((m) => map[m.id] = m);
-  return { map, ensure, put };
-}
-const _sfc_main$C = /* @__PURE__ */ defineComponent({
-  __name: "MediaField",
-  __ssrInlineRender: true,
-  props: /* @__PURE__ */ mergeModels({
-    id: {},
-    label: {},
-    required: { type: Boolean },
-    category: {},
-    help: {},
-    error: {}
-  }, {
-    "modelValue": {},
-    "modelModifiers": {}
-  }),
-  emits: ["update:modelValue"],
-  setup(__props) {
-    const model = useModel(__props, "modelValue");
-    const prefix = usePage().props.admin.prefix;
-    const { map, ensure, put } = useMediaMap(prefix);
-    const picker = ref(false);
-    const startTab = ref("library");
-    const details = ref(false);
-    ref();
-    const item = computed(() => typeof model.value === "number" || typeof model.value === "string" && /^\d+$/.test(model.value) ? map[Number(model.value)] ?? null : null);
-    const legacy = computed(() => typeof model.value === "string" && !/^\d+$/.test(model.value) ? model.value : null);
-    onMounted(() => item.value === null && model.value && !legacy.value && ensure([Number(model.value)]));
-    watch(model, (v) => v && !legacy.value && ensure([Number(v)]));
-    const pick = (items) => {
-      if (items[0]) {
-        put(items);
-        model.value = items[0].id;
-      }
-    };
-    const updated = (m) => put([m]);
-    return (_ctx, _push, _parent, _attrs) => {
-      _push(`<div${ssrRenderAttrs(mergeProps({
-        id: __props.id,
-        role: "group",
-        "aria-labelledby": `${__props.id}-l`,
-        "aria-describedby": [__props.help && `${__props.id}-h`, __props.error && `${__props.id}-e`].filter(Boolean).join(" ") || void 0
-      }, _attrs))}><p${ssrRenderAttr("id", `${__props.id}-l`)} class="field-label">${ssrInterpolate(__props.label)}`);
-      if (__props.required) {
-        _push(`<span class="text-alert" aria-hidden="true"> *</span>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`</p><div class="flex flex-wrap items-start gap-4 border border-rule bg-paper p-3"><div class="h-28 w-28 shrink-0 bg-paper-deep">`);
-      if (item.value?.thumb) {
-        _push(`<img${ssrRenderAttr("src", item.value.thumb)}${ssrRenderAttr("alt", item.value.alt ?? "")} class="h-28 w-28 object-cover">`);
-      } else if (legacy.value) {
-        _push(`<img${ssrRenderAttr("src", legacy.value)} alt="" class="h-28 w-28 object-cover">`);
-      } else {
-        _push(`<span class="flex h-full items-center justify-center text-xs text-ink-muted">No image</span>`);
-      }
-      _push(`</div><div class="min-w-0 grow text-sm">`);
-      if (item.value) {
-        _push(`<!--[--><p class="font-medium">${ssrInterpolate(item.value.title || "Untitled image")}</p><p class="text-ink-muted">${ssrInterpolate(item.value.width)}×${ssrInterpolate(item.value.height)} px`);
-        if (item.value.category) {
-          _push(`<span> · ${ssrInterpolate(item.value.category)}</span>`);
-        } else {
-          _push(`<!---->`);
-        }
-        _push(`</p><p class="mt-1"><span class="text-ink-muted">Alt text:</span> ${ssrInterpolate(item.value.is_decorative ? "(decorative)" : item.value.alt || "—")}</p>`);
-        if (item.value.needs_alt) {
-          _push(`<p class="mt-1 font-medium text-alert">Add alternative text before saving.</p>`);
-        } else {
-          _push(`<!---->`);
-        }
-        _push(`<!--]-->`);
-      } else if (legacy.value) {
-        _push(`<p class="text-ink-muted">Legacy image <code class="break-all">${ssrInterpolate(legacy.value)}</code> — choose a library image to replace it.</p>`);
-      } else if (model.value) {
-        _push(`<p class="text-ink-muted">Loading…</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<div class="mt-2 flex flex-wrap gap-2"><button type="button" class="btn btn-ghost px-2 py-1 text-xs">Upload new image</button><button type="button" class="btn btn-ghost px-2 py-1 text-xs">${ssrInterpolate(model.value ? "Replace…" : "Select from Media Library")}</button>`);
-      if (item.value) {
-        _push(`<!--[--><button type="button" class="btn btn-ghost px-2 py-1 text-xs">Preview</button><button type="button" class="btn btn-ghost px-2 py-1 text-xs">Edit image details</button><!--]-->`);
-      } else {
-        _push(`<!---->`);
-      }
-      if (model.value) {
-        _push(`<button type="button" class="px-2 py-1 text-xs text-alert underline">Remove</button>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`</div></div></div>`);
-      if (__props.help) {
-        _push(`<p${ssrRenderAttr("id", `${__props.id}-h`)} class="mt-1 text-xs text-ink-muted">${ssrInterpolate(__props.help)}</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      if (__props.error) {
-        _push(`<p${ssrRenderAttr("id", `${__props.id}-e`)} class="field-error" role="alert">${ssrInterpolate(__props.error)}</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(ssrRenderComponent(_sfc_main$E, {
-        open: picker.value,
-        "onUpdate:open": ($event) => picker.value = $event,
-        category: __props.category,
-        "start-tab": startTab.value,
-        title: __props.label,
-        onSelect: pick
-      }, null, _parent));
-      if (item.value) {
-        _push(ssrRenderComponent(_sfc_main$D, {
-          open: details.value,
-          "onUpdate:open": ($event) => details.value = $event,
-          item: item.value,
-          onUpdated: updated
-        }, null, _parent));
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<dialog class="m-auto max-w-[94vw] border border-rule bg-white p-3 backdrop:bg-ink/70"${ssrRenderAttr("aria-label", `Preview: ${item.value?.title ?? "image"}`)}>`);
-      if (item.value?.preview) {
-        _push(`<img${ssrRenderAttr("src", item.value.preview)}${ssrRenderAttr("alt", item.value.alt ?? "")} class="max-h-[80vh] w-auto">`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<form method="dialog" class="mt-2 text-right"><button class="btn btn-ghost px-3 py-1">Close preview</button></form></dialog></div>`);
-    };
-  }
-});
-const _sfc_setup$C = _sfc_main$C.setup;
-_sfc_main$C.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/MediaField.vue");
-  return _sfc_setup$C ? _sfc_setup$C(props, ctx) : void 0;
-};
-const _sfc_main$B = /* @__PURE__ */ defineComponent({
   __name: "GalleryField",
   __ssrInlineRender: true,
   props: /* @__PURE__ */ mergeModels({
@@ -1711,7 +2914,7 @@ const _sfc_main$B = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<!---->`);
       }
-      _push(ssrRenderComponent(_sfc_main$E, {
+      _push(ssrRenderComponent(_sfc_main$Q, {
         open: picker.value,
         "onUpdate:open": ($event) => picker.value = $event,
         multiple: "",
@@ -1724,13 +2927,13 @@ const _sfc_main$B = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$B = _sfc_main$B.setup;
-_sfc_main$B.setup = (props, ctx) => {
+const _sfc_setup$D = _sfc_main$D.setup;
+_sfc_main$D.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/GalleryField.vue");
-  return _sfc_setup$B ? _sfc_setup$B(props, ctx) : void 0;
+  return _sfc_setup$D ? _sfc_setup$D(props, ctx) : void 0;
 };
-const _sfc_main$A = /* @__PURE__ */ defineComponent({
+const _sfc_main$C = /* @__PURE__ */ defineComponent({
   __name: "FieldInput",
   __ssrInlineRender: true,
   props: /* @__PURE__ */ mergeModels({
@@ -1797,7 +3000,7 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
       } else if (__props.field.type === "boolean") {
         _push(`<label class="flex items-center gap-2 text-sm font-medium"><input${ssrRenderAttr("id", __props.id)}${ssrIncludeBooleanAttr(Array.isArray(model.value) ? ssrLooseContain(model.value, null) : model.value) ? " checked" : ""} type="checkbox" class="h-4 w-4 accent-ink"> ${ssrInterpolate(__props.field.label)}</label>`);
       } else if (__props.field.type === "image") {
-        _push(ssrRenderComponent(_sfc_main$C, {
+        _push(ssrRenderComponent(_sfc_main$O, {
           id: __props.id,
           modelValue: model.value,
           "onUpdate:modelValue": ($event) => model.value = $event,
@@ -1808,7 +3011,7 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
           error: __props.error
         }, null, _parent));
       } else if (__props.field.type === "gallery") {
-        _push(ssrRenderComponent(_sfc_main$B, {
+        _push(ssrRenderComponent(_sfc_main$D, {
           id: __props.id,
           modelValue: model.value,
           "onUpdate:modelValue": ($event) => model.value = $event,
@@ -1818,7 +3021,7 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
         }, null, _parent));
       } else if (__props.field.type === "html") {
         _push(`<div><div class="mb-1 flex gap-2 text-xs" role="tablist"><button type="button" role="tab"${ssrRenderAttr("aria-selected", !preview.value)} class="${ssrRenderClass([!preview.value ? "bg-ink text-white" : "bg-paper-deep", "px-2 py-1"])}">HTML</button><button type="button" role="tab"${ssrRenderAttr("aria-selected", preview.value)} class="${ssrRenderClass([preview.value ? "bg-ink text-white" : "bg-paper-deep", "px-2 py-1"])}">Preview</button><button type="button" class="ml-auto bg-paper-deep px-2 py-1">Insert image…</button></div>`);
-        _push(ssrRenderComponent(_sfc_main$E, {
+        _push(ssrRenderComponent(_sfc_main$Q, {
           open: inserting.value,
           "onUpdate:open": ($event) => inserting.value = $event,
           multiple: "",
@@ -1843,13 +3046,13 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$A = _sfc_main$A.setup;
-_sfc_main$A.setup = (props, ctx) => {
+const _sfc_setup$C = _sfc_main$C.setup;
+_sfc_main$C.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/FieldInput.vue");
-  return _sfc_setup$A ? _sfc_setup$A(props, ctx) : void 0;
+  return _sfc_setup$C ? _sfc_setup$C(props, ctx) : void 0;
 };
-const _sfc_main$z = /* @__PURE__ */ defineComponent({
+const _sfc_main$B = /* @__PURE__ */ defineComponent({
   __name: "SectionBuilder",
   __ssrInlineRender: true,
   props: /* @__PURE__ */ mergeModels({
@@ -1884,7 +3087,7 @@ const _sfc_main$z = /* @__PURE__ */ defineComponent({
             ssrRenderList(s.data[key] ?? [], (row, r) => {
               _push(`<div class="mb-3 grid gap-3 border-b border-rule pb-3 md:grid-cols-2"><!--[-->`);
               ssrRenderList(f.fields, (sf, sk) => {
-                _push(ssrRenderComponent(_sfc_main$A, {
+                _push(ssrRenderComponent(_sfc_main$C, {
                   id: `s${s.id}-${key}-${r}-${sk}`,
                   key: sk,
                   modelValue: row[sk],
@@ -1898,7 +3101,7 @@ const _sfc_main$z = /* @__PURE__ */ defineComponent({
             });
             _push(`<!--]--><button type="button" class="btn btn-ghost px-2 py-1 text-xs">+ Add item</button></fieldset>`);
           } else {
-            _push(ssrRenderComponent(_sfc_main$A, {
+            _push(ssrRenderComponent(_sfc_main$C, {
               id: `s${s.id}-${key}`,
               modelValue: s.data[key],
               "onUpdate:modelValue": ($event) => s.data[key] = $event,
@@ -1918,13 +3121,13 @@ const _sfc_main$z = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$z = _sfc_main$z.setup;
-_sfc_main$z.setup = (props, ctx) => {
+const _sfc_setup$B = _sfc_main$B.setup;
+_sfc_main$B.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/SectionBuilder.vue");
-  return _sfc_setup$z ? _sfc_setup$z(props, ctx) : void 0;
+  return _sfc_setup$B ? _sfc_setup$B(props, ctx) : void 0;
 };
-const _sfc_main$y = /* @__PURE__ */ defineComponent({
+const _sfc_main$A = /* @__PURE__ */ defineComponent({
   __name: "WorkflowPanel",
   __ssrInlineRender: true,
   props: {
@@ -1983,13 +3186,13 @@ const _sfc_main$y = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$y = _sfc_main$y.setup;
-_sfc_main$y.setup = (props, ctx) => {
+const _sfc_setup$A = _sfc_main$A.setup;
+_sfc_main$A.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Admin/WorkflowPanel.vue");
-  return _sfc_setup$y ? _sfc_setup$y(props, ctx) : void 0;
+  return _sfc_setup$A ? _sfc_setup$A(props, ctx) : void 0;
 };
-const _sfc_main$x = /* @__PURE__ */ defineComponent({
+const _sfc_main$z = /* @__PURE__ */ defineComponent({
   __name: "Form",
   __ssrInlineRender: true,
   props: {
@@ -2039,7 +3242,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
           } else {
             _push(`<!---->`);
           }
-          _push(ssrRenderComponent(_sfc_main$z, {
+          _push(ssrRenderComponent(_sfc_main$B, {
             modelValue: unref(form)[k],
             "onUpdate:modelValue": ($event) => unref(form)[k] = $event,
             types: __props.sectionTypes,
@@ -2048,19 +3251,19 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
           _push(`</div>`);
         } else if (f.type === "seo") {
           _push(`<fieldset class="grid gap-3 border border-rule p-4 md:col-span-2"><legend class="px-1 text-sm font-semibold">${ssrInterpolate(f.label)}</legend>`);
-          _push(ssrRenderComponent(_sfc_main$A, {
+          _push(ssrRenderComponent(_sfc_main$C, {
             id: `${k}-d`,
             modelValue: unref(form)[k].description,
             "onUpdate:modelValue": ($event) => unref(form)[k].description = $event,
             field: { type: "textarea", label: "Search description (max 300 characters)" }
           }, null, _parent));
-          _push(ssrRenderComponent(_sfc_main$A, {
+          _push(ssrRenderComponent(_sfc_main$C, {
             id: `${k}-i`,
             modelValue: unref(form)[k].og_image,
             "onUpdate:modelValue": ($event) => unref(form)[k].og_image = $event,
             field: { type: "image", label: "Social sharing image (optional; defaults to the first image on the page)", category: "homepage" }
           }, null, _parent));
-          _push(ssrRenderComponent(_sfc_main$A, {
+          _push(ssrRenderComponent(_sfc_main$C, {
             id: `${k}-n`,
             modelValue: unref(form)[k].noindex,
             "onUpdate:modelValue": ($event) => unref(form)[k].noindex = $event,
@@ -2068,7 +3271,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
           }, null, _parent));
           _push(`</fieldset>`);
         } else {
-          _push(ssrRenderComponent(_sfc_main$A, {
+          _push(ssrRenderComponent(_sfc_main$C, {
             id: `f-${k}`,
             modelValue: unref(form)[k],
             "onUpdate:modelValue": ($event) => unref(form)[k] = $event,
@@ -2108,7 +3311,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
       }
       _push(`</form>`);
       if (__props.workflow) {
-        _push(ssrRenderComponent(_sfc_main$y, {
+        _push(ssrRenderComponent(_sfc_main$A, {
           base: unref(base),
           wf: __props.workflow
         }, null, _parent));
@@ -2119,17 +3322,17 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$x = _sfc_main$x.setup;
-_sfc_main$x.setup = (props, ctx) => {
+const _sfc_setup$z = _sfc_main$z.setup;
+_sfc_main$z.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Resource/Form.vue");
-  return _sfc_setup$x ? _sfc_setup$x(props, ctx) : void 0;
+  return _sfc_setup$z ? _sfc_setup$z(props, ctx) : void 0;
 };
-const __vite_glob_0_11 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_15 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$x
+  default: _sfc_main$z
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$w = /* @__PURE__ */ defineComponent({
+const _sfc_main$y = /* @__PURE__ */ defineComponent({
   __name: "Index",
   __ssrInlineRender: true,
   props: {
@@ -2221,24 +3424,24 @@ const _sfc_main$w = /* @__PURE__ */ defineComponent({
         _push(`<!---->`);
       }
       _push(`</tbody></table></div>`);
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.rows.links
       }, null, _parent));
       _push(`<!--]-->`);
     };
   }
 });
-const _sfc_setup$w = _sfc_main$w.setup;
-_sfc_main$w.setup = (props, ctx) => {
+const _sfc_setup$y = _sfc_main$y.setup;
+_sfc_main$y.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Resource/Index.vue");
-  return _sfc_setup$w ? _sfc_setup$w(props, ctx) : void 0;
+  return _sfc_setup$y ? _sfc_setup$y(props, ctx) : void 0;
 };
-const __vite_glob_0_12 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_16 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$w
+  default: _sfc_main$y
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$v = /* @__PURE__ */ defineComponent({
+const _sfc_main$x = /* @__PURE__ */ defineComponent({
   __name: "Audit",
   __ssrInlineRender: true,
   props: {
@@ -2263,24 +3466,24 @@ const _sfc_main$v = /* @__PURE__ */ defineComponent({
         _push(`</td></tr>`);
       });
       _push(`<!--]--></tbody></table></div>`);
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.logs.links
       }, null, _parent));
       _push(`<!--]-->`);
     };
   }
 });
-const _sfc_setup$v = _sfc_main$v.setup;
-_sfc_main$v.setup = (props, ctx) => {
+const _sfc_setup$x = _sfc_main$x.setup;
+_sfc_main$x.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Security/Audit.vue");
-  return _sfc_setup$v ? _sfc_setup$v(props, ctx) : void 0;
+  return _sfc_setup$x ? _sfc_setup$x(props, ctx) : void 0;
 };
-const __vite_glob_0_13 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_17 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$v
+  default: _sfc_main$x
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$u = /* @__PURE__ */ defineComponent({
+const _sfc_main$w = /* @__PURE__ */ defineComponent({
   __name: "Index",
   __ssrInlineRender: true,
   props: {
@@ -2298,7 +3501,7 @@ const _sfc_main$u = /* @__PURE__ */ defineComponent({
   setup(__props) {
     usePage().props.admin.prefix;
     const form = useForm({ cidr: "", label: "", user_id: null, is_emergency: false, expires_at: "", justification: "" });
-    const tone = { success: "text-success", failed: "text-alert", "2fa_failed": "text-alert", ip_denied: "text-alert", locked: "text-alert", throttled: "text-alert" };
+    const tone2 = { success: "text-success", failed: "text-alert", "2fa_failed": "text-alert", ip_denied: "text-alert", locked: "text-alert", throttled: "text-alert" };
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
       _push(ssrRenderComponent(unref(Head), { title: "Security centre · HRI Admin" }, null, _parent));
@@ -2310,7 +3513,7 @@ const _sfc_main$u = /* @__PURE__ */ defineComponent({
       }
       _push(`<section class="mt-6 grid gap-px border border-rule bg-rule md:grid-cols-6" aria-label="Last 7 days"><!--[-->`);
       ssrRenderList(__props.summary, (n, k) => {
-        _push(`<div class="bg-white p-4"><p class="text-xs uppercase tracking-wider text-ink-muted">${ssrInterpolate(String(k).replace("_", " "))} (7 days)</p><p class="${ssrRenderClass([tone[k], "font-serif text-3xl"])}">${ssrInterpolate(n)}</p></div>`);
+        _push(`<div class="bg-white p-4"><p class="text-xs uppercase tracking-wider text-ink-muted">${ssrInterpolate(String(k).replace("_", " "))} (7 days)</p><p class="${ssrRenderClass([tone2[k], "font-serif text-3xl"])}">${ssrInterpolate(n)}</p></div>`);
       });
       _push(`<!--]--></section><section class="card mt-8 p-5" aria-labelledby="nets"><h2 id="nets" class="font-serif text-xl">Trusted networks (IP binding)</h2><p class="mt-1 text-sm text-ink-soft">Your current address: <code class="bg-paper-deep px-1">${ssrInterpolate(__props.yourIp)}</code>. Institution-wide ranges from server configuration: <code class="bg-paper-deep px-1">${ssrInterpolate(__props.configNetworks.join(", ") || "none")}</code></p><table class="mt-4 w-full text-left text-sm"><thead class="bg-paper-deep"><tr><th scope="col" class="p-2">Range</th><th scope="col" class="p-2">Label</th><th scope="col" class="p-2">Applies to</th><th scope="col" class="p-2">Expires</th><th scope="col" class="p-2"><span class="sr-only">Actions</span></th></tr></thead><tbody class="divide-y divide-rule"><!--[-->`);
       ssrRenderList(__props.networks, (n) => {
@@ -2360,10 +3563,10 @@ const _sfc_main$u = /* @__PURE__ */ defineComponent({
       });
       _push(`<!--]--></select></label></div><table class="mt-3 w-full text-left text-sm"><thead class="bg-paper-deep"><tr><th scope="col" class="p-2">Time</th><th scope="col" class="p-2">Account</th><th scope="col" class="p-2">Outcome</th><th scope="col" class="p-2">IP</th></tr></thead><tbody class="divide-y divide-rule"><!--[-->`);
       ssrRenderList(__props.events.data, (e) => {
-        _push(`<tr><td class="p-2 whitespace-nowrap">${ssrInterpolate(unref(fmtDateTime)(e.at))}</td><td class="p-2">${ssrInterpolate(e.user ?? e.email)}</td><td class="${ssrRenderClass([tone[e.outcome], "p-2 font-medium"])}">${ssrInterpolate(e.outcome)}</td><td class="p-2 font-mono">${ssrInterpolate(e.ip)}</td></tr>`);
+        _push(`<tr><td class="p-2 whitespace-nowrap">${ssrInterpolate(unref(fmtDateTime)(e.at))}</td><td class="p-2">${ssrInterpolate(e.user ?? e.email)}</td><td class="${ssrRenderClass([tone2[e.outcome], "p-2 font-medium"])}">${ssrInterpolate(e.outcome)}</td><td class="p-2 font-mono">${ssrInterpolate(e.ip)}</td></tr>`);
       });
       _push(`<!--]--></tbody></table>`);
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.events.links
       }, null, _parent));
       _push(`</section><section class="card p-5" aria-labelledby="top"><h2 id="top" class="font-serif text-xl">Top suspicious IPs (7 days)</h2><ol class="mt-3 space-y-1 text-sm"><!--[-->`);
@@ -2374,17 +3577,17 @@ const _sfc_main$u = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$u = _sfc_main$u.setup;
-_sfc_main$u.setup = (props, ctx) => {
+const _sfc_setup$w = _sfc_main$w.setup;
+_sfc_main$w.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Security/Index.vue");
-  return _sfc_setup$u ? _sfc_setup$u(props, ctx) : void 0;
+  return _sfc_setup$w ? _sfc_setup$w(props, ctx) : void 0;
 };
-const __vite_glob_0_14 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_18 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$u
+  default: _sfc_main$w
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$t = /* @__PURE__ */ defineComponent({
+const _sfc_main$v = /* @__PURE__ */ defineComponent({
   __name: "Index",
   __ssrInlineRender: true,
   props: {
@@ -2438,17 +3641,17 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$t = _sfc_main$t.setup;
-_sfc_main$t.setup = (props, ctx) => {
+const _sfc_setup$v = _sfc_main$v.setup;
+_sfc_main$v.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Admin/Users/Index.vue");
-  return _sfc_setup$t ? _sfc_setup$t(props, ctx) : void 0;
+  return _sfc_setup$v ? _sfc_setup$v(props, ctx) : void 0;
 };
-const __vite_glob_0_15 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_19 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$t
+  default: _sfc_main$v
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$s = /* @__PURE__ */ defineComponent({
+const _sfc_main$u = /* @__PURE__ */ defineComponent({
   __name: "Error",
   __ssrInlineRender: true,
   props: {
@@ -2465,7 +3668,7 @@ const _sfc_main$s = /* @__PURE__ */ defineComponent({
     })[props.status] ?? ["Something went wrong", "An unexpected error occurred. The web team has been notified."]);
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<section${ssrRenderAttrs(mergeProps({ class: "relative overflow-hidden bg-ink py-24 text-white" }, _attrs))}>`);
-      _push(ssrRenderComponent(_sfc_main$R, {
+      _push(ssrRenderComponent(_sfc_main$Y, {
         class: "absolute inset-0 h-full w-full text-gold-bright/30",
         depth: 5
       }, null, _parent));
@@ -2519,17 +3722,17 @@ const _sfc_main$s = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$s = _sfc_main$s.setup;
-_sfc_main$s.setup = (props, ctx) => {
+const _sfc_setup$u = _sfc_main$u.setup;
+_sfc_main$u.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Error.vue");
-  return _sfc_setup$s ? _sfc_setup$s(props, ctx) : void 0;
+  return _sfc_setup$u ? _sfc_setup$u(props, ctx) : void 0;
 };
-const __vite_glob_0_16 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_20 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: _sfc_main$s
+  default: _sfc_main$u
 }, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$r = /* @__PURE__ */ defineComponent({
+const _sfc_main$t = /* @__PURE__ */ defineComponent({
   __name: "Breadcrumbs",
   __ssrInlineRender: true,
   props: {
@@ -2578,13 +3781,13 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$r = _sfc_main$r.setup;
-_sfc_main$r.setup = (props, ctx) => {
+const _sfc_setup$t = _sfc_main$t.setup;
+_sfc_main$t.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/Breadcrumbs.vue");
-  return _sfc_setup$r ? _sfc_setup$r(props, ctx) : void 0;
+  return _sfc_setup$t ? _sfc_setup$t(props, ctx) : void 0;
 };
-const _sfc_main$q = /* @__PURE__ */ defineComponent({
+const _sfc_main$s = /* @__PURE__ */ defineComponent({
   __name: "PageHeader",
   __ssrInlineRender: true,
   props: {
@@ -2596,14 +3799,14 @@ const _sfc_main$q = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<header${ssrRenderAttrs(mergeProps({ class: "relative overflow-hidden bg-ink text-white" }, _attrs))}>`);
-      _push(ssrRenderComponent(_sfc_main$R, {
+      _push(ssrRenderComponent(_sfc_main$Y, {
         class: "absolute inset-x-0 bottom-0 h-full w-full text-gold-bright/40",
         depth: 6,
         height: 320
       }, null, _parent));
       _push(`<div class="container-hri relative py-10 sm:py-14">`);
       if (__props.crumbs) {
-        _push(ssrRenderComponent(_sfc_main$r, {
+        _push(ssrRenderComponent(_sfc_main$t, {
           items: __props.crumbs,
           inverse: "",
           class: "mb-6"
@@ -2627,55 +3830,13 @@ const _sfc_main$q = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$q = _sfc_main$q.setup;
-_sfc_main$q.setup = (props, ctx) => {
+const _sfc_setup$s = _sfc_main$s.setup;
+_sfc_main$s.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/PageHeader.vue");
-  return _sfc_setup$q ? _sfc_setup$q(props, ctx) : void 0;
+  return _sfc_setup$s ? _sfc_setup$s(props, ctx) : void 0;
 };
-const _sfc_main$p = /* @__PURE__ */ defineComponent({
-  __name: "Directory",
-  __ssrInlineRender: true,
-  props: {
-    people: {},
-    q: {},
-    seo: {}
-  },
-  setup(__props) {
-    const props = __props;
-    const term = ref(props.q);
-    return (_ctx, _push, _parent, _attrs) => {
-      _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
-        title: "Telephone Directory",
-        eyebrow: "Contact",
-        crumbs: __props.seo.breadcrumbs
-      }, null, _parent));
-      _push(`<div class="container-hri py-10"><form role="search" class="mb-6 flex max-w-lg items-end gap-2"><div class="grow"><label for="dq" class="field-label">Name</label><input id="dq"${ssrRenderAttr("value", term.value)} type="search" class="field"></div><button class="btn btn-primary" type="submit">Search</button></form><div class="overflow-x-auto border border-rule bg-white"><table class="w-full text-left text-sm"><caption class="sr-only">Office telephone numbers</caption><thead class="bg-paper-deep"><tr><th scope="col" class="p-3">Name</th><th scope="col" class="p-3">Office</th><th scope="col" class="p-3">Telephone</th></tr></thead><tbody class="divide-y divide-rule"><!--[-->`);
-      ssrRenderList(__props.people, (p, i) => {
-        _push(`<tr><th scope="row" class="p-3 font-medium">${ssrInterpolate(p.name)}</th><td class="p-3">${ssrInterpolate(p.room)}</td><td class="p-3">${ssrInterpolate(p.phone)}`);
-        if (p.phone2) {
-          _push(`<!--[-->, ${ssrInterpolate(p.phone2)}<!--]-->`);
-        } else {
-          _push(`<!---->`);
-        }
-        _push(`</td></tr>`);
-      });
-      _push(`<!--]--></tbody></table></div></div><!--]-->`);
-    };
-  }
-});
-const _sfc_setup$p = _sfc_main$p.setup;
-_sfc_main$p.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Directory.vue");
-  return _sfc_setup$p ? _sfc_setup$p(props, ctx) : void 0;
-};
-const __vite_glob_0_17 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
-  __proto__: null,
-  default: _sfc_main$p
-}, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$o = /* @__PURE__ */ defineComponent({
+const _sfc_main$r = /* @__PURE__ */ defineComponent({
   __name: "MediaImage",
   __ssrInlineRender: true,
   props: {
@@ -2729,153 +3890,13 @@ const _sfc_main$o = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const _sfc_setup$o = _sfc_main$o.setup;
-_sfc_main$o.setup = (props, ctx) => {
+const _sfc_setup$r = _sfc_main$r.setup;
+_sfc_main$r.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/MediaImage.vue");
-  return _sfc_setup$o ? _sfc_setup$o(props, ctx) : void 0;
+  return _sfc_setup$r ? _sfc_setup$r(props, ctx) : void 0;
 };
-const _sfc_main$n = /* @__PURE__ */ defineComponent({
-  __name: "Index",
-  __ssrInlineRender: true,
-  props: {
-    galleries: {},
-    seo: {}
-  },
-  setup(__props) {
-    return (_ctx, _push, _parent, _attrs) => {
-      _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
-        title: "Photo galleries",
-        eyebrow: "Institute",
-        crumbs: __props.seo.breadcrumbs
-      }, null, _parent));
-      _push(`<div class="container-hri py-10"><ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"><!--[-->`);
-      ssrRenderList(__props.galleries, (g) => {
-        _push(`<li class="card group relative overflow-hidden">`);
-        if (g.cover) {
-          _push(ssrRenderComponent(_sfc_main$o, {
-            media: { ...g.cover, alt: "" },
-            cover: "",
-            sizes: "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
-            "img-class": "aspect-[4/3] w-full object-cover"
-          }, null, _parent));
-        } else {
-          _push(`<!---->`);
-        }
-        _push(`<div class="p-4"><h2 class="font-serif text-xl">`);
-        _push(ssrRenderComponent(unref(Link), {
-          href: g.url,
-          class: "after:absolute after:inset-0 group-hover:underline decoration-gold underline-offset-4"
-        }, {
-          default: withCtx((_, _push2, _parent2, _scopeId) => {
-            if (_push2) {
-              _push2(`${ssrInterpolate(g.title)}`);
-            } else {
-              return [
-                createTextVNode(toDisplayString(g.title), 1)
-              ];
-            }
-          }),
-          _: 2
-        }, _parent));
-        _push(`</h2><p class="text-sm text-ink-muted">${ssrInterpolate(g.count)} photographs</p></div></li>`);
-      });
-      _push(`<!--]--></ul>`);
-      if (!__props.galleries.length) {
-        _push(`<p class="text-ink-muted">No galleries yet.</p>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`</div><!--]-->`);
-    };
-  }
-});
-const _sfc_setup$n = _sfc_main$n.setup;
-_sfc_main$n.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Gallery/Index.vue");
-  return _sfc_setup$n ? _sfc_setup$n(props, ctx) : void 0;
-};
-const __vite_glob_0_18 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
-  __proto__: null,
-  default: _sfc_main$n
-}, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$m = /* @__PURE__ */ defineComponent({
-  __name: "Show",
-  __ssrInlineRender: true,
-  props: {
-    gallery: {},
-    seo: {}
-  },
-  setup(__props) {
-    const props = __props;
-    ref();
-    const at = ref(0);
-    const current = computed(() => props.gallery.items[at.value]);
-    return (_ctx, _push, _parent, _attrs) => {
-      _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
-        title: __props.gallery.title,
-        eyebrow: "Gallery",
-        crumbs: __props.seo.breadcrumbs
-      }, null, _parent));
-      _push(`<div class="container-hri py-10">`);
-      if (__props.gallery.description) {
-        _push(`<div class="prose-hri mb-8 max-w-3xl">${__props.gallery.description ?? ""}</div>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`<ul class="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4"><!--[-->`);
-      ssrRenderList(__props.gallery.items, (m, i) => {
-        _push(`<li><button type="button" class="block w-full text-left focus-visible:outline-offset-4"${ssrRenderAttr("aria-label", `Enlarge: ${m.alt || m.caption || `photo ${i + 1}`}`)}>`);
-        _push(ssrRenderComponent(_sfc_main$o, {
-          media: m,
-          cover: "",
-          sizes: "(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw",
-          "img-class": "aspect-[4/3] w-full object-cover"
-        }, null, _parent));
-        _push(`</button>`);
-        if (m.caption) {
-          _push(`<p class="mt-1 text-sm text-ink-muted">${ssrInterpolate(m.caption)}</p>`);
-        } else {
-          _push(`<!---->`);
-        }
-        _push(`</li>`);
-      });
-      _push(`<!--]--></ul></div><dialog class="m-auto max-w-[96vw] bg-ink p-0 text-white backdrop:bg-black/80"${ssrRenderAttr("aria-label", `${__props.gallery.title}: photo ${at.value + 1} of ${__props.gallery.items.length}`)}>`);
-      if (current.value) {
-        _push(`<div class="p-3">`);
-        _push(ssrRenderComponent(_sfc_main$o, {
-          media: current.value,
-          sizes: "96vw",
-          "img-class": "max-h-[78vh] w-auto"
-        }, null, _parent));
-        _push(`<p class="mt-2 text-sm">${ssrInterpolate(current.value.caption)} `);
-        if (current.value.credit) {
-          _push(`<span class="block text-xs text-[#c8cfdd]">${ssrInterpolate(current.value.credit)}</span>`);
-        } else {
-          _push(`<!---->`);
-        }
-        _push(`</p><div class="mt-2 flex items-center gap-2 text-sm"><button type="button" class="border border-white/40 px-3 py-1">← Previous</button><span>${ssrInterpolate(at.value + 1)} / ${ssrInterpolate(__props.gallery.items.length)}</span><button type="button" class="border border-white/40 px-3 py-1">Next →</button><form method="dialog" class="ml-auto"><button class="border border-white/40 px-3 py-1">Close</button></form></div></div>`);
-      } else {
-        _push(`<!---->`);
-      }
-      _push(`</dialog><!--]-->`);
-    };
-  }
-});
-const _sfc_setup$m = _sfc_main$m.setup;
-_sfc_main$m.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Gallery/Show.vue");
-  return _sfc_setup$m ? _sfc_setup$m(props, ctx) : void 0;
-};
-const __vite_glob_0_19 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
-  __proto__: null,
-  default: _sfc_main$m
-}, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$l = /* @__PURE__ */ defineComponent({
+const _sfc_main$q = /* @__PURE__ */ defineComponent({
   __name: "SmartLink",
   __ssrInlineRender: true,
   props: {
@@ -2916,12 +3937,421 @@ const _sfc_main$l = /* @__PURE__ */ defineComponent({
     };
   }
 });
+const _sfc_setup$q = _sfc_main$q.setup;
+_sfc_main$q.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/SmartLink.vue");
+  return _sfc_setup$q ? _sfc_setup$q(props, ctx) : void 0;
+};
+const _sfc_main$p = /* @__PURE__ */ defineComponent({
+  __name: "ComplianceItem",
+  __ssrInlineRender: true,
+  props: {
+    s: {},
+    categories: {}
+  },
+  setup(__props) {
+    const date2 = (d) => d ? new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }) : null;
+    const compliance = { compliant: "Implemented and internally verified", in_progress: "Implementation in progress", not_verified: "Not yet verified" };
+    const certification = { certified: "Certified", assessed: "Formally assessed", assessment_in_progress: "Independent assessment in progress", none: "No formal assessment yet", withdrawn: "Certificate no longer valid" };
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<article${ssrRenderAttrs(mergeProps({ class: "card p-5" }, _attrs))}><div class="flex items-start justify-between gap-4"><div><h3 class="font-serif text-xl">${ssrInterpolate(__props.s.name)}`);
+      if (__props.s.version) {
+        _push(`<span class="text-ink-muted"> — ${ssrInterpolate(__props.s.version)}</span>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</h3>`);
+      if (__props.s.issuing_authority) {
+        _push(`<p class="text-sm text-ink-muted">${ssrInterpolate(__props.s.issuing_authority)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div>`);
+      if (__props.s.badge) {
+        _push(ssrRenderComponent(_sfc_main$r, {
+          media: __props.s.badge,
+          "img-class": "h-16 w-auto shrink-0",
+          sizes: "64px"
+        }, null, _parent));
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div>`);
+      if (__props.s.description) {
+        _push(`<p class="mt-3">${ssrInterpolate(__props.s.description)}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<dl class="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2"><div><dt class="font-semibold">Implementation</dt><dd>${ssrInterpolate(compliance[__props.s.compliance_status])}`);
+      if (__props.s.last_verified_on && __props.s.compliance_status === "compliant") {
+        _push(`<!--[--> (last verified ${ssrInterpolate(date2(__props.s.last_verified_on))})<!--]-->`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</dd></div><div><dt class="font-semibold">Independent assessment</dt><dd>${ssrInterpolate(__props.s.expired ? "Certificate expired" : certification[__props.s.certification_status])}</dd></div>`);
+      if (__props.s.certifying_body && __props.s.certification_status !== "none") {
+        _push(`<div><dt class="font-semibold">${ssrInterpolate(__props.s.certification_status === "certified" ? "Certified by" : "Assessed by")}</dt><dd>${ssrInterpolate(__props.s.certifying_body)}</dd></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.s.certificate_reference) {
+        _push(`<div><dt class="font-semibold">Certificate reference</dt><dd>${ssrInterpolate(__props.s.certificate_reference)}</dd></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (__props.s.certified_on) {
+        _push(`<div><dt class="font-semibold">Validity</dt><dd>${ssrInterpolate(date2(__props.s.certified_on))}`);
+        if (__props.s.expires_on) {
+          _push(`<!--[--> to ${ssrInterpolate(date2(__props.s.expires_on))}<!--]-->`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</dd></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div><dt class="font-semibold">Category</dt><dd>${ssrInterpolate(__props.categories[__props.s.category] ?? __props.s.category)}</dd></div></dl>`);
+      if (__props.s.certificate_url || __props.s.verification_url || __props.s.details_url) {
+        _push(`<ul class="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">`);
+        if (__props.s.certificate_url) {
+          _push(`<li><a${ssrRenderAttr("href", __props.s.certificate_url)} class="link">View certificate <span class="text-ink-muted">(PDF)</span></a></li>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (__props.s.verification_url) {
+          _push(`<li>`);
+          _push(ssrRenderComponent(_sfc_main$q, {
+            href: __props.s.verification_url,
+            "new-tab": "",
+            class: "link"
+          }, {
+            default: withCtx((_, _push2, _parent2, _scopeId) => {
+              if (_push2) {
+                _push2(`Verify with the issuing body`);
+              } else {
+                return [
+                  createTextVNode("Verify with the issuing body")
+                ];
+              }
+            }),
+            _: 1
+          }, _parent));
+          _push(`</li>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (__props.s.details_url) {
+          _push(`<li>`);
+          _push(ssrRenderComponent(_sfc_main$q, {
+            href: __props.s.details_url,
+            class: "link"
+          }, {
+            default: withCtx((_, _push2, _parent2, _scopeId) => {
+              if (_push2) {
+                _push2(`More information`);
+              } else {
+                return [
+                  createTextVNode("More information")
+                ];
+              }
+            }),
+            _: 1
+          }, _parent));
+          _push(`</li>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</ul>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</article>`);
+    };
+  }
+});
+const _sfc_setup$p = _sfc_main$p.setup;
+_sfc_main$p.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/ComplianceItem.vue");
+  return _sfc_setup$p ? _sfc_setup$p(props, ctx) : void 0;
+};
+const _sfc_main$o = /* @__PURE__ */ defineComponent({
+  __name: "Compliance",
+  __ssrInlineRender: true,
+  props: {
+    groups: {},
+    categories: {},
+    policies: {},
+    seo: {}
+  },
+  setup(__props) {
+    const props = __props;
+    const sections = [
+      { key: "certified", title: "Certifications", intro: "Certificates issued to HRI by the authorised body." },
+      { key: "assessed", title: "Formal independent assessments", intro: "Assessments completed by an authorised, independent agency." },
+      { key: "compliant", title: "Compliant with", intro: "Standards whose applicable requirements HRI has implemented and verified internally. These are self-declarations, not certifications." },
+      { key: "in_progress", title: "Assessment in progress", intro: "An independent assessment has started but is not complete." },
+      { key: "other", title: "Other applicable standards", intro: "Standards that apply to this website and are being implemented or have not yet been fully verified." }
+    ];
+    const visible = sections.filter((s) => props.groups[s.key]?.length);
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(_sfc_main$s, {
+        title: "Website standards and compliance",
+        eyebrow: "About this website",
+        crumbs: __props.seo.breadcrumbs
+      }, null, _parent));
+      _push(`<div class="container-hri grid gap-10 py-10 lg:grid-cols-12"><div class="lg:col-span-8"><div class="prose-hri"><p>The Harish-Chandra Research Institute website is built and maintained to Government of India website guidelines and to international standards for accessibility, security and privacy. This page lists each standard that applies to the website and its current status.</p><p>We distinguish carefully between two kinds of statement:</p><ul><li><strong>Compliant with</strong>: HRI has implemented the standard&#39;s applicable requirements and checked them itself.</li><li><strong>Certified</strong> or <strong>formally assessed</strong>: an authorised, independent body has examined the website and issued a certificate or assessment.</li></ul><p>We do not display any certification mark unless the issuing body has authorised its use.</p></div><!--[-->`);
+      ssrRenderList(unref(visible), (sec) => {
+        _push(`<section class="mt-10"${ssrRenderAttr("aria-labelledby", `g-${sec.key}`)}><h2${ssrRenderAttr("id", `g-${sec.key}`)} class="font-serif text-2xl">${ssrInterpolate(sec.title)}</h2><p class="mt-1 text-ink-muted">${ssrInterpolate(sec.intro)}</p><div class="mt-4 grid gap-4"><!--[-->`);
+        ssrRenderList(__props.groups[sec.key], (s) => {
+          _push(ssrRenderComponent(_sfc_main$p, {
+            key: s.key,
+            s,
+            categories: __props.categories
+          }, null, _parent));
+        });
+        _push(`<!--]--></div></section>`);
+      });
+      _push(`<!--]-->`);
+      if (!unref(visible).length) {
+        _push(`<p class="mt-8 text-ink-muted">The standards register is being prepared.</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><aside class="lg:col-span-4" aria-labelledby="pol"><div class="card p-5 lg:sticky lg:top-28"><h2 id="pol" class="font-serif text-xl">Policies and statements</h2><ul class="mt-3 space-y-2"><!--[-->`);
+      ssrRenderList(__props.policies, (l) => {
+        _push(`<li>`);
+        _push(ssrRenderComponent(unref(Link), {
+          href: l.url,
+          class: "link"
+        }, {
+          default: withCtx((_, _push2, _parent2, _scopeId) => {
+            if (_push2) {
+              _push2(`${ssrInterpolate(l.label)}`);
+            } else {
+              return [
+                createTextVNode(toDisplayString(l.label), 1)
+              ];
+            }
+          }),
+          _: 2
+        }, _parent));
+        _push(`</li>`);
+      });
+      _push(`<!--]--></ul><p class="mt-4 text-sm text-ink-muted">Found an accessibility barrier or a security problem? Please tell us through the `);
+      _push(ssrRenderComponent(unref(Link), {
+        href: "/hrifeedback-helpdesk/",
+        class: "link"
+      }, {
+        default: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`feedback and help desk`);
+          } else {
+            return [
+              createTextVNode("feedback and help desk")
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(`.</p></div></aside></div><!--]-->`);
+    };
+  }
+});
+const _sfc_setup$o = _sfc_main$o.setup;
+_sfc_main$o.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Compliance.vue");
+  return _sfc_setup$o ? _sfc_setup$o(props, ctx) : void 0;
+};
+const __vite_glob_0_21 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$o
+}, Symbol.toStringTag, { value: "Module" }));
+const _sfc_main$n = /* @__PURE__ */ defineComponent({
+  __name: "Directory",
+  __ssrInlineRender: true,
+  props: {
+    people: {},
+    q: {},
+    seo: {}
+  },
+  setup(__props) {
+    const props = __props;
+    const term = ref(props.q);
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(_sfc_main$s, {
+        title: "Telephone Directory",
+        eyebrow: "Contact",
+        crumbs: __props.seo.breadcrumbs
+      }, null, _parent));
+      _push(`<div class="container-hri py-10"><form role="search" class="mb-6 flex max-w-lg items-end gap-2"><div class="grow"><label for="dq" class="field-label">Name</label><input id="dq"${ssrRenderAttr("value", term.value)} type="search" class="field"></div><button class="btn btn-primary" type="submit">Search</button></form><div class="overflow-x-auto border border-rule bg-white"><table class="w-full text-left text-sm"><caption class="sr-only">Office telephone numbers</caption><thead class="bg-paper-deep"><tr><th scope="col" class="p-3">Name</th><th scope="col" class="p-3">Office</th><th scope="col" class="p-3">Telephone</th></tr></thead><tbody class="divide-y divide-rule"><!--[-->`);
+      ssrRenderList(__props.people, (p, i) => {
+        _push(`<tr><th scope="row" class="p-3 font-medium">${ssrInterpolate(p.name)}</th><td class="p-3">${ssrInterpolate(p.room)}</td><td class="p-3">${ssrInterpolate(p.phone)}`);
+        if (p.phone2) {
+          _push(`<!--[-->, ${ssrInterpolate(p.phone2)}<!--]-->`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</td></tr>`);
+      });
+      _push(`<!--]--></tbody></table></div></div><!--]-->`);
+    };
+  }
+});
+const _sfc_setup$n = _sfc_main$n.setup;
+_sfc_main$n.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Directory.vue");
+  return _sfc_setup$n ? _sfc_setup$n(props, ctx) : void 0;
+};
+const __vite_glob_0_22 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$n
+}, Symbol.toStringTag, { value: "Module" }));
+const _sfc_main$m = /* @__PURE__ */ defineComponent({
+  __name: "Index",
+  __ssrInlineRender: true,
+  props: {
+    galleries: {},
+    seo: {}
+  },
+  setup(__props) {
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(_sfc_main$s, {
+        title: "Photo galleries",
+        eyebrow: "Institute",
+        crumbs: __props.seo.breadcrumbs
+      }, null, _parent));
+      _push(`<div class="container-hri py-10"><ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"><!--[-->`);
+      ssrRenderList(__props.galleries, (g) => {
+        _push(`<li class="card group relative overflow-hidden">`);
+        if (g.cover) {
+          _push(ssrRenderComponent(_sfc_main$r, {
+            media: { ...g.cover, alt: "" },
+            cover: "",
+            sizes: "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
+            "img-class": "aspect-[4/3] w-full object-cover"
+          }, null, _parent));
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`<div class="p-4"><h2 class="font-serif text-xl">`);
+        _push(ssrRenderComponent(unref(Link), {
+          href: g.url,
+          class: "after:absolute after:inset-0 group-hover:underline decoration-gold underline-offset-4"
+        }, {
+          default: withCtx((_, _push2, _parent2, _scopeId) => {
+            if (_push2) {
+              _push2(`${ssrInterpolate(g.title)}`);
+            } else {
+              return [
+                createTextVNode(toDisplayString(g.title), 1)
+              ];
+            }
+          }),
+          _: 2
+        }, _parent));
+        _push(`</h2><p class="text-sm text-ink-muted">${ssrInterpolate(g.count)} photographs</p></div></li>`);
+      });
+      _push(`<!--]--></ul>`);
+      if (!__props.galleries.length) {
+        _push(`<p class="text-ink-muted">No galleries yet.</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</div><!--]-->`);
+    };
+  }
+});
+const _sfc_setup$m = _sfc_main$m.setup;
+_sfc_main$m.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Gallery/Index.vue");
+  return _sfc_setup$m ? _sfc_setup$m(props, ctx) : void 0;
+};
+const __vite_glob_0_23 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$m
+}, Symbol.toStringTag, { value: "Module" }));
+const _sfc_main$l = /* @__PURE__ */ defineComponent({
+  __name: "Show",
+  __ssrInlineRender: true,
+  props: {
+    gallery: {},
+    seo: {}
+  },
+  setup(__props) {
+    const props = __props;
+    ref();
+    const at = ref(0);
+    const current = computed(() => props.gallery.items[at.value]);
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<!--[-->`);
+      _push(ssrRenderComponent(_sfc_main$s, {
+        title: __props.gallery.title,
+        eyebrow: "Gallery",
+        crumbs: __props.seo.breadcrumbs
+      }, null, _parent));
+      _push(`<div class="container-hri py-10">`);
+      if (__props.gallery.description) {
+        _push(`<div class="prose-hri mb-8 max-w-3xl">${__props.gallery.description ?? ""}</div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<ul class="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4"><!--[-->`);
+      ssrRenderList(__props.gallery.items, (m, i) => {
+        _push(`<li><button type="button" class="block w-full text-left focus-visible:outline-offset-4"${ssrRenderAttr("aria-label", `Enlarge: ${m.alt || m.caption || `photo ${i + 1}`}`)}>`);
+        _push(ssrRenderComponent(_sfc_main$r, {
+          media: m,
+          cover: "",
+          sizes: "(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw",
+          "img-class": "aspect-[4/3] w-full object-cover"
+        }, null, _parent));
+        _push(`</button>`);
+        if (m.caption) {
+          _push(`<p class="mt-1 text-sm text-ink-muted">${ssrInterpolate(m.caption)}</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</li>`);
+      });
+      _push(`<!--]--></ul></div><dialog class="m-auto max-w-[96vw] bg-ink p-0 text-white backdrop:bg-black/80"${ssrRenderAttr("aria-label", `${__props.gallery.title}: photo ${at.value + 1} of ${__props.gallery.items.length}`)}>`);
+      if (current.value) {
+        _push(`<div class="p-3">`);
+        _push(ssrRenderComponent(_sfc_main$r, {
+          media: current.value,
+          sizes: "96vw",
+          "img-class": "max-h-[78vh] w-auto"
+        }, null, _parent));
+        _push(`<p class="mt-2 text-sm">${ssrInterpolate(current.value.caption)} `);
+        if (current.value.credit) {
+          _push(`<span class="block text-xs text-[#c8cfdd]">${ssrInterpolate(current.value.credit)}</span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</p><div class="mt-2 flex items-center gap-2 text-sm"><button type="button" class="border border-white/40 px-3 py-1">← Previous</button><span>${ssrInterpolate(at.value + 1)} / ${ssrInterpolate(__props.gallery.items.length)}</span><button type="button" class="border border-white/40 px-3 py-1">Next →</button><form method="dialog" class="ml-auto"><button class="border border-white/40 px-3 py-1">Close</button></form></div></div>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</dialog><!--]-->`);
+    };
+  }
+});
 const _sfc_setup$l = _sfc_main$l.setup;
 _sfc_main$l.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Components/Site/SmartLink.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Gallery/Show.vue");
   return _sfc_setup$l ? _sfc_setup$l(props, ctx) : void 0;
 };
+const __vite_glob_0_24 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$l
+}, Symbol.toStringTag, { value: "Module" }));
 const _sfc_main$k = /* @__PURE__ */ defineComponent({
   __name: "TalkItem",
   __ssrInlineRender: true,
@@ -2984,7 +4414,7 @@ const _sfc_main$k = /* @__PURE__ */ defineComponent({
       }
       _push(`</div>`);
       if (__props.talk.image) {
-        _push(ssrRenderComponent(_sfc_main$o, {
+        _push(ssrRenderComponent(_sfc_main$r, {
           media: __props.talk.image,
           sizes: "96px",
           cover: "",
@@ -3018,7 +4448,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
         if (s.type === "hero") {
           _push(`<section class="relative -mx-[clamp(1rem,3vw,2rem)] mb-12 overflow-hidden bg-ink px-[clamp(1rem,3vw,2rem)] py-16 text-white">`);
           if (s.data.image_media) {
-            _push(ssrRenderComponent(_sfc_main$o, {
+            _push(ssrRenderComponent(_sfc_main$r, {
               media: s.data.image_media,
               priority: "",
               cover: "",
@@ -3027,7 +4457,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
               class: "contents"
             }, null, _parent));
           } else {
-            _push(ssrRenderComponent(_sfc_main$R, { class: "absolute inset-0 h-full w-full text-gold-bright/40" }, null, _parent));
+            _push(ssrRenderComponent(_sfc_main$Y, { class: "absolute inset-0 h-full w-full text-gold-bright/40" }, null, _parent));
           }
           _push(`<div class="relative max-w-3xl">`);
           if (s.data.eyebrow) {
@@ -3042,7 +4472,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
             _push(`<!---->`);
           }
           if (s.data.cta_url) {
-            _push(ssrRenderComponent(_sfc_main$l, {
+            _push(ssrRenderComponent(_sfc_main$q, {
               href: s.data.cta_url,
               class: "btn btn-gold mt-6"
             }, {
@@ -3093,7 +4523,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
           ssrRenderList(s.data.items, (c, i) => {
             _push(`<li class="group relative bg-white p-6 transition-colors hover:bg-paper">`);
             if (c.image_media) {
-              _push(ssrRenderComponent(_sfc_main$o, {
+              _push(ssrRenderComponent(_sfc_main$r, {
                 media: { ...c.image_media, alt: c.url ? "" : c.image_media.alt },
                 cover: "",
                 sizes: "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw",
@@ -3109,7 +4539,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
             }
             _push(`<h3 class="mt-2 font-serif text-xl">`);
             if (c.url) {
-              _push(ssrRenderComponent(_sfc_main$l, {
+              _push(ssrRenderComponent(_sfc_main$q, {
                 href: c.url,
                 class: "after:absolute after:inset-0 group-hover:underline decoration-gold underline-offset-4"
               }, {
@@ -3146,7 +4576,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
           _push(`<ul class="divide-y divide-rule border-y border-rule"><!--[-->`);
           ssrRenderList(s.data.items, (l, i) => {
             _push(`<li class="flex flex-wrap items-baseline justify-between gap-2 py-3">`);
-            _push(ssrRenderComponent(_sfc_main$l, {
+            _push(ssrRenderComponent(_sfc_main$q, {
               href: l.url,
               class: "link font-medium"
             }, {
@@ -3171,7 +4601,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
           _push(`<!--]--></ul></section>`);
         } else if (s.type === "image" && s.data.src_media) {
           _push(`<div class="mb-10">`);
-          _push(ssrRenderComponent(_sfc_main$o, {
+          _push(ssrRenderComponent(_sfc_main$r, {
             media: s.data.src_media,
             caption: "",
             sizes: __props.narrow ? "(min-width: 1024px) 720px, 100vw" : "(min-width: 1280px) 1200px, 100vw",
@@ -3188,7 +4618,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
           _push(`<ul class="grid grid-cols-2 gap-3 md:grid-cols-3"><!--[-->`);
           ssrRenderList(s.data.items, (g, i) => {
             _push(`<li>`);
-            _push(ssrRenderComponent(_sfc_main$o, {
+            _push(ssrRenderComponent(_sfc_main$r, {
               media: g,
               caption: "",
               cover: "",
@@ -3216,7 +4646,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
           _push(`<section class="mb-12"${ssrRenderAttr("aria-labelledby", `h-${s.id}`)}><h2${ssrRenderAttr("id", `h-${s.id}`)} class="mb-4 font-serif text-2xl">${ssrInterpolate(s.data.heading || "Latest news")}</h2><ul class="divide-y divide-rule border-y border-rule"><!--[-->`);
           ssrRenderList(s.items ?? [], (n, i) => {
             _push(`<li class="py-4"><p class="text-sm text-ink-muted"><time${ssrRenderAttr("datetime", n.date)}>${ssrInterpolate(unref(fmtDate)(n.date))}</time></p>`);
-            _push(ssrRenderComponent(_sfc_main$l, {
+            _push(ssrRenderComponent(_sfc_main$q, {
               href: n.url,
               class: "link font-serif text-lg"
             }, {
@@ -3276,7 +4706,7 @@ const _sfc_main$j = /* @__PURE__ */ defineComponent({
             }
             _push(`</p>`);
             if (m.url) {
-              _push(ssrRenderComponent(_sfc_main$l, {
+              _push(ssrRenderComponent(_sfc_main$q, {
                 href: m.url,
                 class: "link font-serif text-lg"
               }, {
@@ -3361,7 +4791,7 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
     const rest = computed(() => (props.sections ?? []).filter((s) => s.type !== "hero"));
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[--><section class="relative overflow-hidden bg-ink text-white" aria-labelledby="hero-title">`);
-      _push(ssrRenderComponent(_sfc_main$R, {
+      _push(ssrRenderComponent(_sfc_main$Y, {
         class: "absolute inset-x-0 bottom-0 h-[115%] w-full text-gold-bright/70",
         depth: 6
       }, null, _parent));
@@ -3372,7 +4802,7 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
         _push(`<!---->`);
       }
       _push(`<div class="mt-8 flex flex-wrap gap-3">`);
-      _push(ssrRenderComponent(_sfc_main$l, {
+      _push(ssrRenderComponent(_sfc_main$q, {
         href: hero.value?.data.cta_url ?? "/academics/physics/research/",
         class: "btn btn-gold"
       }, {
@@ -3472,7 +4902,7 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
           _push(`<!---->`);
         }
         _push(`</p>`);
-        _push(ssrRenderComponent(_sfc_main$l, {
+        _push(ssrRenderComponent(_sfc_main$q, {
           href: n.url,
           class: "link mt-1 block font-serif text-lg leading-snug"
         }, {
@@ -3507,7 +4937,7 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
           }
           _push(`</p>`);
           if (m.url) {
-            _push(ssrRenderComponent(_sfc_main$l, {
+            _push(ssrRenderComponent(_sfc_main$q, {
               href: m.url,
               class: "link font-serif"
             }, {
@@ -3592,7 +5022,7 @@ _sfc_main$i.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Home.vue");
   return _sfc_setup$i ? _sfc_setup$i(props, ctx) : void 0;
 };
-const __vite_glob_0_20 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_25 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$i
 }, Symbol.toStringTag, { value: "Module" }));
@@ -3606,7 +5036,7 @@ const _sfc_main$h = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: "Conferences, Schools & Workshops",
         eyebrow: "Academic activities",
         crumbs: __props.seo.breadcrumbs
@@ -3615,7 +5045,7 @@ const _sfc_main$h = /* @__PURE__ */ defineComponent({
       ssrRenderList(__props.meetings.data, (m) => {
         _push(`<li class="flex gap-5 py-6">`);
         if (m.image) {
-          _push(ssrRenderComponent(_sfc_main$o, {
+          _push(ssrRenderComponent(_sfc_main$r, {
             media: m.image,
             sizes: "128px",
             cover: "",
@@ -3651,7 +5081,7 @@ const _sfc_main$h = /* @__PURE__ */ defineComponent({
         _push(`</div></li>`);
       });
       _push(`<!--]--></ul>`);
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.meetings.links
       }, null, _parent));
       _push(`</div><!--]-->`);
@@ -3664,7 +5094,7 @@ _sfc_main$h.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Meetings.vue");
   return _sfc_setup$h ? _sfc_setup$h(props, ctx) : void 0;
 };
-const __vite_glob_0_21 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_26 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$h
 }, Symbol.toStringTag, { value: "Module" }));
@@ -3679,7 +5109,7 @@ const _sfc_main$g = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: __props.title,
         eyebrow: "Institute",
         crumbs: __props.seo.breadcrumbs
@@ -3688,7 +5118,7 @@ const _sfc_main$g = /* @__PURE__ */ defineComponent({
       ssrRenderList(__props.items.data, (n, i) => {
         _push(`<li class="flex gap-5 py-5">`);
         if (n.image) {
-          _push(ssrRenderComponent(_sfc_main$o, {
+          _push(ssrRenderComponent(_sfc_main$r, {
             media: { ...n.image, alt: "" },
             sizes: "160px",
             cover: "",
@@ -3704,7 +5134,7 @@ const _sfc_main$g = /* @__PURE__ */ defineComponent({
           _push(`<!---->`);
         }
         _push(`</p><h2 class="mt-1 font-serif text-xl">`);
-        _push(ssrRenderComponent(_sfc_main$l, {
+        _push(ssrRenderComponent(_sfc_main$q, {
           href: n.url,
           class: "link"
         }, {
@@ -3727,7 +5157,7 @@ const _sfc_main$g = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<!---->`);
       }
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.items.links
       }, null, _parent));
       _push(`<p class="mt-8">`);
@@ -3772,7 +5202,7 @@ _sfc_main$g.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/News/Index.vue");
   return _sfc_setup$g ? _sfc_setup$g(props, ctx) : void 0;
 };
-const __vite_glob_0_22 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_27 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$g
 }, Symbol.toStringTag, { value: "Module" }));
@@ -3786,14 +5216,14 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: __props.item.title,
         eyebrow: unref(fmtDate)(__props.item.date),
         crumbs: __props.seo.breadcrumbs
       }, null, _parent));
       _push(`<article class="container-hri py-12">`);
       if (__props.item.image) {
-        _push(ssrRenderComponent(_sfc_main$o, {
+        _push(ssrRenderComponent(_sfc_main$r, {
           media: __props.item.image,
           caption: "",
           priority: "",
@@ -3814,7 +5244,7 @@ _sfc_main$f.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/News/Show.vue");
   return _sfc_setup$f ? _sfc_setup$f(props, ctx) : void 0;
 };
-const __vite_glob_0_23 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_28 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$f
 }, Symbol.toStringTag, { value: "Module" }));
@@ -3837,7 +5267,7 @@ const _sfc_main$e = /* @__PURE__ */ defineComponent({
         _push(`<!---->`);
       }
       _push(`<div${ssrRenderAttr("lang", __props.page.locale)}>`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: __props.page.title,
         crumbs: __props.seo.breadcrumbs
       }, {
@@ -3934,7 +5364,7 @@ _sfc_main$e.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Page.vue");
   return _sfc_setup$e ? _sfc_setup$e(props, ctx) : void 0;
 };
-const __vite_glob_0_24 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_29 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$e
 }, Symbol.toStringTag, { value: "Module" }));
@@ -3949,7 +5379,7 @@ const _sfc_main$d = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: "Alumni & Past Members",
         eyebrow: __props.discipline.name,
         crumbs: __props.seo.breadcrumbs
@@ -3984,7 +5414,7 @@ _sfc_main$d.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/People/Alumni.vue");
   return _sfc_setup$d ? _sfc_setup$d(props, ctx) : void 0;
 };
-const __vite_glob_0_25 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_30 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$d
 }, Symbol.toStringTag, { value: "Module" }));
@@ -3999,7 +5429,7 @@ const _sfc_main$c = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: `People in ${__props.discipline.name}`,
         eyebrow: "Directory",
         crumbs: __props.seo.breadcrumbs
@@ -4057,7 +5487,7 @@ _sfc_main$c.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/People/Discipline.vue");
   return _sfc_setup$c ? _sfc_setup$c(props, ctx) : void 0;
 };
-const __vite_glob_0_26 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_31 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$c
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4081,7 +5511,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
     const initials = (n) => n.split(" ").filter(Boolean).map((w) => w[0]).slice(0, 2).join("");
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: __props.group.label,
         eyebrow: __props.discipline.name,
         crumbs: __props.seo.breadcrumbs
@@ -4110,7 +5540,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
       ssrRenderList(shown.value, (p) => {
         _push(`<li class="card group relative flex gap-4 p-5 hover:border-ink">`);
         if (p.photo) {
-          _push(ssrRenderComponent(_sfc_main$o, {
+          _push(ssrRenderComponent(_sfc_main$r, {
             media: { ...p.photo, alt: "" },
             sizes: "80px",
             cover: "",
@@ -4159,7 +5589,7 @@ _sfc_main$b.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/People/Index.vue");
   return _sfc_setup$b ? _sfc_setup$b(props, ctx) : void 0;
 };
-const __vite_glob_0_27 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_32 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$b
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4176,14 +5606,14 @@ const _sfc_main$a = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: __props.person.name,
         eyebrow: __props.person.positions.map((p) => `${p.title}, ${p.discipline}`).join(" · "),
         crumbs: __props.seo.breadcrumbs
       }, null, _parent));
       _push(`<div class="container-hri grid gap-12 py-12 lg:grid-cols-12"><aside class="lg:col-span-4">`);
       if (__props.person.photo) {
-        _push(ssrRenderComponent(_sfc_main$o, {
+        _push(ssrRenderComponent(_sfc_main$r, {
           media: __props.person.photo,
           sizes: "(min-width: 768px) 320px, 100vw",
           priority: "",
@@ -4285,7 +5715,7 @@ _sfc_main$a.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/People/Show.vue");
   return _sfc_setup$a ? _sfc_setup$a(props, ctx) : void 0;
 };
-const __vite_glob_0_28 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_33 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$a
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4305,7 +5735,7 @@ const _sfc_main$9 = /* @__PURE__ */ defineComponent({
     const f = reactive({ year: props.filters.year ?? "", kind: props.filters.kind ?? "", q: props.filters.q ?? "" });
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: `Publications in ${__props.discipline.name}`,
         eyebrow: "Research output",
         crumbs: __props.seo.breadcrumbs
@@ -4356,7 +5786,7 @@ const _sfc_main$9 = /* @__PURE__ */ defineComponent({
         _push(`</p></li>`);
       });
       _push(`<!--]--></ol>`);
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.publications.links
       }, null, _parent));
       _push(`</div><!--]-->`);
@@ -4369,7 +5799,7 @@ _sfc_main$9.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Publications.vue");
   return _sfc_setup$9 ? _sfc_setup$9(props, ctx) : void 0;
 };
-const __vite_glob_0_29 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_34 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$9
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4390,7 +5820,7 @@ const _sfc_main$8 = /* @__PURE__ */ defineComponent({
     const total = () => Object.values(props.results).reduce((n, r) => n + r.length, 0);
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: "Search",
         eyebrow: "HRI",
         crumbs: __props.seo.breadcrumbs
@@ -4446,7 +5876,7 @@ const _sfc_main$8 = /* @__PURE__ */ defineComponent({
         _push(`<section class="mb-10"${ssrRenderAttr("aria-labelledby", `sr-${k}`)}><h2${ssrRenderAttr("id", `sr-${k}`)} class="mb-2 border-b border-ink pb-2 font-serif text-2xl">${ssrInterpolate(__props.types[k])} <span class="text-base text-ink-muted">(${ssrInterpolate(list.length)})</span></h2><ul class="divide-y divide-rule"><!--[-->`);
         ssrRenderList(list, (r, i) => {
           _push(`<li class="py-3">`);
-          _push(ssrRenderComponent(_sfc_main$l, {
+          _push(ssrRenderComponent(_sfc_main$q, {
             href: r.url,
             class: "link font-serif text-lg"
           }, {
@@ -4491,7 +5921,7 @@ _sfc_main$8.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Search.vue");
   return _sfc_setup$8 ? _sfc_setup$8(props, ctx) : void 0;
 };
-const __vite_glob_0_30 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_35 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$8
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4505,7 +5935,7 @@ const _sfc_main$7 = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: "Sitemap",
         crumbs: __props.seo.breadcrumbs
       }, null, _parent));
@@ -4514,7 +5944,7 @@ const _sfc_main$7 = /* @__PURE__ */ defineComponent({
         _push(`<section class="mb-8 break-inside-avoid"><h2 class="mb-2 font-serif text-xl">${ssrInterpolate(name)}</h2><ul class="space-y-1 text-sm"><!--[-->`);
         ssrRenderList(links, (l) => {
           _push(`<li>`);
-          _push(ssrRenderComponent(_sfc_main$l, {
+          _push(ssrRenderComponent(_sfc_main$q, {
             href: l.url,
             class: "link"
           }, {
@@ -4543,7 +5973,7 @@ _sfc_main$7.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Sitemap.vue");
   return _sfc_setup$7 ? _sfc_setup$7(props, ctx) : void 0;
 };
-const __vite_glob_0_31 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_36 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$7
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4559,7 +5989,7 @@ const _sfc_main$6 = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: __props.title,
         eyebrow: "Academic activities",
         crumbs: __props.seo.breadcrumbs
@@ -4611,7 +6041,7 @@ const _sfc_main$6 = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<!---->`);
       }
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.talks.links
       }, null, _parent));
       _push(`</div><!--]-->`);
@@ -4624,7 +6054,7 @@ _sfc_main$6.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Talks.vue");
   return _sfc_setup$6 ? _sfc_setup$6(props, ctx) : void 0;
 };
-const __vite_glob_0_32 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_37 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$6
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4639,7 +6069,7 @@ const _sfc_main$5 = /* @__PURE__ */ defineComponent({
   setup(__props) {
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
-      _push(ssrRenderComponent(_sfc_main$q, {
+      _push(ssrRenderComponent(_sfc_main$s, {
         title: "Tenders",
         eyebrow: "Procurement",
         crumbs: __props.seo.breadcrumbs,
@@ -4707,7 +6137,7 @@ const _sfc_main$5 = /* @__PURE__ */ defineComponent({
         _push(`<!---->`);
       }
       _push(`</tbody></table></div>`);
-      _push(ssrRenderComponent(_sfc_main$J, {
+      _push(ssrRenderComponent(_sfc_main$L, {
         links: __props.tenders.links
       }, null, _parent));
       _push(`</div><!--]-->`);
@@ -4720,7 +6150,7 @@ _sfc_main$5.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("resources/js/Pages/Site/Tenders.vue");
   return _sfc_setup$5 ? _sfc_setup$5(props, ctx) : void 0;
 };
-const __vite_glob_0_33 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const __vite_glob_0_38 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: _sfc_main$5
 }, Symbol.toStringTag, { value: "Module" }));
@@ -4790,7 +6220,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
           if (wide(item)) {
             _push(`<div class="grid grid-cols-3 gap-x-8 gap-y-2"><div class="col-span-1 space-y-1"><p class="eyebrow mb-2">${ssrInterpolate(item.label)}</p><!--[-->`);
             ssrRenderList(item.children.filter((c) => !c.children.length), (c) => {
-              _push(ssrRenderComponent(_sfc_main$l, {
+              _push(ssrRenderComponent(_sfc_main$q, {
                 key: c.label,
                 href: c.url,
                 "new-tab": c.newTab,
@@ -4811,7 +6241,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
             _push(`<!--]--></div><!--[-->`);
             ssrRenderList(item.children.filter((c) => c.children.length), (c) => {
               _push(`<div class="space-y-1"><p class="eyebrow mb-2">`);
-              _push(ssrRenderComponent(_sfc_main$l, {
+              _push(ssrRenderComponent(_sfc_main$q, {
                 href: c.url,
                 class: "hover:underline"
               }, {
@@ -4828,7 +6258,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
               }, _parent));
               _push(`</p><!--[-->`);
               ssrRenderList(c.children, (g) => {
-                _push(ssrRenderComponent(_sfc_main$l, {
+                _push(ssrRenderComponent(_sfc_main$q, {
                   key: g.label,
                   href: g.url,
                   "new-tab": g.newTab,
@@ -4853,7 +6283,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
             _push(`<ul><!--[-->`);
             ssrRenderList(item.children, (c) => {
               _push(`<li>`);
-              _push(ssrRenderComponent(_sfc_main$l, {
+              _push(ssrRenderComponent(_sfc_main$q, {
                 href: c.url,
                 "new-tab": c.newTab,
                 class: "block rounded-sm px-3 py-2 text-ink hover:bg-paper-deep"
@@ -4875,7 +6305,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
           }
           _push(`</div><!--]-->`);
         } else {
-          _push(ssrRenderComponent(_sfc_main$l, {
+          _push(ssrRenderComponent(_sfc_main$q, {
             href: item.url,
             "new-tab": item.newTab,
             class: "flex h-full items-center whitespace-nowrap px-2.5 py-4 text-[0.92rem] font-medium text-ink hover:text-gold"
@@ -4926,7 +6356,7 @@ const _sfc_main$2 = /* @__PURE__ */ defineComponent({
           _push(`<details class="group"><summary class="flex cursor-pointer list-none items-center justify-between py-3 font-medium text-ink">${ssrInterpolate(item.label)}<span aria-hidden="true" class="text-gold group-open:rotate-45 transition-transform">+</span></summary><ul class="pb-3 pl-3"><!--[-->`);
           ssrRenderList(item.children, (c) => {
             _push(`<li>`);
-            _push(ssrRenderComponent(_sfc_main$l, {
+            _push(ssrRenderComponent(_sfc_main$q, {
               href: c.url,
               "new-tab": c.newTab,
               class: "block py-2 text-ink-soft"
@@ -4946,7 +6376,7 @@ const _sfc_main$2 = /* @__PURE__ */ defineComponent({
               _push(`<ul class="border-l border-rule pl-3"><!--[-->`);
               ssrRenderList(c.children, (g) => {
                 _push(`<li>`);
-                _push(ssrRenderComponent(_sfc_main$l, {
+                _push(ssrRenderComponent(_sfc_main$q, {
                   href: g.url,
                   class: "block py-1.5 text-sm text-ink-soft"
                 }, {
@@ -4971,7 +6401,7 @@ const _sfc_main$2 = /* @__PURE__ */ defineComponent({
           });
           _push(`<!--]--></ul></details>`);
         } else {
-          _push(ssrRenderComponent(_sfc_main$l, {
+          _push(ssrRenderComponent(_sfc_main$q, {
             href: item.url,
             "new-tab": item.newTab,
             class: "block py-3 font-medium text-ink"
@@ -4993,7 +6423,7 @@ const _sfc_main$2 = /* @__PURE__ */ defineComponent({
       _push(`<!--]--></ul><p class="eyebrow mt-6 mb-2">Quick links</p><ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm"><!--[-->`);
       ssrRenderList(__props.quick, (q) => {
         _push(`<li>`);
-        _push(ssrRenderComponent(_sfc_main$l, {
+        _push(ssrRenderComponent(_sfc_main$q, {
           href: q.url,
           "new-tab": q.newTab,
           class: "block py-1 text-ink-soft"
@@ -5032,6 +6462,8 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
     const footerLinks = computed(() => menus.value.footer.filter((l) => !social.includes(l.label)));
     const socialLinks = computed(() => menus.value.footer.filter((l) => social.includes(l.label)));
     const year = (/* @__PURE__ */ new Date()).getFullYear();
+    const compliance = computed(() => page.props.compliance ?? null);
+    const fmtDate2 = (d) => new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
     return (_ctx, _push, _parent, _attrs) => {
       _push(`<!--[-->`);
       _push(ssrRenderComponent(unref(Head), {
@@ -5040,7 +6472,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
       _push(`<a href="#main" class="sr-only-focusable fixed left-3 top-3 z-[100] bg-gold-bright px-4 py-2 font-semibold text-indigo-900">Skip to main content</a><div class="bg-indigo-900 text-[0.8rem] text-[#c8cfdd]"><div class="container-hri flex flex-wrap items-center justify-between gap-2 py-1.5"><p>Government of India · Department of Atomic Energy</p><ul class="hidden flex-wrap items-center gap-x-4 md:flex"><!--[-->`);
       ssrRenderList(menus.value.quick.slice(0, 7), (l) => {
         _push(`<li>`);
-        _push(ssrRenderComponent(_sfc_main$l, {
+        _push(ssrRenderComponent(_sfc_main$q, {
           href: l.url,
           "new-tab": l.newTab,
           class: "hover:text-white"
@@ -5125,7 +6557,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
       _push(`<address class="mt-5 not-italic leading-relaxed">${ssrInterpolate(unref(page).props.site.contact.address)}<br> Tel: <a${ssrRenderAttr("href", `tel:${unref(page).props.site.contact.phone.replace(/[^+\d]/g, "")}`)} class="text-white hover:underline">${ssrInterpolate(unref(page).props.site.contact.phone)}</a></address><p class="mt-4 text-sm">An autonomous institute aided by the Department of Atomic Energy, Government of India.</p></div><nav aria-label="Footer" class="md:col-span-5"><h2 class="eyebrow !text-gold-bright mb-4">Information</h2><ul class="grid grid-cols-2 gap-x-6 gap-y-2 text-sm"><!--[-->`);
       ssrRenderList(footerLinks.value, (l) => {
         _push(`<li>`);
-        _push(ssrRenderComponent(_sfc_main$l, {
+        _push(ssrRenderComponent(_sfc_main$q, {
           href: l.url,
           "new-tab": l.newTab,
           class: "hover:text-white hover:underline"
@@ -5146,7 +6578,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
       _push(`<!--]--></ul></nav><div class="md:col-span-3"><h2 class="eyebrow !text-gold-bright mb-4">Follow HRI</h2><ul class="space-y-2 text-sm"><!--[-->`);
       ssrRenderList(socialLinks.value, (l) => {
         _push(`<li>`);
-        _push(ssrRenderComponent(_sfc_main$l, {
+        _push(ssrRenderComponent(_sfc_main$q, {
           href: l.url,
           "new-tab": "",
           class: "hover:text-white hover:underline"
@@ -5164,7 +6596,114 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
         }, _parent));
         _push(`</li>`);
       });
-      _push(`<!--]--></ul></div></div><div class="border-t border-white/10"><div class="container-hri flex flex-col gap-2 py-5 text-xs sm:flex-row sm:justify-between"><p>© ${ssrInterpolate(unref(year))} Harish-Chandra Research Institute. Content owned and maintained by HRI.</p><p>`);
+      _push(`<!--]--></ul></div></div>`);
+      if (compliance.value && Object.keys(compliance.value).length) {
+        _push(`<section class="border-t border-white/10" aria-labelledby="ft-compliance"><div class="container-hri py-8"><h2 id="ft-compliance" class="eyebrow !text-gold-bright">Standards &amp; Compliance</h2><div class="mt-4 grid gap-6 text-sm sm:grid-cols-2 lg:grid-cols-4">`);
+        if (compliance.value.certified?.length) {
+          _push(`<div><h3 class="font-semibold text-white">Certified by</h3><ul class="mt-2 space-y-3"><!--[-->`);
+          ssrRenderList(compliance.value.certified, (c) => {
+            _push(`<li class="flex gap-3">`);
+            if (c.badge) {
+              _push(ssrRenderComponent(_sfc_main$r, {
+                media: c.badge,
+                "img-class": "h-10 w-auto shrink-0 rounded-sm bg-white p-0.5",
+                sizes: "40px"
+              }, null, _parent));
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`<span><span class="text-white">${ssrInterpolate(c.short_name)}</span><br>${ssrInterpolate(c.certifying_body)}`);
+            if (c.certificate_reference) {
+              _push(`<!--[--> · Ref. ${ssrInterpolate(c.certificate_reference)}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            if (c.expires_on) {
+              _push(`<!--[--><br>Valid until ${ssrInterpolate(fmtDate2(c.expires_on))}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</span></li>`);
+          });
+          _push(`<!--]--></ul></div>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (compliance.value.assessed?.length) {
+          _push(`<div><h3 class="font-semibold text-white">Assessed against</h3><ul class="mt-2 space-y-3"><!--[-->`);
+          ssrRenderList(compliance.value.assessed, (c) => {
+            _push(`<li class="flex gap-3">`);
+            if (c.badge) {
+              _push(ssrRenderComponent(_sfc_main$r, {
+                media: c.badge,
+                "img-class": "h-10 w-auto shrink-0 rounded-sm bg-white p-0.5",
+                sizes: "40px"
+              }, null, _parent));
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`<span><span class="text-white">${ssrInterpolate(c.short_name)}</span><br>by ${ssrInterpolate(c.certifying_body)}`);
+            if (c.certificate_reference) {
+              _push(`<!--[--> · Ref. ${ssrInterpolate(c.certificate_reference)}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            if (c.expires_on) {
+              _push(`<!--[--><br>Valid until ${ssrInterpolate(fmtDate2(c.expires_on))}<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</span></li>`);
+          });
+          _push(`<!--]--></ul></div>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (compliance.value.compliant?.length) {
+          _push(`<div><h3 class="font-semibold text-white">Compliant with</h3><ul class="mt-2 space-y-1"><!--[-->`);
+          ssrRenderList(compliance.value.compliant, (c) => {
+            _push(`<li>${ssrInterpolate(c.short_name)}</li>`);
+          });
+          _push(`<!--]--></ul></div>`);
+        } else {
+          _push(`<!---->`);
+        }
+        if (compliance.value.in_progress?.length) {
+          _push(`<div><h3 class="font-semibold text-white">Assessment in progress</h3><ul class="mt-2 space-y-1"><!--[-->`);
+          ssrRenderList(compliance.value.in_progress, (c) => {
+            _push(`<li>${ssrInterpolate(c.short_name)}`);
+            if (c.certifying_body) {
+              _push(`<!--[--> (${ssrInterpolate(c.certifying_body)})<!--]-->`);
+            } else {
+              _push(`<!---->`);
+            }
+            _push(`</li>`);
+          });
+          _push(`<!--]--></ul></div>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div><p class="mt-4 text-xs">“Compliant with” is HRI&#39;s own verified declaration; “Certified” and “Assessed” are issued by independent bodies. `);
+        _push(ssrRenderComponent(unref(Link), {
+          href: "/website-compliance/",
+          class: "text-white underline"
+        }, {
+          default: withCtx((_, _push2, _parent2, _scopeId) => {
+            if (_push2) {
+              _push2(`Details of each standard`);
+            } else {
+              return [
+                createTextVNode("Details of each standard")
+              ];
+            }
+          }),
+          _: 1
+        }, _parent));
+        _push(`</p></div></section>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`<div class="border-t border-white/10"><div class="container-hri flex flex-col gap-2 py-5 text-xs sm:flex-row sm:justify-between"><p>© ${ssrInterpolate(unref(year))} Harish-Chandra Research Institute. Content owned and maintained by HRI.</p><p>`);
       _push(ssrRenderComponent(unref(Link), {
         href: "/sitemap/",
         class: "hover:text-white"
@@ -5191,6 +6730,22 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
           } else {
             return [
               createTextVNode("Accessibility & website policies")
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(` · `);
+      _push(ssrRenderComponent(unref(Link), {
+        href: "/website-compliance/",
+        class: "hover:text-white"
+      }, {
+        default: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`Standards &amp; compliance`);
+          } else {
+            return [
+              createTextVNode("Standards & compliance")
             ];
           }
         }),
@@ -5326,7 +6881,7 @@ createServer(
     render: renderToString,
     title: (title) => title,
     resolve: (name) => {
-      const pages = /* @__PURE__ */ Object.assign({ "./Pages/Admin/Account.vue": __vite_glob_0_0, "./Pages/Admin/Auth/Login.vue": __vite_glob_0_1, "./Pages/Admin/Auth/RecoveryCodes.vue": __vite_glob_0_2, "./Pages/Admin/Auth/TwoFactorChallenge.vue": __vite_glob_0_3, "./Pages/Admin/Auth/TwoFactorSetup.vue": __vite_glob_0_4, "./Pages/Admin/Branding.vue": __vite_glob_0_5, "./Pages/Admin/Dashboard.vue": __vite_glob_0_6, "./Pages/Admin/Documents.vue": __vite_glob_0_7, "./Pages/Admin/Media/Index.vue": __vite_glob_0_8, "./Pages/Admin/Media/Show.vue": __vite_glob_0_9, "./Pages/Admin/Menus.vue": __vite_glob_0_10, "./Pages/Admin/Resource/Form.vue": __vite_glob_0_11, "./Pages/Admin/Resource/Index.vue": __vite_glob_0_12, "./Pages/Admin/Security/Audit.vue": __vite_glob_0_13, "./Pages/Admin/Security/Index.vue": __vite_glob_0_14, "./Pages/Admin/Users/Index.vue": __vite_glob_0_15, "./Pages/Error.vue": __vite_glob_0_16, "./Pages/Site/Directory.vue": __vite_glob_0_17, "./Pages/Site/Gallery/Index.vue": __vite_glob_0_18, "./Pages/Site/Gallery/Show.vue": __vite_glob_0_19, "./Pages/Site/Home.vue": __vite_glob_0_20, "./Pages/Site/Meetings.vue": __vite_glob_0_21, "./Pages/Site/News/Index.vue": __vite_glob_0_22, "./Pages/Site/News/Show.vue": __vite_glob_0_23, "./Pages/Site/Page.vue": __vite_glob_0_24, "./Pages/Site/People/Alumni.vue": __vite_glob_0_25, "./Pages/Site/People/Discipline.vue": __vite_glob_0_26, "./Pages/Site/People/Index.vue": __vite_glob_0_27, "./Pages/Site/People/Show.vue": __vite_glob_0_28, "./Pages/Site/Publications.vue": __vite_glob_0_29, "./Pages/Site/Search.vue": __vite_glob_0_30, "./Pages/Site/Sitemap.vue": __vite_glob_0_31, "./Pages/Site/Talks.vue": __vite_glob_0_32, "./Pages/Site/Tenders.vue": __vite_glob_0_33 });
+      const pages = /* @__PURE__ */ Object.assign({ "./Pages/Admin/Account.vue": __vite_glob_0_0, "./Pages/Admin/Auth/Login.vue": __vite_glob_0_1, "./Pages/Admin/Auth/RecoveryCodes.vue": __vite_glob_0_2, "./Pages/Admin/Auth/TwoFactorChallenge.vue": __vite_glob_0_3, "./Pages/Admin/Auth/TwoFactorSetup.vue": __vite_glob_0_4, "./Pages/Admin/Branding.vue": __vite_glob_0_5, "./Pages/Admin/Compliance/Checks.vue": __vite_glob_0_6, "./Pages/Admin/Compliance/Edit.vue": __vite_glob_0_7, "./Pages/Admin/Compliance/Evidence.vue": __vite_glob_0_8, "./Pages/Admin/Compliance/Index.vue": __vite_glob_0_9, "./Pages/Admin/Dashboard.vue": __vite_glob_0_10, "./Pages/Admin/Documents.vue": __vite_glob_0_11, "./Pages/Admin/Media/Index.vue": __vite_glob_0_12, "./Pages/Admin/Media/Show.vue": __vite_glob_0_13, "./Pages/Admin/Menus.vue": __vite_glob_0_14, "./Pages/Admin/Resource/Form.vue": __vite_glob_0_15, "./Pages/Admin/Resource/Index.vue": __vite_glob_0_16, "./Pages/Admin/Security/Audit.vue": __vite_glob_0_17, "./Pages/Admin/Security/Index.vue": __vite_glob_0_18, "./Pages/Admin/Users/Index.vue": __vite_glob_0_19, "./Pages/Error.vue": __vite_glob_0_20, "./Pages/Site/Compliance.vue": __vite_glob_0_21, "./Pages/Site/Directory.vue": __vite_glob_0_22, "./Pages/Site/Gallery/Index.vue": __vite_glob_0_23, "./Pages/Site/Gallery/Show.vue": __vite_glob_0_24, "./Pages/Site/Home.vue": __vite_glob_0_25, "./Pages/Site/Meetings.vue": __vite_glob_0_26, "./Pages/Site/News/Index.vue": __vite_glob_0_27, "./Pages/Site/News/Show.vue": __vite_glob_0_28, "./Pages/Site/Page.vue": __vite_glob_0_29, "./Pages/Site/People/Alumni.vue": __vite_glob_0_30, "./Pages/Site/People/Discipline.vue": __vite_glob_0_31, "./Pages/Site/People/Index.vue": __vite_glob_0_32, "./Pages/Site/People/Show.vue": __vite_glob_0_33, "./Pages/Site/Publications.vue": __vite_glob_0_34, "./Pages/Site/Search.vue": __vite_glob_0_35, "./Pages/Site/Sitemap.vue": __vite_glob_0_36, "./Pages/Site/Talks.vue": __vite_glob_0_37, "./Pages/Site/Tenders.vue": __vite_glob_0_38 });
       const p = pages[`./Pages/${name}.vue`].default;
       p.layout = p.layout !== void 0 ? p.layout : name.startsWith("Admin/Auth/") ? null : name.startsWith("Admin/") ? _sfc_main : _sfc_main$1;
       return p;
