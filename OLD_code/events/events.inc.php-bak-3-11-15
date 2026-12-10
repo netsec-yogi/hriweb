@@ -1,0 +1,28 @@
+<?php 
+  //display upcoming Events
+
+  try 
+  {
+	$s = upcoming_events();
+  } 
+  catch (PDOException $e)
+  {
+   	$error = 'Error fetching upcoming meetings: ';
+		include $path . '_includes/error.html.php';
+		exit();
+  } 
+
+  foreach ($s as $row) 
+  {
+  	$events[] = array(
+  		'meeting_name' => $row['meeting_name'], 
+  		'start_date' => $row['start_date'], 
+  		'end_date' => $row['end_date'], 
+  		'cont_start_date' => $row['cont_start_date'], 
+      'cont_end_date' => $row['cont_end_date'],
+  		'meeting_url' => $row['meeting_url']);
+  } 
+
+  include $path . 'events/events.html.php';
+
+?>

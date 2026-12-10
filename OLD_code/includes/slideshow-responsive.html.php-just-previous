@@ -1,0 +1,13 @@
+<div class="slideshow">
+  <ul class="rslides">
+    <!--<li><img src="/images/images_slideshow/pic2.fw.png" alt="inst. main building" /></li
+    <li><img src="/images/images_slideshow/pic3.fw.png" alt="HRI Campus view in Spring" /></li>
+    <li><img src="/images/images_slideshow/pic4.fw.png" alt="View of campus" /></li>-->
+    <li><img src="/images/images_slideshow/peacock-slideshow.jpg" alt="Dancing peacock" /></li>
+    <li><img src="/images/images_slideshow/rangoli-slideshow.jpg" alt="Rangoli" /></li>
+    <li><img src="/images/images_slideshow/spring.jpg" alt="View of campus in spring" /></li>
+    <li><img src="/images/images_slideshow/diwali-night.jpg" alt="Diwali Night" /></li>
+    <li><img src="/images/images_slideshow/cluster-slideshow.jpg" alt="View of Cluster" /></li>
+  </ul>
+</div><!-- end .slideshow -->
+

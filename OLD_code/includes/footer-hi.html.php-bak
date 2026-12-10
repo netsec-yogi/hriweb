@@ -1,0 +1,23 @@
+      <div class="cols3">
+        <p>
+          <strong class="hri">वेबसाइट का स्वामित्व, देखरेख और अद्यतन, द्वारा: </strong>
+        </p>
+        <p>
+          <a href="http://www.hri.res.in/hi/">हरीश-चन्द्र अनुसंधान संस्थान</a>, इलाहाबाद
+        </p>
+        <p>डिजाइन और विकास, द्वारा: आर. आनंदी</p>
+        <p><strong>सभी आधुनिक ब्राउज़रों में सुदृश्य</strong></p>
+      </div> <!-- end .cols3 -->
+      <div class="cols3 cols3-last">
+        <p><strong>कॉपीराइट &copy; 2013 - 
+          <?php
+            $current_year = date("y"); 
+            echo $current_year; 
+          ?> 
+          एच. आर. आई., इलाहाबाद. </strong></p>
+        <p><a href="/archives/hi/">अभिलेखागार</a> | <a href="/terms-conditions/">शर्तें और निबंधन</a> | <a href="/privacy-policy/">गोपनीयता नीति</a></p>
+      </div> <!-- end .cols3 .cols3-last -->
+
+    </div> <!-- end .row .row-padding -->   
+</footer>
+    

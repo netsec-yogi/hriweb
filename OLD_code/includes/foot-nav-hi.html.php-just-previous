@@ -1,0 +1,65 @@
+<div class="row row-padding">
+
+	<div class="cols4">
+		<h3 class="links">आगंतुक हेतु</h3>
+		<nav class="foot-nav">
+			<ul>
+				<li><a href="/academics/mathematics/math-vsp/hi/"><span>गणित में अतिथि छात्र कार्यक्रम</span></a></li>
+				<li><a href="/academics/physics/phy-vsp/hi/"><span>भौतिकी में अतिथि छात्र कार्यक्रम</span></a></li>
+				<!--<li><a href="/academics/mathematics/visitors/"><span>शैक्षिक आगंतुक: गणित</span></a></li>
+				<li><a href="/academics/physics/visitors/"><span>शैक्षिक आगंतुक: भौतिकी</span></a></li>-->
+				<li><a href="/how-to-reach/hi/"><span>कैसे पहुँचे</span></a></li>
+				<li><a target="_blank" href="http://www.hri.res.in/~yashpal/busschedule.pdf"><span>बस समय सारणी</span></a></li>
+				<li><a target="_blank" href="http://www.hri.res.in/~ghmhri/currentvisitors.pdf"><span>वर्तमान आगंतुक</span></a></li>
+			</ul>
+		</nav>
+	</div><!-- end .cols4 -->
+		
+	<div class="cols4">
+		<h3 class="links">अन्य मद</h3>
+		<nav class="foot-nav">
+			<ul>
+				<li><a target="_blank" href="http://59.185.236.32/"><span>परमाणु ऊर्जा विभाग की खोज इंजन</span></a></li>
+				<li><a target="_blank" href="http://www.hri.res.in/~anlweb/index.html"><span>वार्षिक / शैक्षणिक रिपोर्ट</span></a></li>
+				<li><a href="/harish-chandra/"><span>Harish-Chandra Lectures </span></a></li>
+                		<li><a href="/triveni/"><span>एच. आर. आई. त्रिवेणी व्याख्यान</span></a></li>
+				<li><a href="/mehta/"><span>एच. आर. आई. गिरधारीलाल मेहता व्याख्यान</span></a></li>
+				<!--<li><a href="/seminars/"><span>एच. आर. आई. सेमिनार (हाल का)</span></a></li>-->
+				<li><a href="/colloquia/"><span>एच. आर. आई. औपचारिक वार्तालाप</span></a></li>
+				<!--<li><a target="_blank"  href="/~tmeemt/"><span>TME-EMT</span></a></li>--->
+				<!-- <li><a href="#"><span>Alumni</span></a></li> -->
+				<li><a target="_blank" href="http://www.hri.res.in/~eprocurement/Form-to-attend-Trg-by-contractors-NIT.xlsx"><span>ई-निविदा प्रशिक्षण प्रपत्र</span></a></li>
+				<li><a target="_blank" href="http://www.hri.res.in/~tenders/VENDOR-REGISTRATION-FORM.pdf"><span>विक्रेता पंजीकरण फार्म</span></a></li>
+				<!-- <li><a href="#"><span>Advertisements</span></a></li> -->
+			</ul>
+		</nav>
+	</div><!-- end .cols4 -->
+		
+	<div class="cols4">
+		<h3 class="links">एच. आर. आई. के सदस्यों के लिए</h3>
+		<nav class="foot-nav">
+			<ul>
+				<li><a href="/forms/"><span>फार्म</span></a></li>
+				<li><a target="_blank" href="http://www.hri.res.in/holidays.pdf"><span>अवकाश</span></a></li>
+				<li><a href="/travel-desk/hi/"><span>यात्रा डेस्क</span></a></li>
+				<li><a target="_blank" href="http://www.hri.res.in/~ghmhri/non-availability-period.pdf"><span>अतिथि गृह में कमरा की उपलब्धता</span></a></li>
+				<li><a href="/campus-facility/hi/"><span>कैंपस सुविधा</span></a></li>
+				<li><a href="/webmail/"><span>वेबमेल</span></a></li>
+				<li><a href="/web-admin/" class="popup-window">प्रशासनिक लॉगिन</a> (केवल इंट्रानेट)</li>
+			</ul>
+		</nav>
+	</div><!-- end .cols4 -->
+	
+	<div class="cols4 cols4-last">
+		<h3 class="links contact">सम्‍पर्क</h3>
+		<address>
+			हरीश चन्द्र अनुसंधान संस्थान <br />
+			छतनाग रोड, झूंसी <br />
+			इलाहाबाद 211 019 <br />
+			भारत <br />
+			दूरभाष (डायरेक्ट लाइन्स) +91-532-2569509, 2569318, 2569578 <br />
+			फैक्स: +91 (532) 2567 748 <br />
+		</address>
+	</div><!-- end .cols4 .cols4-last-->
+
+</div> <!-- end .row .row-padding-->

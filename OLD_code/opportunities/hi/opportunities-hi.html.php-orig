@@ -1,0 +1,30 @@
+<h1 id="about" class="people"><?php echo $pagetitle; ?></h1>
+	
+<div class="responsive-tabs">
+  <h2>भौतिकी</h2>
+  <div>
+    <ul class="travel_desk">
+      <li><a href="/responsive/academics/physics/phy-vsp/hi/">अतिथि छात्र कार्यक्रम</a></li>
+      <li><a href="/responsive/academics/physics/pdf-fellowships/hi/">Postdoctoral छात्रवृत्ति</a></li>
+      <li><a href="/responsive/academics/physics/fac-positions/hi/">संकाय पद</a></li>
+    </ul>
+  </div>
+  <h2>गणित</h2>
+  <div>
+    <ul class="travel_desk">
+      <li><a href="/responsive/academics/mathematics/math-vsp/hi/">अतिथि छात्र कार्यक्रम</a></li>
+      <li><a href="/responsive/academics/mathematics/pdf-fellowships/hi/">Postdoctoral अध्येतावृत्ति</a></li>
+      <li><a href="/responsive/academics/mathematics/fac-positions/hi/">संकाय पद</a></li>
+    </ul>
+  </div>
+  <h2>प्रशासन</h2>
+  <div>
+    <ul class="travel_desk">
+			<li><a target="_blank" href="http://www.hri.res.in/~advertiseinfo/NASI/NASI-Advertisement.pdf">NASI के 
+तहत शोध सहयोगी हेतु विज्ञापन</a></li>
+		</ul>
+  </div>
+	
+</div>
+
+

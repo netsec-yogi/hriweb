@@ -1,0 +1,32 @@
+<h2 id="about" class="people">Opportunities</h2>
+	
+<div class="responsive-tabs">
+  <h2>Physics</h2>
+  <div>
+    <ul class="travel_desk">
+      <li><a href="/academics/physics/phy-vsp">Visiting Student Programme</a></li>
+      <li><a href="/academics/physics/pdf-fellowships/">Postdoctoral Fellowships</a></li>
+      <li><a href="/academics/physics/fac-positions/">Faculty Positions</a></li>
+    </ul>
+  </div>
+  <h2>Mathematics</h2>
+	<div>
+	  <ul class="travel_desk">
+	    <li><a target="_blank" href="http://www.hri.res.in/~spim/">Visiting Student Programme</a></li>
+	    <li><a href="/academics/mathematics/pdf-fellowships/">Postdoctoral Fellowships</a></li>
+	    <li><a href="/academics/mathematics/fac-positions/">Faculty Positions</a></li>
+	  </ul>
+	</div>
+
+<!---	<h2>Administration</h2>
+	<div>
+	  <ul class="travel_desk">
+	  <li><a target="_blank" 
+href="http://www.hri.res.in/~advertiseinfo/NASI/NASI-Advertisement.pdf">Advertisement of Research Associate under NASI</a></li>
+	  </ul>
+	</div>
+--->
+ 	
+</div>
+
+

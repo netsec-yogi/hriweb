@@ -1,0 +1,116 @@
+<h1 class="people"><?php echo $pagetitle; ?></h1>
+<!-- <p>
+	The Director is the administrative head of Harish-Chandra Research Institute (HRI). Broad guidance is provided by the Governing Council, briefly known as the Council, of the Institute. 
+</p> -->
+<div class="activities">
+	<h2>शासकीय परिषद की संरचना :</h2>
+	
+	<ol type = i>
+		<li>
+			 भारत सरकार द्वारा मनोनीत परमाणु ऊर्जा विभाग के तीन सदस्य।
+		</li>
+		<li>
+			बी. एस. मेहता ट्रस्ट, कोलकाता द्वारा मनोनीत तीन सदस्य।
+		</li>
+		<li>
+			उत्तर प्रदेश सरकार का एक सदस्य।
+		</li>
+		<li>
+			परमाणु ऊर्जा विभाग द्वारा मनोनीत ख्याति प्राप्त चार अकादमी सदस्य।
+		</li>
+		<li>संस्थान के निदेशक - (पदेन)</li>
+		बशर्ते कि;
+		<ol type = a>
+			<li>
+				शासकीय परिषद के सदस्यों का कार्यकाल 3 वर्ष का होगा। वैसे सदस्य जो अपनी व्यक्तिगत क्षमता के अनुरूप मनोनीत किये गए हैं उन्हें नामांकित प्राधिकारी की इच्छा से फिर से नामित किया जा सकता है। हालाकिं, आधिकारिक नामितों के कार्यकाल की अवधि उनके कार्यालय के साथ सह-टर्मिनस होगा और उनका प्रतिष्ठापन पदनाम द्वारा किया जायेगा। 
+			</li>
+			<li>
+				 नामांकित प्राधिकारी के पास, किसी भी समय, परिषद के किसी एक या सभी नामितों को बदलने का यथोचित अधिकार होगा। 
+			</li>
+		</ol>
+	</ol>
+</div>
+
+<div class="activities">
+	<h2><?php echo $pagetitle . ' '; ?>(2014-2015)</h2>
+	<ol>
+
+<li>
+                        <address class="gc">
+                                <strong>Prof. M. S. Raghunathan (Chairman, Governing Council HRI)</strong><br />
+                                School of Mathematics, Tata Institute of Fundamental Research Homi Bhabha Road, 
+                                Mumbai - 400 005<br />
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Prof. R. Balasubramanian</strong><br />
+                                Director, Institute of Mathematical Sciences CIT Campus, Taramani, Chennai - 600 113<br />
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Shri R. A. Rajeev</strong><br /> 
+                                Joint Secretary (F) DAE, Govt. of India, Chhatrapati Shivaji Maharaj Marg, Mumbai - 400 001<br />
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Mr. Pranay Kumar Verma</strong><br /> 
+                                Joint Secretary (R &amp; D) DAE, Govt. of India, Anushakti Bhavan, Ch. Shivaji Maharaj Marg, Mumbai - 400 001<br />
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Dr. J. N. De</strong><br />
+                                BH-135, Sector-II Salt Lake Kolkata - 700 091<br />
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Prof. S. M. Chitre</strong><br /> 
+hair Acadenic Board, University of Mumbai, Department of Atomic Energy, Centre for Excellence for Basic Sciences       
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Prof. H. S. Mani</strong><br />
+                                2, Fourth Cross Street, Durga Colony, Sembakkam Chennai - 600 073
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Director, Higher Education  (Ex Officio) </strong><br />
+                                Higher Education, U.P. Near G.P.O., Civil Lines, Allahabad - 211 001
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Shri S. L. Mehta</strong><br />
+                                4, Clive Row Kolkata - 700 001
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Shri Avnish Mehta</strong><br /> 
+                                4, Penn Road, Kolkata- 700 027
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Mr. Rajnish Mehta</strong><br /> 
+                                4, Penn Road, Kolkata- 700 027
+                        </address>
+                </li>
+                <li>
+                        <address class="gc">
+                                <strong>Prof. J. K. Bhattacharjee</strong><br />
+Director, Harish-Chandra Research Institute (Ex. Officio) Chhatnag Road, Jhunsi, Allahabad - 211 019
+                        </address>
+                </li>
+
+	</ol>
+</div>
+
+
+

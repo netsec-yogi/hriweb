@@ -1,0 +1,12 @@
+# Enable mod_rewrite, start rewrite engine
+#Options +FollowSymLinks
+RewriteEngine On
+#
+RewriteCond /var/www/htdocs/people/Administration/%{REQUEST_FILENAME} !-f
+RewriteCond /var/www/htdocs/people/Administration/%{REQUEST_FILENAME} !-d
+#
+RewriteRule ^([a-zA-Z_\-]+)/?$ index.php?page=$1 [PT,QSA]
+#
+#Rewrite the URIs of individual profiles
+#
+##RewriteRule ^([a-zA-Z_]+)/?$ index.php?email=$1 [PT,QSA]

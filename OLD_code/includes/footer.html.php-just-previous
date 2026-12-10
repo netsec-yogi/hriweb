@@ -1,0 +1,29 @@
+<div class="cols3">
+  <p>
+    <strong class="hri">Website maintained &amp; updated by <a href="/people/Administration/sanjai">Sanjai Verma</a></strong>
+  </p>
+  <p>
+    <a href="http://www.hri.res.in/">Harish-Chandra Research Insititute</a>, Allahabad
+  </p>
+  <p>Designed &amp; developed by: R. Ananthi</p>
+  <p><strong>Best viewed in all modern browsers</strong></p>
+</div> <!-- end .cols3 -->
+<div class="cols3 cols3-last">
+  <p><strong>Copyright &copy; 2013- 
+      <?php
+         $current_year = date("y"); 
+         echo $current_year; 
+         ?> 
+      HRI, Allahabad. </strong></p>
+  <p><a href="/archives">Archives</a> | <a href="/terms-conditions/">Terms &amp; Conditions</a> | 
+<a href="/privacy-policy/">Privacy Policy</a> | <a href="http://www.hri.res.in"> Sitemap <a> </p>
+
+<p><bold>
+        <font size="1" color="black">You are visitor number :- <font size="1" color="red" style="background-color:yellow"> <?php include "count-english.php"; ?> </font> </font>
+        </bold></p>
+
+</div> <!-- end .cols3 .cols3-last -->
+
+</div> <!-- end .row .row-padding -->   
+
+</footer>

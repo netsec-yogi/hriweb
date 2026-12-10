@@ -1,0 +1,53 @@
+<?php 
+	
+	$path = '/var/www/htdocs/';
+	include_once '/usr/src/_includes/magicquotes.inc.php'; 
+	include_once '/usr/src/_includes/helpers.inc.php';
+	//connect to the database
+	include '/usr/src/_includes/db.inc.php';
+
+	//display expired tenders
+
+	try 
+	{
+		
+		$sql = "SELECT `tender_id` AS id, `tender_content` AS description,
+                                      `file_path` AS file_path, `file_data` AS file_name,
+                                      DATE_FORMAT(`tender_sub_date`, '%d-%m-%Y') AS sub_date,
+                                      DATE_FORMAT(`tender_sub_time`,'%H:%i:%s') AS sub_time,
+                                      DATE_FORMAT(`tender_open_date`,'%d-%m-%Y') AS open_date,
+                                      DATE_FORMAT(`tender_open_time`,'%H:%i:%s') AS open_time,
+                                      DATE_FORMAT(`tender_ext_date`,'%d-%m-%Y') AS ext_date,
+                                      DATE_FORMAT(`tender_ext_time`,'%H:%i:%s') AS ext_time
+                                                FROM tenders
+                                                WHERE DATEDIFF(`tender_open_date`, CURDATE())<=0 OR DATEDIFF(`tender_ext_date`, CURDATE())<=0"; 
+
+		$s = $pdo->prepare($sql);
+		$s->execute(); 
+		
+	} 
+	catch (PDOException $e) 
+	{
+	   $error = 'Error fetching names: ' . $e->getMessage();
+		include $path . '_includes/error.html.php';
+		exit();
+	} 
+
+	foreach ($s as $row) 
+	{
+		$tenders[] = array(
+			'id' => $row['id'],
+			'description' => $row['description'], 
+			'file_path' => $row['file_path'], 
+			'file_name' => $row['file_name'],
+			'sub_date' => $row['sub_date'],
+			'sub_time' => $row['sub_time'],
+			'open_date' => $row['open_date'], 
+			'open_time' => $row['open_time'],
+			'ext_date' => $row['ext_date'], 
+			'ext_time' => $row['ext_time']);
+	}
+				
+  include 'tenders-old.html.php'; 	
+			
+?>

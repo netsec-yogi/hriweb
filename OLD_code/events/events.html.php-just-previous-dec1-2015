@@ -1,0 +1,19 @@
+  <h2>Upcoming Events</h2>
+  <ul>
+    <?php 
+       foreach ($events as $event): 
+       { 
+        //to diaplay the date
+        echo '<li>' . $event['start_date'] . ' to ' . $event['end_date'] . ', ' ; 
+
+        //display the news title in bold face
+        echo '<strong><a target="_blank" href="' . $event['meeting_url'] . '">' . $event['meeting_name'] . ' </a></strong>'; 
+                  
+        echo '</li>'; 
+       } 
+       endforeach;
+       ?>
+  </ul>
+   <p class="more"><a href="/events/">More Events &gt;&gt;</a></p>
+</div>
+</div> <!-- end .row -->

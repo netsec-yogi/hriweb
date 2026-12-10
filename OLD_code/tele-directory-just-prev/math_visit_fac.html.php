@@ -1,0 +1,73 @@
+<div class="accordion_in">
+  <!-- start math visiting fac -->
+  <h3><a href="#math-visiting-fac">Visiting Faculty</a></h3>
+  <div id="math-visiting-fac">
+    <div class="table-container-outer">
+      <div class="table-container">
+	<table class="tele-directory">
+	  <thead>
+	    <tr>
+	      <th class="name">Name</th>
+	      <th>Email</th>
+	      <th>Room No.</th>
+	      <th>Phone Office</th>
+	      <th>Phone Residence</th>
+	    </tr>
+	  </thead>
+	  <tbody>
+	    <?php foreach ($math_visit_faculty as $math_visit_fac): ?>
+	    <tr>
+	      <!-- Names -->
+	      <?php 
+		 echo '<td><a href="/people/Mathematics/';
+				    htmlout(trim($math_visit_fac['email']));
+				    echo '">';
+		 htmlout(trim($math_visit_fac['name'])); 
+		 ?>
+</a></td>
+<!-- email IDs -->
+<td>
+  <?php 
+     htmlout(trim($math_visit_fac['email']));  
+     if (trim($math_visit_fac['email2']) != '' && trim($math_visit_fac['email2']) != '-') 
+     {
+     echo ', ';
+     htmlout(trim($math_visit_fac['email2']));
+     }
+     ?>
+</td>
+<!-- Room No -->
+<td>
+  <?php htmlout(trim($math_visit_fac['room_no'])); ?>
+</td>
+<!-- work phone nos -->
+<td>
+  <?php 
+     htmlout(trim($math_visit_fac['phone_off1'])); 
+     if (trim($math_visit_fac['phone_off2']) != '' && trim($math_visit_fac['phone_off2']) != '-') 
+     {
+     echo ', ';
+     htmlout(trim($math_visit_fac['phone_off2']));
+     }
+     ?>
+</td>
+<!-- residence phone nos -->
+<td>
+  <?php  
+     htmlout(trim($math_visit_fac['phone_res1']));
+     if (trim($math_visit_fac['phone_res2']) != '' && trim($math_visit_fac['phone_res2']) != '-') 
+     {
+     echo ', ';
+     htmlout(trim($math_visit_fac['phone_res2']));
+     }
+     ?>
+</td>
+</tr>
+<?php endforeach; ?>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- end math visiting fac -->
+</div><!-- end .accordion_in -->

@@ -1,0 +1,11 @@
+@charset "utf-8";
+/* CSS Document */
+
+@font-face {
+    font-family: Mangal;
+    font-style:  normal;
+    font-weight: normal;
+    src: url(../fonts/mangal.ttf);
+  }
+
+

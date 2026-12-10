@@ -1,0 +1,56 @@
+# humanstxt.org/
+
+# TEAM
+
+    <name> -- <role> -- <twitter>
+    Prof. J . K. Bhattacharjee, Director HRI
+    Mr. Ravindra Singh, Registrar HRI
+    Mr. sanjai Verma, Systems Manager
+
+    Prof. Sumathi Rao -- Overall Management
+		Prof. Dileep Jatakar -- Technical support  and feedback for this website 
+		Prof. Pinaki Majumdar -- Front-end feedback
+
+		Dr. Anirban Basu -- Edit English content 
+		Dr. Anshuman Maharana -- Edit English content, overall feedback
+        Prof. R. Thangadurai -- English contents of all mathematics pages & 
+                                overall management of hindi translation
+
+		Mr. Chandan Kanaujia -- Testing Server setup and provided images
+		R. Ananthi -- Web Design and Development
+
+# THANKS
+		
+		National Informatics Centre -- For providing Search Facility as a service
+    
+    Mr. Nyayabanta Swain -- Front-end Support and Overall Scrutiny  
+    Mr. Roji Pius	-- Front-end feedback
+    Ms. Akansha Singh -- Valuable backend feedback
+
+    ##Courtesy for Hindi Translation
+    (1) Mr. Asutosh Kumar
+    (2) Mr. Yashpal Singh 
+    (3) Ms. Archana Dwivedi 
+    (4) Ms. Ruchi Saxena
+    (5) Mr. Rahul Kumar Singh
+    (6) Mr. Balesh Kumar
+    (7) Mr. Arvind Kumar
+    (8) Mr. Bhuwanesh Rao Patil
+    (9) Ms. Ritika Sharma
+    (10) Mr. Abhishek Joshi
+    (11) Mr. Utkarsha Mishra
+    (12) Mr. Ganshyam Gupta  
+    (13) Mr. Nafees Akthar
+
+    ## Courtesy for Image Contribution
+    	Mr. Nyabanta Swain
+    	Mr. Chandan Kanaujia
+    	Mr. Roji Pius
+    	Mr. Titas Chanda
+
+# TECHNOLOGY COLOPHON
+
+   	PHP
+   	MySQL
+    HTML5
+    CSS3

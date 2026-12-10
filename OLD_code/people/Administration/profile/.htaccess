@@ -1,0 +1,5 @@
+# Enable mod_rewrite, start rewrite engine
+#Options +FollowSymLinks
+##RewriteEngine On
+
+RewriteRule ^([a-zA-Z_]+)/?$ index.php?email=$1 [PT,QSA]

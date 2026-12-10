@@ -1,0 +1,9 @@
+<h1 class="people">Tenders: Corrigendum for Tender Notice No. HRI/03/2017 for Physics Laboratory Equipments has been put up and the date of submission has been extended upto 3:30 PM on 6-7-2017. Please see the table below for the corrigendum and addendum.   </h1>
+
+<?php 
+	include 'buttons-tender-page.inc.html.php'; 
+	include 'tenders.inc.php';
+?>
+	
+
+

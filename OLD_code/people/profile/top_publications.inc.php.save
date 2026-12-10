@@ -1,0 +1,176 @@
+<?php 
+
+	//display top publications
+
+	try 
+	{
+		//first check whether top publications exists for the particular member
+
+		$sql = "SELECT COUNT(*) FROM publications 
+						LEFT OUTER JOIN 
+							(SELECT pub_authors_link.`publication_id` AS id, 
+        				GROUP_CONCAT(CONCAT_WS(' ', last_name, first_name, middle_name) SEPARATOR ', ') AS author_names, 
+                `author_others` AS other_authors, `top5` AS Top5, mem_email.email AS author_email, 
+                	mem_email.email2 AS author_email2
+	 								FROM pub_authors_link 
+         			INNER JOIN people on people.id = pub_authors_link.author_hri 
+         			INNER JOIN mem_email on mem_email.people_id = pub_authors_link.author_hri
+         			GROUP BY  pub_authors_link.author_hri, pub_authors_link.`publication_id`) AS authors 
+						ON authors.id = publications.publication_id 
+        
+					WHERE (authors.author_email = :email OR authors.author_email2 = :email) AND top5 != '0'
+					ORDER BY  `Top5` ASC"; 
+
+		$s = $pdo -> prepare($sql);
+    $s -> bindValue(':email', $email);
+    $s -> execute();
+    $count = $s -> fetchColumn();
+
+		// if ($result = $pdo->query($sql))
+		// {
+			/* Check the number of rows that match the SELECT statement */
+
+			// if ($result->fetchColumn() > 0)
+			if ($count > 0)
+			{
+
+				$sql = "SELECT publications.publication_id, publications.pub_title, publications.arxiv_id, publications.arxiv_url,  
+												publications.journal_name, publications.link_url, publications.preprint_pub, publications.pub_year, 
+									    	authors.author_id, authors.author_email, authors.author_email2,  authors.author_names, 
+									    	authors.other_authors, authors.Top5            
+								FROM publications 
+								LEFT OUTER JOIN 
+									(SELECT pub_authors_link.publication_id AS id, 
+											GROUP_CONCAT(DISTINCT pub_authors_link.author_hri) AS author_id, 
+											GROUP_CONCAT(CONCAT_WS(' ', people.last_name, people.first_name, people.middle_name) SEPARATOR ', ') AS 
+author_names, 
+								        	author_others AS other_authors, top5 AS Top5, 
+											GROUP_CONCAT(DISTINCT mem_email.email) AS author_email,  
+											GROUP_CONCAT(DISTINCT mem_email.email2) AS author_email2
+								     FROM pub_authors_link 
+								     INNER JOIN people on people.id = pub_authors_link.author_hri 
+								     INNER JOIN mem_email on mem_email.people_id = pub_authors_link.author_hri 
+								     WHERE top5 != '0' 
+								     GROUP BY pub_authors_link.`publication_id`) AS authors 
+								     ON authors.id = publications.publication_id 
+									WHERE (authors.author_email = :email OR authors.author_email2 = :email) 
+								ORDER BY Top5 ASC
+								LIMIT 5";
+				// $result = $pdo->query($sql); 
+				$s = $pdo -> prepare($sql);
+	      $s -> bindValue(':email', $email);
+	      // $s -> execute($placeholders);
+				$s -> execute();
+				
+		 	 
+	  		foreach ($s as $row) 
+				{
+					$publications[] = array(
+						'publication_id' => $row['publication_id'],
+						'pub_title' => $row['pub_title'],
+						'arxiv_id' => $row['arxiv_id'], 
+						'arxiv_url' => $row['arxiv_url'], 
+						'journal_name' => $row['journal_name'], 
+						'link_url' => $row['link_url'],
+						'preprint_pub' => $row['preprint_pub'], 
+						'pub_year' => $row['pub_year'],
+						'author_email' => $row['author_email'],
+						'author_email2' => $row['author_email2'], 
+						'author_names' => $row['author_names'],
+						'other_authors' => $row['other_authors'], 
+						'Top5' => $row['Top5']);
+				} 
+
+				echo '<div class="pub"></div><h3>Selected Publications: </h3><ol>';
+		    foreach ($publications as $publication)
+		    {
+		    	
+		    	echo '<li>';
+		    	// htmlout($publication['Top5']);
+		    	// echo '. ';
+
+		    	//title of publication
+
+		      echo '<strong class="pub_title">';
+		      
+		      if ($publication['link_url'] != '') 
+		      {
+		        //include hyperlink
+		        echo '<a href="';
+		        htmlout(trim($publication['link_url']));
+		        echo '">';
+		        htmlout(trim($publication['pub_title']));
+		        echo '</a></strong> by ';
+		      } 
+		      else
+		      {
+		        htmlout(trim($publication['pub_title']));
+		        echo '</strong> by ';
+		      }
+
+		      //authors and collaborators
+		      if ($publication['other_authors'] != '') 
+		      {
+		        echo '<span class="authors">';
+		        htmlout(trim($publication['author_names']));
+		        echo ', ';
+		        htmlout(trim($publication['other_authors'])); 
+		        echo '</span> ';
+		      } 
+		      else 
+		      {
+		        echo '<span class="authors">';
+		        htmlout(trim($publication['author_names']));
+		        echo '</span> ';
+		      }
+
+		      if ($publication['preprint_pub'] == 'preprint' || $publication['preprint_pub'] == 'to appear')
+		      {
+		        htmlout(trim($publication['preprint_pub'])); 
+		        echo ' ';
+		      }
+		      if ($publication['journal_name'] != '') 
+		      {
+		        echo '<span class="journal_name">';
+		        htmlout(trim($publication['journal_name']));
+		        echo '</span>, ';
+		      }
+		      if ($publication['arxiv_id'] != '' )
+		      {
+		      	if($publication['arxiv_url'] != '') 
+			      {
+			      	echo '<em>arXiv: <a href="'; 
+			      	htmlout($publication['arxiv_url']); 
+			      	echo '" target="_blank">';  
+			      	htmlout($publication['arxiv_id']) ; 
+			      	echo '</a></em>';
+			      } 
+			      else 
+			      {
+			      	echo '<em>arXiv: ';
+			      	htmlout($publication['arxiv_id']);
+			      	echo '</em>';
+			      }
+			    }
+		      htmlout(trim($publication['pub_year']));
+		      echo '</li>';
+		    }
+
+		  echo '</ol>';
+
+		  echo '<p class="error-box">The order of authors in above list of selected publications is NOT the same as in the ACTUAL publication or archive.
+		  </p>';
+  
+  		}
+  	}
+	// }
+	
+	catch (PDOException $e) 
+	{
+	   $error = 'Error fetching names: ' . $e->getMessage();
+		include $path . '_includes/error.html.php';
+		exit();
+	} 
+
+?>
+

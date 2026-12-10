@@ -1,0 +1,504 @@
+@charset "utf-8";
+/* CSS Document */
+/*****************************************************************
+** Responsive Drop down menu for the Site of Harish-Chandra Research Institute,Allahabad **
+** Site: "http://www.hri.res.in/"							 **
+** CSS Author: Ananthi R. Modified by Sanjai Verma					 **  
+** Created: Dec 12, 2013								 **
+** Rewritten: Dec 21, 2013            							 **
+** Updated:	Dec 31, 2013								 **
+** Updated:	Jan 01, 2014								 **
+** Updated:	Jan 02, 2014								 **
+** Updated:	Jan 22, 2014								 **
+** Updated:	Jan 26, 2014								 **
+** Updated:	Mar 21, 2014								 **
+** Updated:	Mar 22, 2014								 **
+** Updated: 	May 20, 2014                                                             **
+** Updated: 	Oct 25, 2023                                                             **
+*****************************************************************/
+
+/* -----------------------------------
+Navigation
+----------------------------------- */
+
+#nav ul, #nav .nav
+{
+	clear: both;
+	margin: 0;
+	padding: 0;
+	display: block;
+	list-style: none;
+	line-height: 1; 
+	/*opacity: 90; 
+
+	-moz-box-shadow: 0 2px 2px #c0d1b1;
+	box-shadow: 0 2px 2px #c0d1b1;
+	-moz-border-radius: 15px;
+	-webkit-border-radius: 15px;
+	border-radius: 15px;
+	-webkit-transition: background 400ms ease-in-out;
+	-moz-transition: background 400ms ease-in-out;
+	-ms-transition: background 400ms ease-in-out;
+	-o-transition: background 400ms ease-in-out;
+	transition: background 400ms ease-in-out;
+
+	-webkit-box-shadow: 0 2px 2px #c0d1b1;
+	-moz-box-shadow: 0 3px 3px rgba(0,0,0,0.5);
+	box-shadow: 0 3px 3px rgba(0,0,0,0.5);*/
+}
+
+#nav li 
+{ 
+	padding: 0.5em 0.5em 0.5em .1em;
+	border: 1px thin #f0f0f0; 
+}
+
+#nav a
+{
+	display: block;
+	/*color: #3d4e29;*/
+	/*background: #c0d1b1;
+	border-bottom: 1px solid #fff;*/
+	text-decoration: none;
+}
+
+#nav-toggle
+{
+	padding: .8em .8em .8em 50px;
+	color: #fff;
+	background-color: #82a65f;
+	background-image: url(/images/nav/responsive-nav.png);
+	background-repeat: no-repeat;
+	background-position: 20px 50%;
+	border-bottom: 1px solid #fff;
+	text-decoration: none;
+	display: block;
+	overflow: hidden; 
+}
+
+#nav-toggle ul { width: 100%; }
+
+#nav a:focus,#nav-toggle:focus { background-color: #c0d1b1; }
+#nav a:hover,#nav-toggle:hover 
+{ 
+	background-color: #c0d1b1; 
+	text-shadow: 0 0 3px #aaa;
+	/*-webkit-transition: background 400ms ease-in-out;
+	-moz-transition: background 400ms ease-in-out;
+	-ms-transition: background 400ms ease-in-out;
+	-o-transition: background 400ms ease-in-out;
+	transition: background 400ms ease-in-out;*/
+}
+#nav a:active,#nav-toggle:active { background-color: red; } 
+
+#nav li:focus ul.dropDown, #nav li:hover ul.dropDown, #nav li:active ul.dropDown, 
+#nav li.hover ul.dropDown
+{
+	visibility: visible;
+	display: list-item;
+}
+
+li:active ul.sub-menu, li:active ul.sub-menu2, 
+li.hover ul.sub-menu, li.hover ul.sub-menu2 { visibility: visible; }
+
+/* -----------------------------------
+Predefined
+----------------------------------- */
+
+.js #nav
+{
+	clip: rect(0 0 0 0);
+	max-height: 0;
+	position: absolute;
+	display: block;
+	/*overflow: hidden;*/
+	zoom: 1;
+	z-index: 1000 !important;
+}
+
+#nav.opened { max-height: 9999px; }
+
+/* -----------------------------------
+Navigation wide screen
+----------------------------------- */
+
+@media (min-width: 38em)
+/*@media (min-width: 56.439em)*/
+{
+	.js #nav { position: relative; }
+	.js #nav.closed { max-height: none; }
+	#nav-toggle { display: none; }
+
+	/*--------------------------------
+	#nav
+	---------------------------------*/
+	#nav, nav.main-nav 
+	{
+		/*background-color: #16a085;
+		background-image: -webkit-gradient(linear, center bottom, center top, from(#107c67), to(#16a085));
+		background-image: -moz-linear-gradient(90deg, #107c67, #16a085);
+		background-image: -moz-linear-gradient(90deg, #355e0b, #82a65f);*/
+		background-color: #82a65f;
+		background-image: -webkit-gradient(linear, center bottom, center top, from(#355e0b), to(#82a65f));
+		background-image: -moz-linear-gradient(90deg, #355e0b, #82a65f);
+		-webkit-box-shadow: 0 2px 2px #c0d1b1;
+		-moz-box-shadow: 0 2px 2px #c0d1b1;
+		box-shadow: 0 2px 2px #c0d1b1;
+	}
+	nav.main-nav 
+	{ 
+		clear: both;
+		display: block;
+		font: 80% "Trebuchet MS", Arial, Helvetica, sans-serif;
+		/*padding: 2px 0;
+		background-color: #82a65f;
+		background-image: -webkit-gradient(linear, center bottom, center top, from(#355e0b), to(#82a65f));
+		background-image: -moz-linear-gradient(90deg, #355e0b, #82a65f);
+		-webkit-box-shadow: 0 2px 2px #c0d1b1;
+		-moz-box-shadow: 0 2px 2px #c0d1b1;
+		box-shadow: 0 2px 2px #c0d1b1;
+		-moz-border-radius: 15px;
+		-webkit-border-radius: 15px;
+		border-radius: 15px;
+		-webkit-transition: background 400ms ease-in-out;
+		-moz-transition: background 400ms ease-in-out;
+		-ms-transition: background 400ms ease-in-out;
+		-o-transition: background 400ms ease-in-out;
+		transition: background 400ms ease-in-out;
+		/*border: 1px solid yellow;*/
+		width: 100%;
+		/*overflow: hidden;*/
+	}
+	
+	
+	/*--------------------------------
+	#nav ul, #nav ul li, #nav ul li a
+	---------------------------------*/
+
+	#nav ul, #nav ul li, #nav ul li ul li 
+	{ 
+		margin: 0;
+		padding: 0;
+	}
+
+	#nav ul.nav 
+	{
+		line-height: 1; 
+		list-style: none;
+		display: block; 
+		min-height: 40px; 
+		/*border: 1px solid red;*/
+		/*overflow: visible; */
+	}
+
+	/*--------------------------------
+	#nav ul li
+	---------------------------------*/
+	#nav ul li 
+	{
+		/*float: left */
+		display: inline-block;;
+		position: relative;
+		margin: 0 1.5%;
+		/*padding: 5px 0px 5px 1.041667%*/
+		padding: 5px 0.52083333%;; 
+	}
+
+	/*--------------------------------
+	#nav ul li:hover>a
+	---------------------------------*/
+	#nav ul li:hover>a, #nav ul li:focus>a 
+	{
+	        background-color: #c0d1b1;
+		opacity: 0.5;
+		color: #3d4e29;
+		padding-left: 20px;
+		/*font-weight: 80%;
+		-moz-border-radius: 10px;
+		-webkit-border-radius: 10px;
+		border-radius: 10px;
+		-webkit-transition: all 400ms ease-out;
+		-moz-transition: all 400ms ease-out;
+		-ms-transition: all 400ms ease-out;
+		-o-transition: all 400ms ease-out;
+		transition: all 400ms ease-out;*/
+	}
+	/*--------------------------------
+	#nav:hover ul li a
+	---------------------------------*/
+	
+	#nav:hover ul li a 
+	{ 
+	    color: #fff; 
+	    /*color: #222;*/
+	    text-shadow: 0 0 3px #aaa; 
+	}
+
+	/*--------------------------------
+	#nav ul li a
+	---------------------------------*/
+	
+	#nav ul li a 
+	{
+		margin: 2px 0 0 0;
+		padding: 6px;
+		text-decoration: none;
+		/*height: 20px;*/
+		display: block;
+		font-weight: bold;
+		color: #fff;
+		/*-moz-border-radius: 5px;
+		-webkit-border-radius: 5px;
+		border-radius: 5px; */
+		text-shadow: 0 0 3px #555;
+		min-height: 30px;
+	}
+
+	/* style of sub-menus */
+
+	/*--------------------------------
+	#nav ul li.dropDown, .nav ul.show-menu 
+	---------------------------------*/
+	
+	#nav ul ul.dropDown, .nav ul.show-menu 
+	{
+		margin-top: 12px;
+		z-index: 11; 
+		/*overflow: visible;*/
+	}
+	
+	/*--------------------------------
+	.dropDown, .sub-menu, .sub-menu2
+	---------------------------------*/
+	
+	/*#nav ul ul.dropDown, #nav ul ul.dropDown ul.sub-menu, #nav ul ul.dropDown ul.sub-menu ul.sub-menu2 */
+	#nav ul.dropDown, #nav ul.sub-menu, #nav ul.sub-menu2
+	{
+		position: absolute;
+		/*display: none;*/
+		top: 20px;
+		background-color: #c0d1b1;
+		/*-moz-border-radius: 10px;
+		-webkit-border-radius: 10px;
+		border-radius: 10px;*/
+		visibility: hidden;
+	}
+
+	/*--------------------------------
+	.dropDown, .sub-menu and .sub-menu2 on hover (or) focus of their respective parent LI
+	---------------------------------*/
+
+	#nav ul li:hover ul.dropDown, 
+	#nav ul li:hover ul.dropDown li:hover ul.sub-menu, 
+	#nav ul li:hover ul.dropDown li ul.sub-menu li:hover ul.sub-menu2, 
+	#nav ul li.hover >a ul.dropDown,
+	#nav ul li ul.dropDown li.hover > a ul.sub-menu,
+	#nav ul li ul.dropDown li ul.sub-menu li.hover > a ul.sub-menu2, 
+	.nav li:focus > a ul.show-menu,
+	.nav li:focus > a, .nav li > a:focus 
+	{
+		visibility: visible; 
+		/*display: list-item;
+		-moz-border-radius: 10px;
+		-webkit-border-radius: 10px;
+		border-radius: 10px;*/
+		white-space: normal;
+		/*display: list-item;*/
+		background-color: #c0d1b1;
+	}
+	
+	/*--------------------------------
+	.dropDown a
+	---------------------------------*/
+	#nav ul li:hover ul.dropDown li a, 
+	.nav li:focus > ul.show-menu a 
+	{
+		display: block;
+		width: 120px; 
+		-webkit-transition: all 400ms ease-out;
+		-moz-transition: all 400ms ease-out;
+		-ms-transition: all 400ms ease-out;
+		-o-transition: all 400ms ease-out;
+		transition: all 400ms ease-out;
+	}
+
+	/*--------------------------------
+	.sub-menu on hover/focus of its parent LI
+	---------------------------------*/
+	#nav ul li:hover ul.dropDown li:hover ul.sub-menu, 
+	#nav ul.nav li:focus ul.show-menu li:focus ul.sub-menu, 
+	#nav ul.dropDown li.hover ul.sub-menu.show-menu
+	{ 
+		visibility: visible;
+		display: list-item;
+		margin: -5px 0 0 100px !important; 
+		padding: 5px 5px;
+		width: 200px; 
+		top: 4px;
+		z-index: 11;
+	}
+
+	/*--------------------------------
+	.sub-menu li a
+	---------------------------------*/
+	#nav ul.dropDown li:hover ul.sub-menu li a, 
+	#nav ul.dropDown li.hover ul.sub-menu.show-menu a 
+	{
+		display: block;
+		width: 170px;
+		padding-right: 10px;
+	} 
+
+	/*--------------------------------
+	.sub-menu2
+	---------------------------------*/
+	#nav ul li:hover ul.dropDown li:hover ul.sub-menu li:hover ul.sub-menu2, 
+	#nav ul li ul.dropDown ul.sub-menu li.hover ul.show-menu,
+	#nav li.hover ul.sub-menu2
+	{ 
+		clear: both;
+		visibility: visible; 
+		margin: -20px 0 0 140px !important;
+		z-index: 11;
+	} 
+
+	/*--------------------------------
+	.sub-menu2 li a
+	---------------------------------*/
+	#nav ul li:hover ul.dropDown li:hover ul.sub-menu li:hover ul.sub-menu2 li a, 
+	#nav ul li:hover ul.show-menu li:hover ul.show-menu li:hover ul.sub-menu2 li a, 
+	.nav li:focus > ul.show-menu li:focus ul.sub-menu2 
+	{ 
+		display: block;
+		height: 20px;
+		width: 100px;
+	} 
+	/*--------------------------------
+	ul.sub-menu ul.sub-menu2 li:hover>a
+	---------------------------------*/
+	#nav ul.dropDown li:hover>a, #nav ul.sub-menu li:hover>a, #nav ul.sub-menu2 li:hover>a, 
+	#nav .nav ul.show-menu li:hover > a, 
+	#nav .nav ul.show-menu ul.sub-menu li:hover > a, 
+	#nav .nav ul.show-menu ul.sub-menu2 li:hover > a, 
+	#nav .nav ul.show-menu li:focus > a, 
+	#nav .nav ul.show-menu ul.sub-menu.show-menu li:focus > a, 
+	#nav .nav ul.show-menu ul.sub-menu2 li:focus > a
+	{ 
+		background-color: #82a65f;
+		/*color: #202020;
+		-moz-border-radius: 5px;
+		-webkit-border-radius: 5px;
+		border-radius: 5px; */
+		padding-left: 20px;
+	   
+	}
+
+	/*--------------------------------
+	.nav on focus
+	---------------------------------*/
+	/* Top level nav items */
+	.nav li > a 
+	{
+		float: left;
+		padding: 10px 15px;
+		/*border-left: 1px solid rgba(255,255,255,0.4);
+		border-right: 1px solid rgba(0,0,0,0.2);*/
+		/*color: #333;*/
+		font-weight: bold;
+		/*font-size: 14px;*/
+		text-shadow: 0 1px 0 rgba(255,255,255,0.4), 0 -1px 0 rgba(0,0,0,0.2);
+		text-decoration: none;
+	}
+
+	/* Top level hover state, preserve hover state when hovering dropdown  */
+	.nav li > a:hover,
+	.nav li > a:focus,
+	.nav li:focus > a,
+	.nav li:hover > a 
+	{
+		background: #c0d1b1;
+		/*background-image: -webkit-gradient(linear, left top, left bottom, from(#999), to(#DDD));
+		background-image: -moz-linear-gradient(top, #999, #DDD);*/
+		text-shadow: 0 1px 0 rgba(0,0,0,0.4), 0 -1px 0 rgba(255,255,255,0.2);
+		outline: 0; 
+		-webkit-transition: all 400ms ease-out;
+		-moz-transition: all 400ms ease-out;
+		-ms-transition: all 400ms ease-out;
+		-o-transition: all 400ms ease-out;
+		transition: all 400ms ease-out;
+
+	}
+
+	/* Rounded corners for first top level nav item */
+	.nav > li:first-child > a 
+	{
+		border-left: 0;
+		
+		-webkit-border-top-left-radius: 7px;
+		-webkit-border-bottom-left-radius: 7px;
+		-moz-border-radius-topleft: 7px;
+		-moz-border-radius-bottomleft: 7px;
+		border-top-left-radius: 7px;
+		border-bottom-left-radius: 7px;
+	}
+
+	/* Rounded corners for last top level nav item */
+	.nav > li:last-child > a 
+	{
+		border-right: 0;
+
+		/*-webkit-border-top-right-radius: 7px;
+		-webkit-border-bottom-right-radius: 7px;
+		-moz-border-radius-topright: 7px;
+		-moz-border-radius-bottomright: 7px;
+		border-top-right-radius: 7px;
+		border-bottom-right-radius: 7px; */
+	}
+
+	.nav li:hover ul,
+	.nav li:focus ul,
+	ul.show-menu 
+	{
+		display: list-item;
+		opacity: 0.99;
+	}
+
+	.nav ul a:hover,
+	.nav ul a:focus 
+	{
+		/*background: #EEE;*/
+		background: #c0d1b1;
+		/*color: #333;
+		text-shadow: none;*/
+	}
+
+	p { clear: both; }
+
+
+
+#nav:focus .dropDown, #nav li.hover .dropDown, #nav li ul li.hover .sub-menu, #nav li.hover .sub-menu2, .nav ul.show-menu 
+{
+	visibility: visible;
+	position: absolute;
+	display: list-item;
+}
+.nav li > a:hover, .nav li > a:focus/*, .nav li:focus > a, .nav li:hover > a, #nav ul li:focus>a, #nav ul li:hover>a, #nav li.hover a:focus */
+{
+	background: #c0d1b1;
+	opacity: 50%;
+	color: #3d4e29;
+	padding-left: 20px;
+	/*font-weight: 80%;
+	-moz-border-radius: 10px;
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+	-webkit-transition: all 400ms ease-out;
+	-moz-transition: all 400ms ease-out;
+	-ms-transition: all 400ms ease-out;
+	-o-transition: all 400ms ease-out;
+	transition: all 400ms ease-out; */
+}}
+#nav a:focus .dropDown, #nav-toggle:focus 
+{
+	background-color: #c0d1b1;
+}

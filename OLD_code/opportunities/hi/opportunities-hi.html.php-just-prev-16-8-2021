@@ -1,0 +1,23 @@
+<h1 id="about" class="people"><?php echo $pagetitle; ?></h1>
+	
+<div class="responsive-tabs">
+  <h2>भौतिकी</h2>
+  <div>
+    <ul class="travel_desk">
+      <li><a href="/academics/physics/phy-vsp/">अतिथि छात्र कार्यक्रम</a></li>
+      <li><a href="/academics/physics/pdf-fellowships/">Postdoctoral छात्रवृत्ति</a></li>
+      <li><a href="/academics/physics/fac-positions/">संकाय पद</a></li>
+    </ul>
+  </div>
+  <h2>गणित</h2>
+  <div>
+    <ul class="travel_desk">
+      <li><a href="/academics/mathematics/math-vsp/">अतिथि छात्र कार्यक्रम</a></li>
+      <li><a href="/academics/mathematics/pdf-fellowships/">Postdoctoral अध्येतावृत्ति</a></li>
+      <li><a href="/academics/mathematics/fac-positions/">संकाय पद</a></li>
+    </ul>
+  </div>
+	
+</div>
+
+

@@ -1,0 +1,181 @@
+@charset "utf-8";
+/* CSS Document */
+/*****************************************************************
+** Style sheet for Harish-Chandra Research Institute,Allahabad 	**
+** Site: "http://www.hri.res.in/"								**
+** CSS Author: Ananthi R.										**  
+** Created: Dec 07, 2012										**
+** Updated: Dec 26, 2012            							**
+** Updated:	Apr 06, 2013										**
+** Updated:	Jan 26, 2014										**
+*****************************************************************/
+
+/*------------------------------------
+.main
+-------------------------------------*/
+.main 
+{
+	clear: both;
+	padding: 1% 1% 0 1%;
+	display: block;
+	/*min-height: 500px; */
+	/*font-size: 96%;*/
+}
+
+.main h1.people 
+{
+	clear: both;
+	margin-bottom: 10px;
+	padding: 10px 2.0833%;
+	display: block;
+	background-color: #eee; 
+	background-image: -webkit-gradient(linear, center bottom, center top, from(#c4d3b4), to(#eee));
+	background-image: -moz-linear-gradient(90deg, #c4d3b4, #eee);
+	-webkit-box-shadow: 0 5px 5px #c4d3b4; /*#76b25a;*/
+	-moz-box-shadow: 0 5px 5px #c4d3b4; /*#76b25a;*/
+	box-shadow: 0 5px 5px #c4d3b4; /*#76b25a;*/
+	/*border: 1px solid #690;*/
+	-moz-border-radius: 15px;
+	-webkit-border-radius: 15px;
+	border-radius: 15px;
+	color: #066;
+}
+
+h1.warning, h1.error
+{
+    clear: both;
+    color: #cc5d15; 
+    font-size: 150%;
+} 
+
+h1.error { color: #ff3400; }
+
+.warning-msg { display: block; }
+
+/*------------------------------------
+.main ul li 
+-------------------------------------*/
+.main ul li 
+{ 
+	margin-left: -15px;
+	/*padding: 7px 10px 0 5px;*/
+}
+
+/*------------------------------------
+.clear
+-------------------------------------*/
+.clear { clear: both; }
+
+/*------------------------------------
+section
+-------------------------------------*/
+section.profile_info 
+{
+	display: block;
+	overflow: hidden;
+	min-height: 400px;
+	/*margin: 0 1.04667%;*/
+	background-color: #f6f6f6;
+	background-image: -webkit-gradient(linear, center bottom, center top, from(#eee), to(#f6f6f6));
+	background-image: -moz-linear-gradient(90deg, #eee, #f6f6f6);
+	-webkit-box-shadow: 0 5px 5px #999;
+	-moz-box-shadow: 0 5px 5px #999;
+	box-shadow: 0 5px 5px #999; 
+	-moz-border-radius: 10px;
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+	-webkit-box-sizing: border-box;
+	-mox-box-sizing: border-box;
+	box-sizing: border-box;
+}
+/*section.news, section.seminars {
+	width: 46%;
+	padding: 1%;
+	}*/
+
+/*------------------------------------
+.image
+-------------------------------------*/
+.image 
+{  
+	padding: 20px;
+	float: left; 
+}
+
+.image img { padding-top: 15px; }
+/*------------------------------------
+.profile
+-------------------------------------*/
+.profile 
+{ 
+	float: left; 
+	margin: -20px 0 -40px 1.04667%;
+	padding: 15px 1.04667% 0 1.04667%;
+}
+
+/*-------------------------------------
+.publications
+--------------------------------------*/
+.publications 
+{
+	/*font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;*/
+	clear: both; 
+	display: block; 
+	margin: 0 2.0833%;
+	padding: 15px 1.04667% 0 1.04667%;
+	overflow: hidden; 
+}
+
+/*------------------------------------
+.pub
+-------------------------------------*/
+.pub 
+{
+	margin: 10px 0; 
+	padding: 0; 
+	display: block;
+	border: 1px solid #fff;
+}
+
+/*-------------------------------------
+strong.pub_title, span.authors, span.journal_name
+--------------------------------------*/
+strong.pub_title, span.authors, span.journal_name { font-size: 96%; }
+
+/*-------------------------------------
+strong.pub_title
+--------------------------------------*/
+strong.pub_title 
+{
+	font-weight: bolder;
+	letter-spacing: -2;
+}
+
+/*-------------------------------------
+span.authors
+--------------------------------------*/
+span.authors 
+{
+	color: #666;
+	font-style: italic;  
+}
+
+/*-------------------------------------
+span.journal_name
+--------------------------------------*/
+span.journal_name 
+{
+	color: #979797;   
+}
+
+@media (min-width: 38em) 
+{ 
+.image 
+{
+	float: right;
+	width: 20%; 
+}
+.profile 
+{
+	width: 78%; 
+}}

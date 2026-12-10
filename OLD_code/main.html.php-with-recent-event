@@ -1,0 +1,71 @@
+<div class="main">
+    <h1 class="hidden">Harish-Chandra Research Institute</h1>
+<?php include 'intro.html.php';?><div class="space10"></div>
+    <div class="row">
+      <div class="feature highlights">
+
+	<div class="feature-col">
+	  <div class="tile">
+	    <h2 class="tile-title">Admission in Physics</h2>
+	    <p> HRI conducts an M.Sc and a Ph.D. programme in physics. The Ph.D. programme is open to students with an M.Sc. degree in physics, while the M.Sc. programme is open to students with a Bachelor's degree in science or engineering.
+
+
+<p> <b> Selection process for Admissions 2024 is open now. </b> For details of the selection process for admission to the Physics M.Sc. and Ph.D.programs, <a href="http://www.hri.res.in/~physjest/" target="_blank" title="Link will open in a new tab."> Click here &gt;
+&gt;
+</a></p>
+
+</p>
+
+
+	  </div> <!-- end .tile -->
+	</div> <!-- end .feature-col -->
+
+	<div class="feature-col feature-col-last">
+	  <div class="tile">
+	    <h2 class="tile-title">Admission in Mathematics</h2>
+
+	    <p>
+			HRI conducts a regular Ph.D. program in mathematics, in collaboration with the Homi Bhaba National Institute (HBNI). The program is open to students with a M.Sc. degree in mathematics.
+        </p>
+
+
+		<p>
+			<b> Selection process for Admissions 2024 is open now. </b> The list of eligible candidates through NBHM window will be uploaded as soon as we get it. For details of the selection process for admission to the Mathematics  Ph.D.programs, <a href="http://www.hri.res.in/~mathgradp/phd.html" target= "_blank" title="Link will open in a new tab."> Click here &gt;
+&gt;
+ </a>
+		</p>
+
+
+	  </div> <!-- end .tile -->
+	</div> <!-- end .feature-col .feature-col-last -->
+
+      </div> <!-- end .feature .highlights -->
+    </div> <!-- end .row .row-padding .activities -->
+
+    <div class="space10"></div>
+
+    <div class="activities group">
+<?php
+include $path.'news/news.inc.php';
+include $path.'talks/talks.inc.php';
+include $path.'events/events.inc.php';
+include $path.'events/recent_events.inc.php';
+?>
+</div><!-- end .activities -->
+
+    <div class="feature highlights group">
+
+      <div class="feature-col">
+ 	<a class="button button-block huge success" href="/awards/">Awards &amp; Recognitions</a>
+ 	<div class="space10"></div>
+      </div> <!-- end .feature-col -->
+
+      <div class="feature-col feature-col-last">
+	<a class="button button-block huge success" href="/activities/">Activities</a>
+ 	<div class="space10"></div>
+      </div><!-- end .feature-cols .feature-col-last -->
+
+    </div> <!--  end .row.row-padding.group  -->
+
+  </div><!-- end .main -->
+

@@ -1,0 +1,38 @@
+<div class="row">
+  <div class="feature-col news">
+   
+    <h2>News</h2>
+        <ul>
+          <?php 
+
+            foreach ($news as $news_item): 
+            { 
+              //display the news title in bold face 
+              echo '<li><strong>'; 
+              htmlout($news_item['news_title']); 
+              echo ': </strong>'; 
+                    
+              //display contents which are all non-empty 
+	      if (!empty($news_item['content2_external']) && !empty($news_item['content2_external'])) 
+              {
+                echo '<a target="_blank" href="' . $news_item['url'] . '">Click here</a> '; 
+                htmlout($news_item['content2_external']);
+              } 
+              else 
+              {
+                echo '<a target="_blank" href="' . $news_item['url'] . '">Click here</a> ';
+              }
+               
+              echo '</li>'; 
+            } 
+            endforeach;
+          ?>  
+
+        </ul>
+      <!--</div>--><!-- end .scrollingtext -->
+    <!--</div>--><!-- end .horizontal-scroller -->
+<!-- Commented More news line on 27-8-2020 Sanjai --->
+ <!---    <p class="more"><a href="/news/">More News &gt;&gt;</a></p> --->
+
+  </div><!-- end .news -->
+

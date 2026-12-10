@@ -1,0 +1,64 @@
+	<h1 class="people">Expired Tenders</h1>
+	<div class="table-container-outer">
+		<!-- <div class="table-container-fade"></div> -->
+		<div class="table-container">
+			<table class="list">
+				<thead>
+					<tr>
+						<th>S.No</th>
+						<th>Description</th>
+						<th>Due Date for Submission</th>
+						<th>Date &amp; Time of Tender Opening</th>
+						<th>Extended Date of Tender Opening</th>
+					</tr>
+				</thead>
+				
+				<tbody>
+				
+				<?php 
+
+					foreach ($tenders as $tender): 
+					
+						echo '<tr><td></td>';
+
+						//description
+						echo '<td>';
+						htmlout($tender['description']); 
+						echo '</td><td>';
+						
+						//Due date and time for submission of tenders
+						htmlout($tender['sub_date']); 
+						echo ' at ';
+						htmlout($tender['sub_time']);
+						echo '</td><td>';
+
+						//tender opening date and time
+						htmlout($tender['open_date']); 
+						echo ' at ';
+						htmlout($tender['open_time']);
+						echo '</td><td>';
+
+						if (!empty($tender['ext_date']) AND $tender['ext_date'] != '00-00-0000') 
+						{
+							htmlout($tender['ext_date']); 
+							echo ' at ';
+							htmlout($tender['ext_time']);
+						} 
+						else 
+						{
+							echo '-';
+						}
+						echo '</td><tr>';
+						
+					endforeach; ?>
+				
+				</tbody>
+			</table>
+
+		</div><!--end .table-container-->
+	</div><!--end .table-container-outer-->
+
+	<p class="more"><a href="/archives/">&gt;&gt;back</a></p>
+	
+
+

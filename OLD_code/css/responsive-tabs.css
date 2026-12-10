@@ -1,0 +1,112 @@
+
+/* REQUIRED for core functionality */
+
+.responsive-tabs__heading { display: none;}
+.responsive-tabs__list__item 
+{ 
+	display: inline-block; 
+	cursor:pointer;
+}
+
+
+@media (max-width: 767px) {
+	.responsive-tabs__list { display: none;}
+	.responsive-tabs__heading { display: block; cursor: pointer; }
+	.responsive-tabs__panel--closed-accordion-only { display: none;}
+}
+
+@media (min-width: 768px) {
+	.responsive-tabs__panel--closed-accordion-only { display: block !important;}
+}
+
+/* END - Required for core functionality */
+
+
+/* OPTIONAL - Basic Skin */
+
+.responsive-tabs-wrapper { 
+	clear: both;
+	zoom: 1; 
+}
+.responsive-tabs-wrapper:before,
+.responsive-tabs-wrapper:after {
+    content: "";
+    display: table;
+} 
+.responsive-tabs-wrapper:after {
+    clear: both;
+}
+
+.responsive-tabs__heading:focus,
+.responsive-tabs__list__item:focus { outline: 1px solid #ccc;  }
+
+.responsive-tabs__heading--active:focus,
+.responsive-tabs__list__item--active:focus { outline: none !important;}
+
+.responsive-tabs__list 
+{ 
+	background-color: #ddd;
+	background-image: -webkit-gradient(linear, center bottom, center top, from(#ddd), to(#eee));
+	background-image: -moz-linear-gradient(90deg, #ddd, #eee);
+	font-size: 1.2em; 
+	font-weight: bold;
+	color: #005e00; 
+	padding: 0;
+	/*border-top: 1px solid #ddd;*/
+	/*border-bottom: 1px solid #ddd; */
+	/*padding-bottom:11px; */
+	line-height: 1em;
+	margin: 0.2em 0 0 0; 
+	min-height: 35px !important;
+}
+.responsive-tabs__list__item 
+{ 
+	/*background: #eee; */
+	padding: 11px 10px !important;
+	margin: 5px 0.5em 0 0 !important; /* 0 left margin to override the negative value set in retrofit.css*/
+	border-radius: 5px 0;
+	/*width: calc(100% / 6);*/
+}
+.responsive-tabs__list__item:hover {background: #fff; }
+.responsive-tabs__list__item--active, 
+.responsive-tabs__list__item--active:hover 
+{  
+	background: #fff;
+	background-image: -webkit-gradient(linear, center bottom, center top, from(#fff), to(#fcfcfc));
+	background-image: -moz-linear-gradient(90deg, #fff, #fcfcfc);
+	border-radius: 5px 5px 0 0;
+}
+
+/*.responsive-tabs__panel { margin-bottom: 50px;}*/
+
+@media (max-width: 767px) {
+	.responsive-tabs__heading { 
+		padding: 0.5em; 
+		border-radius: 5px; 
+		border: 1px solid #ccc; 
+		position: relative;
+		color: #005e00;
+	}
+
+	.responsive-tabs__heading:after {
+		content:"";
+		display: block;
+		position: absolute;
+		right: 20px;
+		top: 40%;
+		width: 0; 
+		height: 0; 
+		border-left: 10px solid transparent;
+		border-right: 10px solid transparent;
+		border-top: 10px solid #000;
+	}
+	.responsive-tabs__heading:hover,
+	.responsive-tabs__heading--active:hover { background-color: #efefef}
+	.responsive-tabs__heading--active { background: #fff;}
+	.responsive-tabs__heading--active:after {
+		border-bottom: 10px solid #000;
+		border-top:0;
+	 }
+}
+
+/* END - Optional - Basic Skin */

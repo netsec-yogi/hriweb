@@ -1,0 +1,66 @@
+<div class="row row-padding">
+
+  <div class="cols4">
+    <h3 class="links">For Visitors</h3>
+    <nav class="foot-nav">
+      <ul>
+	<li><a href="/academics/mathematics/math-vsp/"><span>Summer Programme in Mathematics</span></a></li>
+	<li><a href="/academics/physics/phy-vsp/"><span>VSP in Physics</span></a></li>
+	<!--<li><a href="/academics/mathematics/visitors/"><span>Academic Visitors: Mathematics</span></a></li>
+	<li><a href="/academics/physics/visitors/"><span>Academic Visitors: Physics</span></a></li>-->
+	<li><a href="/how-to-reach/"><span>How to Reach</span></a></li>
+	<li><a target="_blank" href="http://www.hri.res.in/~yashpal/busschedule.pdf"><span>Bus Time Table</span></a></li>
+	<li><a target="_blank" href="http://www.hri.res.in/~ghmhri/currentvisitors.pdf"><span>Current Visitors</span></a></li>
+      </ul>
+    </nav>
+  </div><!-- end .cols4 -->
+  
+  <div class="cols4">
+    <h3 class="links">Other items</h3>
+    <nav class="foot-nav">
+      <ul>
+	<li><a target="_blank" href="http://59.185.236.32/"><span>DAE Search Engine</span></a></li>
+	<li><a target="_blank" href="http://www.hri.res.in/~anlweb/index.html"><span>Annual/ Academic Reports</span></a></li>
+	<li><a href="/harish-chandra/"><span>HRI Harish-Chandra Lectures</span></a></li>
+	<li><a href="/triveni/"><span>HRI Triveni Lectures</span></a></li>
+	<li><a href="/mehta/"><span>HRI Girdharilal Mehta Lectures</span></a></li>
+	<!--<li><a href="/seminars/"><span>HRI Seminars (recent)</span></a></li>-->
+	<!--<li><a target="_blank"  href="/~tmeemt/"><span>TME-EMT Project (Mathematics)</span></a></li>-->
+	<li><a href="/colloquia/"><span>HRI Colloquia</span></a></li>
+	<li><a target="_blank" href="http://www.hri.res.in/~eprocurement/Form-to-attend-Trg-by-contractors-NIT.xlsx"><span>e-Tendering training form</span></a></li>
+	<li><a target="_blank" href="http://www.hri.res.in/~tenders/VENDOR-REGISTRATION-FORM.pdf"><span>Vendor registration form</span></a></li>
+	<!-- <li><a href="#"><span>Advertisements</span></a></li> -->
+      </ul>
+    </nav>
+  </div><!-- end .cols4 -->
+  
+  <div class="cols4">
+    <h3 class="links">For HRI Members</h3>
+    <nav class="foot-nav">
+      <ul>
+	<li><a href="/forms/"><span>Forms</span></a></li>
+	<li><a target="_blank" href="http://www.hri.res.in/holidays.pdf"><span>Holidays</span></a></li>
+	<li><a href="/travel-desk/"><span>Travel Desk</span></a></li>
+	<li><a target="_blank" href="http://www.hri.res.in/~ghmhri/non-availability-period.pdf"><span>Guest House Room availability</span></a></li>
+	<li><a href="/campus-facility/"><span>Campus Facility</span></a></li>
+	<li><a href="/webmail/"><span>Webmail</span></a></li>
+	<li><a href="/web-admin/" class="popup-window">Admin Login</a> (only intranet)</li>
+      </ul>
+    </nav>
+  </div><!-- end .cols4 -->
+  
+  <div class="cols4 cols4-last">
+    <h3 class="links contact">Contact</h3>
+    <address>
+      Harish-Chandra Research Institute <br />
+      Chhatnag Road, Jhunsi <br />
+      Allahabad 211 019 <br />
+      India <br />
+      Phone (Direct Lines): +91-532-2569509, 2569318, 2569578 <br />
+      Fax: +91 (532) 2567 748 <br />
+    </address>
+  </div><!-- end .cols4 .cols4-last-->
+  
+</div> <!-- end .row .row-padding-->
+
+
