@@ -117,7 +117,7 @@ const sections = isNew ? [] : [['details', 'Details'], ['requirements', 'Require
             <div><label for="short" class="field-label">Display name (footer)</label><input id="short" v-model="form.short_name" class="field" required maxlength="120" :disabled="lock('short_name')" />
                 <p v-if="form.errors.short_name" class="field-error" role="alert">{{ form.errors.short_name }}</p></div>
             <div><label for="auth" class="field-label">Issuing authority / standards organisation</label><input id="auth" v-model="form.issuing_authority" class="field" maxlength="255" :disabled="lock('issuing_authority')" /></div>
-            <div><label for="ver" class="field-label">Version</label><input id="ver" v-model="form.version" class="field" maxlength="64" :disabled="lock('version')" /></div>
+            <div><label for="ver" class="field-label">Version</label><input id="ver" v-model="form.version" class="field" maxlength="120" :disabled="lock('version')" /></div>
             <div><label for="cat" class="field-label">Compliance category</label>
                 <select id="cat" v-model="form.category" class="field" :disabled="lock('category')"><option v-for="(l, k) in options.categories" :key="k" :value="k">{{ l }}</option></select></div>
             <div><label for="app" class="field-label">Applicability to HRI</label>

@@ -209,7 +209,7 @@ return new class extends Migration
             $t->string('note')->nullable();
             $t->foreignId('user_id')->nullable()->constrained()->nullOnDelete();
             $t->timestamp('created_at')->useCurrent();
-            $t->unique(['revisionable_type', 'revisionable_id', 'version']);
+            $t->unique(['revisionable_type', 'revisionable_id', 'version'], 'content_revisions_revisionable_version_unique'); // explicit: default name is 66 chars (MySQL max 64)
         });
 
         Schema::create('review_comments', function (Blueprint $t) {

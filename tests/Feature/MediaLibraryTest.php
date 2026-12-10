@@ -73,9 +73,10 @@ class MediaLibraryTest extends TestCase
         $m = Media::findOrFail($r->json('data.0.id'));
 
         $this->assertSame([1800, 1200], [$m->width, $m->height]);
-        $this->assertSame(['thumb', 'small', 'medium', 'large', 'full', 'square'], array_keys($m->variants));
+        // Compared as a set: MySQL's JSON type does not preserve object key order (the app always sorts variants by width).
+        $this->assertEqualsCanonicalizing(['thumb', 'small', 'medium', 'large', 'full', 'square'], array_keys($m->variants));
         foreach ($m->variants as $v) {
-            $this->assertSame(['jpg', 'webp'], array_keys($v['files']));
+            $this->assertEqualsCanonicalizing(['jpg', 'webp'], array_keys($v['files']));
             foreach ($v['files'] as $path) {
                 Storage::disk('public')->assertExists($path);
                 $this->assertStringNotContainsString('photo', $path);                // generated names only

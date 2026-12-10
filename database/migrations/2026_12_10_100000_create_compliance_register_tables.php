@@ -23,7 +23,7 @@ return new class extends Migration
             $t->string('name');
             $t->string('short_name', 120);                       // label used in the footer
             $t->string('issuing_authority')->nullable();         // standards body (W3C, ISO/IEC, MeitY/NIC…)
-            $t->string('version', 64)->nullable();
+            $t->string('version', 120)->nullable();
             $t->string('category', 32)->index();
             $t->string('jurisdiction', 16)->default('india');    // india | international
             $t->string('applicability', 16)->default('mandatory'); // mandatory | recommended | conditional | not_applicable

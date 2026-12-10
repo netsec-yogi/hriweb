@@ -282,7 +282,7 @@ class ComplianceController extends Controller
 
         return [
             'name' => [$req, 'string', 'max:255'], 'short_name' => [$req, 'string', 'max:120'],
-            'issuing_authority' => ['nullable', 'string', 'max:255'], 'version' => ['nullable', 'string', 'max:64'],
+            'issuing_authority' => ['nullable', 'string', 'max:255'], 'version' => ['nullable', 'string', 'max:120'],
             'category' => [$req, Rule::in(array_keys(ComplianceStandard::CATEGORIES))], 'jurisdiction' => ['sometimes', 'in:india,international'],
             'applicability' => [$req, Rule::in(array_keys(ComplianceStandard::APPLICABILITY))], 'applicability_note' => ['nullable', 'string', 'max:2000'],
             'description' => ['nullable', 'string', 'max:2000'], 'effective_on' => ['nullable', 'date'],
