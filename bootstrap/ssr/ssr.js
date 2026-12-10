@@ -6169,7 +6169,13 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<svg viewBox="0 0 48 48" class="h-9 w-9 shrink-0 sm:h-11 sm:w-11" aria-hidden="true"><rect width="48" height="48" rx="2"${ssrRenderAttr("fill", __props.inverse ? "#faf8f3" : "#14213d")}></rect><path d="M8 34 A16 16 0 0 1 40 34 M16 34 A8 8 0 0 1 32 34 M20 34 A4 4 0 0 1 28 34" fill="none" stroke="#d9a441" stroke-width="2"></path><line x1="6" y1="34.5" x2="42" y2="34.5"${ssrRenderAttr("stroke", __props.inverse ? "#14213d" : "#faf8f3")} stroke-width="1.5"></line></svg>`);
       }
-      _push(`<span class="min-w-0 leading-tight sm:whitespace-nowrap"><span class="${ssrRenderClass([__props.inverse ? "text-white" : "text-ink", "block font-serif text-[clamp(0.9rem,3.6vw,1rem)] font-semibold tracking-tight text-balance sm:text-lg 2xl:text-xl"])}">Harish-Chandra Research Institute</span><span class="${ssrRenderClass([__props.inverse ? "text-[#c8cfdd]" : "text-ink-muted", "mt-0.5 block text-[0.7rem] sm:text-xs"])}" lang="hi">हरीश-चंद्र अनुसंधान संस्थान · Prayagraj</span></span></span>`);
+      _push(`<span class="min-w-0 leading-tight sm:whitespace-nowrap"><span class="${ssrRenderClass([__props.inverse ? "text-white" : "text-ink", "block font-serif text-[clamp(0.9rem,3.6vw,1rem)] font-semibold tracking-tight text-balance sm:text-lg 2xl:text-xl"])}">`);
+      if (__props.inverse) {
+        _push(`<!--[-->Harish-Chandra Research Institute<!--]-->`);
+      } else {
+        _push(`<!--[--><abbr title="Harish-Chandra Research Institute" class="no-underline sm:hidden" aria-hidden="true">HRI</abbr><span class="sr-only">Harish-Chandra Research Institute</span><span class="hidden sm:inline" aria-hidden="true">Harish-Chandra Research Institute</span><!--]-->`);
+      }
+      _push(`</span><span class="${ssrRenderClass([__props.inverse ? "text-[#c8cfdd]" : "text-ink-muted", "mt-0.5 block text-[0.7rem] sm:text-xs"])}" lang="hi">हरीश-चंद्र अनुसंधान संस्थान · Prayagraj</span></span></span>`);
     };
   }
 });

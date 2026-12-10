@@ -26,7 +26,7 @@ const emblem = computed(() => usePage<SharedProps>().props.site?.emblem ?? null)
             <line x1="6" y1="34.5" x2="42" y2="34.5" :stroke="inverse ? '#14213d' : '#faf8f3'" stroke-width="1.5" />
         </svg>
         <span class="min-w-0 leading-tight sm:whitespace-nowrap">
-            <span class="block font-serif text-[clamp(0.9rem,3.6vw,1rem)] font-semibold tracking-tight text-balance sm:text-lg 2xl:text-xl" :class="inverse ? 'text-white' : 'text-ink'">Harish-Chandra Research Institute</span>
+            <span class="block font-serif text-[clamp(0.9rem,3.6vw,1rem)] font-semibold tracking-tight text-balance sm:text-lg 2xl:text-xl" :class="inverse ? 'text-white' : 'text-ink'"><template v-if="inverse">Harish-Chandra Research Institute</template><template v-else><abbr title="Harish-Chandra Research Institute" class="no-underline sm:hidden" aria-hidden="true">HRI</abbr><span class="sr-only">Harish-Chandra Research Institute</span><span class="hidden sm:inline" aria-hidden="true">Harish-Chandra Research Institute</span></template></span>
             <span class="mt-0.5 block text-[0.7rem] sm:text-xs" :class="inverse ? 'text-[#c8cfdd]' : 'text-ink-muted'" lang="hi">हरीश-चंद्र अनुसंधान संस्थान · Prayagraj</span>
         </span>
     </span>
