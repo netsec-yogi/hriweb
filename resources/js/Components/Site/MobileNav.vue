@@ -29,7 +29,7 @@ onBeforeUnmount(() => off?.());
     <div class="xl:hidden" @keydown.escape="close">
         <button ref="btn" type="button" class="btn btn-ghost px-3 py-2" :aria-expanded="open" aria-controls="mobile-nav" @click="toggle">
             <svg class="h-5 w-5" viewBox="0 0 20 20" aria-hidden="true"><path :d="open ? 'M4 4l12 12M16 4L4 16' : 'M3 6h14M3 10h14M3 14h14'" stroke="currentColor" stroke-width="1.8" fill="none" /></svg>
-            <span>Menu</span>
+            <span class="sr-only">Menu</span>
         </button>
         <div v-show="open" id="mobile-nav" ref="panel" class="absolute inset-x-0 top-full z-50 max-h-[80vh] overflow-y-auto border-t border-rule bg-white shadow-xl">
             <nav aria-label="Main (mobile)" class="container-hri py-4">
